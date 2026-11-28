@@ -1,6 +1,6 @@
-2026-11-28T16:01:58.305Z
+2026-11-28T16:31:54.820Z
 NBA highlights: 5 new (YouTube API)
-Hoops Rumors: 10 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
+Hoops Rumors: 9 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
 Cavaliers on SI: FAILED no working feed found
 cleveland.com: FAILED no working feed found
 Fear The Sword: 10 from https://www.fearthesword.com/rss/current.xml
