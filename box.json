@@ -5067,7 +5067,24 @@
  },
  "2026-11-29": {
   "url": "https://www.nba.com/game/mia-vs-cle-0022600305/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Kenneth Gardner",
+    "75"
+   ],
+   [
+    "Referee",
+    "Erik Aellig",
+    "4"
+   ],
+   [
+    "Umpire",
+    "Austin Spiker",
+    "43"
+   ]
+  ]
  },
  "2026-12-01": {
   "url": "https://www.nba.com/game/ind-vs-cle-0022600319/box-score",
