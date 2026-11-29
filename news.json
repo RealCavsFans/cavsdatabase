@@ -217,12 +217,6 @@
    "date": "2026-11-24T03:26:06.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "The Cavaliers Have a Donovan Mitchell Problem That Goes Beyond His Scoring",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1FBdmRsVXZzcURSMUdZdjNUeklvWktmLWctc21fSGRZVlJ5VFI3TWdGc0hDRl91bHFXTy10YW1UZUJEVThwX3lJdERIZjdjUFN3a3ZOYWxBQkJWdHBGbkJBbl9GMjJJUTFCQzRweWdxdnZtN0RMdDEtY0xGeVlFVWNoN3RRd1o1YXBFeHk4OHlXeERyUHlEVnFwN0s1dTdJT0cxUTM3VWJGdVQ5WE1YbkhtT21TcENPRlItOXNyNlBnUlk?oc=5",
-   "date": "2026-11-23T22:00:01.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "And-Ones: Early All-Stars, Neto, Nunnally, Perry",
    "link": "https://www.hoopsrumors.com/2026/11/and-ones-early-all-stars-neto-nunnally-perry.html",
@@ -233,6 +227,12 @@
    "title": "Cavaliers Youngsters Showing How Harden and Mitchell Need To Continue Playing",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWE9TYWd0MzBlNmg5V25lNXpXcEtjek8wSV9PYnlsUENtNTkyZUZEcWRienBMak11WDBNcVFhQjU4d3FWakMxTWJQQ0k2bUJ5MVYwcjlYRGZYY0MzYmx0OW1VSWpMWGtNc0d5UTNSYjVacG1tejhwM25yT3VuTGNjc3A2UkxjTGg1bVZveVNxQ3VmMHM4eU1lQXVlbFRhdXZ5TExIYmtob2VtUzdSLXBmN0xrSEdvd1FLWEJra0ROb21ab0Y1cTFN?oc=5",
    "date": "2026-11-23T18:34:53.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "3 Keys to Victory for Up-and-Down Cavaliers Against Bulls",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEtfeW1xSll3dUNjQjRLa2M0eGZQQi1GckZEOVItVmMzY1RrNEhXdVNoWmdfV1NMcXZMV1U0QWdzcFl4SUg0aDJuWDRXampNcDdWdmZralBSN0l3bmJEczF6dExhbUlJMmRiVm1Dc3pENU96dnBCdDNaa040MDdzcHRsakYzYzFBT2JqZTVTUUtPUXpkZjJ0a004cGZaWXhpd3FFcUVfUHV6R3d3?oc=5",
+   "date": "2026-11-23T16:30:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -377,6 +377,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers Face the Miami Heat at Rocket Arena",
+   "link": "https://www.youtube.com/watch?v=0CcjeHt6sFE",
+   "date": "2026-11-29T03:31:52.000Z",
+   "id": "0CcjeHt6sFE"
+  },
   {
    "src": "It's Cavalier Podcast",
    "title": "Some John Wall highlights #wizards #washingtonwizards #nba",
@@ -574,13 +581,6 @@
    "id": "zjZwqsiERcI"
   },
   {
-   "src": "Locked On Cavs",
-   "title": "RESURGENCE: How James Harden RETURNED To Form! | Is Jaylon Tyson BACK For the Cleveland Cavaliers?!",
-   "link": "https://www.youtube.com/watch?v=ikF3aUN-W7s",
-   "date": "2026-11-23T03:30:06.000Z",
-   "id": "ikF3aUN-W7s"
-  },
-  {
    "src": "Cavs Roundtable",
    "title": "James Harden Drops A 50-BURGER As Cleveland Cavaliers Take Down Indiana Pacers In NBA Cup Matchup",
    "link": "https://www.youtube.com/watch?v=9_OOwEelyPU",
@@ -656,20 +656,6 @@
    "link": "https://www.youtube.com/watch?v=4Jo5rGMqTiA",
    "date": "2026-11-19T04:05:39.000Z",
    "id": "4Jo5rGMqTiA"
-  },
-  {
-   "src": "Cavs Roundtable",
-   "title": "Cleveland Cavaliers: Meleek Thomas — Cavs Left It All Out There, ECHOES Donovan Mitchell's Message",
-   "link": "https://www.youtube.com/watch?v=EPt7s3762sE",
-   "date": "2026-11-19T03:54:02.000Z",
-   "id": "EPt7s3762sE"
-  },
-  {
-   "src": "Cavs Roundtable",
-   "title": "Cleveland Cavaliers: Kenny Atkinson Displeased With Cavs Perimeter Defense, But Encouraged By ENERGY",
-   "link": "https://www.youtube.com/watch?v=yz_-sGIv6jM",
-   "date": "2026-11-19T03:49:29.000Z",
-   "id": "yz_-sGIv6jM"
   }
  ],
  "highlights": [
@@ -707,13 +693,6 @@
    "link": "https://www.youtube.com/watch?v=QOwVF674HpY",
    "date": "2026-11-21T03:31:30.000Z",
    "id": "QOwVF674HpY"
-  },
-  {
-   "src": "NBA",
-   "title": "GRIZZLIES at CAVALIERS | FULL GAME HIGHLIGHTS | November 18, 2026",
-   "link": "https://www.youtube.com/watch?v=D1heFUFyjug",
-   "date": "2026-11-19T03:04:34.000Z",
-   "id": "D1heFUFyjug"
   }
  ]
 }
