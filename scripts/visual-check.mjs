@@ -50,7 +50,7 @@ for (const [dev, vp] of SIZES) {
         const rgb = c => { const m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(c || ''); return m ? [+m[1], +m[2], +m[3], m[4] == null ? 1 : +m[4]] : null; };
         const bgPage = rgb(getComputedStyle(document.body).backgroundColor) || [255, 255, 255, 1];
         const op = e => { let o = 1; for (let a = e; a && a.nodeType === 1; a = a.parentElement) o *= +getComputedStyle(a).opacity; return o; };
-        const pinkish = (c, o) => { if (!c || c[3] === 0) return false; const a = c[3] * o; const [r, g, b] = [0, 1, 2].map(i => c[i] * a + bgPage[i] * (1 - a));
+        const pinkish = (c, o) => { if (!c || c[3] === 0) return false; /* Nov 29 (Luka): #D6335A is the approved dark-mode red, not faded wine */ if (c[3] * o > .95 && Math.abs(c[0] - 214) <= 6 && Math.abs(c[1] - 51) <= 6 && Math.abs(c[2] - 90) <= 6) return false; const a = c[3] * o; const [r, g, b] = [0, 1, 2].map(i => c[i] * a + bgPage[i] * (1 - a));
           const mx = Math.max(r, g, b) / 255, mn = Math.min(r, g, b) / 255, l = (mx + mn) / 2, d = mx - mn; if (d < .12) return false; const s = d / (1 - Math.abs(2 * l - 1));
           let h = mx === r / 255 ? ((g - b) / 255 / d) % 6 : mx === g / 255 ? (b - r) / 255 / d + 2 : (r - g) / 255 / d + 4; h = (h * 60 + 360) % 360;
           return h >= 315 && h <= 352 && s > .25 && l > .45 && l < .93; };  /* wine's hue family only: true reds (minus numbers, hue near 0) are allowed; light or washed-out wine is not */

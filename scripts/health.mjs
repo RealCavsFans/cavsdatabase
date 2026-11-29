@@ -70,7 +70,7 @@ else { if (days(LK.checked.slice(0, 10), today) > 9) problems.push(`The weekly l
 }
 // 8. possession accuracy: our play-by-play counts vs pbpstats for every archived game (scripts/check-poss.mjs)
 /* Nov 16 (Luka): the NBA game store vs ESPN's box scores (scripts/espn-check.mjs), and sanity checks on the counted league rates */
-{ const ec = await J('data/espn-check.json'); if (ec && ec.games) { const bad = Object.values(ec.games).filter(x => x.diffs && x.diffs.length);
+{ const ec = await J('data/espn-check.json'); if (ec && ec.games) { const bad0 = Object.values(ec.games).filter(x => x.diffs && x.diffs.length);/* Nov 29 (Luka): the NBA's box score is the one we trust, so ESPN crediting a turnover or steal differently in other teams' games is a note; only a Cavs game is a problem */const bad = bad0.filter(x => /CLE/.test(x.g || '') && !x.reviewed);if (bad0.length > bad.length) notes.push(`ESPN credits differ from the NBA's in ${bad0.length - bad.length} game(s), NBA kept`);
   if (bad.length) problems.push(`NBA box score differs from ESPN's in ${bad.length} game(s): ${bad.slice(-3).map(x => x.d + ' ' + x.g + ' (' + x.diffs.slice(0, 2).join('; ') + ')').join(', ')}`);
   if (ec.sanity && ec.sanity.length) problems.push(`League rate sanity check: ${ec.sanity.slice(0, 3).join('; ')}${ec.sanity.length > 3 ? ' and ' + (ec.sanity.length - 3) + ' more' : ''}`);
   if (ec.pm && ec.pm.flags && ec.pm.flags.length) problems.push(`Box +/- differs from the NBA's by more than 1: ${ec.pm.flags.slice(0, 3).join('; ')}`); } }
@@ -80,7 +80,7 @@ else { if (days(LK.checked.slice(0, 10), today) > 9) problems.push(`The weekly l
   if (off.length) problems.push(`Possession or point counts differ in ${off.length} game(s): ${off.slice(-3).map(x => { const r = x.nba || x.pb; return x.et + ' ' + x.opp + ' (possessions/points, Cavs then ' + x.opp + ': ours ' + x.ours.cle.join('/') + ' · ' + x.ours.opp.join('/') + ', ' + (x.nba ? 'NBA.com ' : 'pbpstats ') + r.cle.join('/') + ' · ' + r.opp.join('/') + ')'; }).join('; ')}`);
   else notes.push('possessions match NBA.com (' + G.filter(x => x.nba).length + ' games) and pbpstats (' + G.filter(x => !x.nba).length + ' more)'); } }
 // 10. box score accuracy (Nov 1): scripts/bbr-check.mjs compares each finished game with Basketball Reference
-{ const bc = await J('data/bbr-check.json'); if (bc && bc.games) { const G = Object.values(bc.games), off = G.filter(x => x.status === 'diff'), miss = G.filter(x => x.status !== 'diff' && x.status !== 'match' && (now - Date.parse(x.et)) / 864e5 > 3);
+{ const bc = await J('data/bbr-check.json'); if (bc && bc.games) { const G = Object.values(bc.games), off = G.filter(x => x.status === 'diff' && !x.reviewed)/* Nov 29: a difference checked against the NBA's own box score is settled */, miss = G.filter(x => x.status !== 'diff' && x.status !== 'match' && (now - Date.parse(x.et)) / 864e5 > 3);
   if (off.length) problems.push(`Box score differs from Basketball Reference in ${off.length} game(s): ${off.slice(-3).map(x => x.et + ' ' + x.opp + ' (' + (x.diffs || []).slice(0, 3).join('; ') + (x.diffs && x.diffs.length > 3 ? '; +' + (x.diffs.length - 3) + ' more' : '') + ')').join(' · ')}`);
   else notes.push('box scores match Basketball Reference (' + G.filter(x => x.status === 'match').length + ' games)');
   if (miss.length) problems.push(`Couldn't compare ${miss.length} game(s) with Basketball Reference: ${miss.map(x => x.et + ' ' + x.opp + ' (' + x.status + ')').join(', ')}`); } }
