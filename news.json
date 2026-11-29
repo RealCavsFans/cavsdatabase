@@ -1,12 +1,6 @@
 {
  "articles": [
   {
-   "src": "cleveland.com",
-   "title": "Cavs vs. Heat: preview, odds, injury report, TV",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVndDOFlrZ0hhcU5tcG9OV3RqTWw1QmJISXZKdEs3U2p2ODlJdXNObVdjZDhDM0lUR0hLTThpei1CUjNOVkx2d3U0c1R1YXJval84MHdYUEoxYmloN0tNUWFNQmFoVG4yNXZMWF9UTVpoUlBFYTJxU0NpMjBWZ1VEVEZ3Z09Mc1ZTdFRlZk9lQQ?oc=5",
-   "date": "2026-11-29T10:00:00.000Z"
-  },
-  {
    "src": "Fear The Sword",
    "title": "Cavs vs. Heat: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/54885/cavs-vs-heat-how-to-watch-odds-and-injury-report",
@@ -19,22 +13,10 @@
    "date": "2026-11-29T00:51:36.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "When The Cavaliers’ Shooters Go Cold, Movement Must Become The Answer",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3drRkZvMXdOSWVqVHNOQjYxcTJvTjFxLV9nRy1tMDBoNktZdGlGWU8zdnlTRG0xbzgxcHJuNEN6dXFnSXF1WDVrM0JCTGs2ZGtNZll1X3FFZnM2aTVWRFhXeVRqdDZSenl4dFotMnFKOFV5M0dSNHZtY25uVnJPdDZLNWtCc2tWZ2xGTEFyRFpsbnlUZ1dDLXVIUDJiOGxXOWZKb0lWMDZtRERHTy10MVRJLUxORTQ2ZkE?oc=5",
-   "date": "2026-11-28T21:30:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "And-Ones: Livingston, Quinones, Wemby, France, 2027 Mock",
    "link": "https://www.hoopsrumors.com/2026/11/and-ones-livingston-quinones-wemby-france-2027-mock.html",
    "date": "2026-11-28T20:24:47.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Two Games Added to Cavs Schedule After Missing NBA Cup Playoffs",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDBKWk9LcWNFdW9DenlscmgwZ3Fnd250LXE1UEdjOENwV0FCd2k3akZzMkx1OFFkbUkwOGE4bDY5dVNENUZiR21IZl9jV09OVzhRUUFkaE8tRmNDU2JOX0JjMWtXUTh5bFgwTDRmVHBGRDdJTUlhem9qRU1EODNSekVmcDRIa3YycDh4LXViYWs5bUkxaEtNZmhyd0VmX2dPMXF1SXVaTEhxNU5wNnltWUlObkw?oc=5",
-   "date": "2026-11-28T16:30:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -49,6 +31,12 @@
    "date": "2026-11-28T14:08:25.000Z"
   },
   {
+   "src": "Cavaliers on SI",
+   "title": "The Numbers Behind Cleveland's Defensive Regression Should Concern Every Cavaliers Fan",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVpfNlRLNk5fVDhVV3FzN0w4Vl90ZHZxWXJBcEZ4OFZCUmFPTVB3UjZFc2x0TTd4VzNTeHNBU2xxLWM5Z2JLWG1FaVRFTzB2V2lvUEtiNWR0SUFiYnU0c3B5aXFsTXo1U0NEMW5UY1l1c0ppOGhLM0FhTlNFcGZIMEFsUUxmOFMxRi12dzctTnJKcVNUNFhXM0N2NENvamF5bFFkMVpva0RHdUVyMThfY1NmQnlFVHVTRVVpdmhpbmZYSXQ1Z3BFNVBIeXRZSXZTSE5R?oc=5",
+   "date": "2026-11-28T12:00:01.000Z"
+  },
+  {
    "src": "cleveland.com",
    "title": "Cavs’ NBA Cup fate officially determined",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclRYZm5zZDIwVWdKNzhEeW8ya2FPVHVLSjR3ZDFxaU5aa05TVEQ5Zlo2X3psWldpbm1hM0gzNzVFa1lpeHFaMzBRbC1rWjZLLTIxb3kzRktPeE4tV1N3QlhiWkhFWnRSZmc0VHlNSUtFeDdiMWUwVHRkTDVvMlF0aWhKblA5QUFrQUJB?oc=5",
@@ -56,21 +44,9 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "3 Cavaliers Who Could Become Trade Candidates if Cleveland’s Season Doesn’t Turn Around",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmpLZTNFcGRNOW8tSkhHei0tSkhwRE01TkVUSE5MSHpNTmVIajd4ZkVaUF9LdkFEdUJTbHZjaGxtOFotUVIyUGxQQ0M5NWRTMUFBZFBkak5tUGJsVl9aYzFXa3ltRTlJVTdiWElDWUY5OTN2Y2ZfaUxlWEYzaFhNeVVvXzFKZVU0QWpnc1d4bUxGaGU3ZzFNTmJER0xLYk5WTVR4dGNfeG9jRE10X0VoekJFWGdFd21wMURocVJzdEZhaTFWUENsMnFNS3VNSlozX04xQQ?oc=5",
-   "date": "2026-11-27T22:00:01.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
    "title": "Cavaliers' Upcoming Home Stretch Will Put Their Contender Status to the Test",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFFETVNYRzBvVDg4b0pOdUtqZm45b1NxdXBrVzdlRnN3NzZxUFRpd2psLU1VSFNMZGFjb0lwb2wtcjRXTlZwY0tmM0xRQ2hRS1h3MDNmVWR3aW5NU0FiWHBydktXUy1vVlBlQnZEQmw1UHI0R1g2d1c0YW04QkE4X2M5VUUyT1JIS0Vjb1Z0M0hYSF90Y19zb0t0aHhnWDF3M04zc2djRG5yWURZT3NhNTJrT0Z3T0tlaU8yN0pIWGpfNlpz?oc=5",
    "date": "2026-11-27T20:21:09.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "3 Things That Should Be On Cavs Holiday Wishlist",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlVPWklpSlpyWnAtbEg2TTB0UjFxZVRXVV9KMDZhdHdzbUs0U2gxRTNxTko1a3liQ3R1MFpMVEVwd2JzVnp5ZUk1RmRVRUgtWjlXTkhva0RjVTBQYjlqd2hzeXRFMmFvRUlQNFBQa0ZocmsxTnpvMFFVaWpWNWI4dFdUNmFRQ1dJTk5VcVR6WTFDS0gwYkQwMjdnXzFrSmNT?oc=5",
-   "date": "2026-11-27T18:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -89,6 +65,12 @@
    "title": "Game Night Observations: Another Meltdown at Madison Square Garden",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjFlNzVOU1VkRjY4V01wb2tZMjYwZmlaTWkzRDhEMlVqcmxxajZqSDd5R0Y5aFVRMFRETDEwN3NzWE82SzVlcEJsU3pLRG5kaDZEMktjbG82NHpVaWpwQ2psU1NDdTI0TjZpS1FNcVVOMlVJblF4dFotRTduendFWUJlZw?oc=5",
    "date": "2026-11-26T12:43:30.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "3 Reasons the NBA Should Start Scheduling Games on Thanksgiving",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkF1MTVZYXF3N3RubHZFeTNTZVA2WE1DRVRwZHhwWC0xUjgwNUtqajFuV0tMMUFPcER5ZUtoU1k5ckFWWTdFUjZGcTV2OTFxMWVqVVVzMmFMYVJ6T21PN0RpcDRNc3Brck1WbnE2ejQ5eHB6TEV6d1dGSUs2OF9Od2xCOG5jU1FlUmFockM4eHc3ZXVaTHFTcnp5LVNXZ0pwTUkxd1cyRHgxNE9GSWpNeEdGUWw?oc=5",
+   "date": "2026-11-26T12:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -164,12 +146,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "The Cavs are talented enough to compete in the East, but they might be missing the right kind of people to do it",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQU9WY0ZmUk1WS1p6Z2YyVVNCMkthRl9iY2liN0lWWXFWRE9kVk93WGhXeGFrZVpLUS14dnQtdzVnRjU4RXllWHktM3dEY29saXMwclRDaGhJZXBPeVU3RHl4RDk3cjZrXzJRZTdoZzNZaWhZaXdZdVU1QjhlVTUxM1pXY2tLVFg3Y1d4d2ZnQkkyYl9XSi1kRHFuN25vNGxScXM4am5vcW53aFZxSlBIZEdUODZZT2RTMXlYdlhrTlNwd2tPWEg2OThSaXpzTkNzNUtLTWh4TG9xdGpNMWJfRTctZktOcHhOQXJj?oc=5",
-   "date": "2026-11-25T11:30:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "The Cavs’ decision to trade for James Harden solidified their identity. Now they must figure out how to make it work",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVDdMU1hTZnNNeG5BRkY1Wk82dnNxeWJvNFlfN0VyRXlpdnFvRmdZRWtXVFRYMFhHaDUzelJ0QjFGSndJQkpnSFVsSHRIQXRHMHM4OVNqUUVSLV9TOVNVQ3NScGU0Ulo5X3gwVWt4QVZ5OWdUcGl2UVdQbUhiWkZibHZVR3pMX0t1S3FMUnQ4MGw3bW9XUGtULVdWanM5V3RtYlNLMkhKUVFTdXB0SnlQb2pGNHJUTXJ0WlBCS3VhWFN1OW03NkwxejZndDlacUFvV0NPcTV1blNpTWdkY0ozTWpSODBUVkV1NWdfc1pucw?oc=5",
    "date": "2026-11-25T10:30:00.000Z"
@@ -224,9 +200,9 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "James Harden’s 50-Point Game Created a Bigger Cavaliers Question Than It Answered",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzUwRGRud2V4a0kxWWpxeWhWVTc2MVpJWXlRVFBGZFdPS0hITTZUS29NTHB6ZURrSkhFcmNpNmxvaFd2UTI1OGI1VlpJMF8zNUNxX1ZETHNEUjBOem5KX0F0QllPdHlxZVlKMVJ6bnE5RHMzSXJMNXNuVjBxVW9hVGowUjNueEFQVzk3TklSb18tV2tYRUR3ampuamZGU2ZjTTRGSGMwOGJhSE1yRHgybV9XMzNyMDl5UFdSbUFyeVZXRDRvUWtKRXd6azg?oc=5",
-   "date": "2026-11-23T20:30:00.000Z"
+   "title": "The Cavaliers Have a Donovan Mitchell Problem That Goes Beyond His Scoring",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1FBdmRsVXZzcURSMUdZdjNUeklvWktmLWctc21fSGRZVlJ5VFI3TWdGc0hDRl91bHFXTy10YW1UZUJEVThwX3lJdERIZjdjUFN3a3ZOYWxBQkJWdHBGbkJBbl9GMjJJUTFCQzRweWdxdnZtN0RMdDEtY0xGeVlFVWNoN3RRd1o1YXBFeHk4OHlXeERyUHlEVnFwN0s1dTdJT0cxUTM3VWJGdVQ5WE1YbkhtT21TcENPRlItOXNyNlBnUlk?oc=5",
+   "date": "2026-11-23T22:00:01.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -241,10 +217,10 @@
    "date": "2026-11-23T18:34:53.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "This Player's Recent Shooting Offers Cavaliers Signs Of An Offensive Turnaround",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWdzRXB3UDNaejdTVHE3eUs1NjdzeGlGX3FzLWpzN3JjdVVUVmNpZFFhTmlibTNUNWR4R3JCMXZOMkxYVFZ1bHhaMzQ5MDNkcGNLZU1sMUNPNFI0aTdIM3BKb0htbk9qVDdDMVl4dXZPOUNkUWdERkl3UWdmdVEyTFR2VTlocURlejFpS1kyZ05UMW91TUZqaDcyVVhtbnkwR1prMjUyYUNaaDBzX19MSmJNQTRWc1c4Rl9sT0xaY0gzU1BvVkN2dlV3?oc=5",
-   "date": "2026-11-23T14:16:53.000Z"
+   "src": "cleveland.com",
+   "title": "Cavs at Bulls: preview, odds, injury report, TV",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGVGUzJiU0ZoZlczLTE2Q21odks2d1hxdFIwbngwREhlVElRQXp4RW14QW1GbzFuSFdjZWVja3cwLVZfOS1fVVRYN0tVSFY4X2dWNDVGODNacWZtVml0OTJjUjlReEFqMU1BTktTZTQ2cmlseUt2S3hLb05LX2VMT0NQaHZFaDBqR1BRWHlHVHo?oc=5",
+   "date": "2026-11-23T10:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -253,10 +229,22 @@
    "date": "2026-11-22T18:21:05.000Z"
   },
   {
+   "src": "Cavaliers on SI",
+   "title": "Why Cavs Fans Should Remain Skeptical of James Harden After His 50-Point Explosion",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlJQZVczeTBESjZGWDhuZjRZZXFlZm9Eb1RQVWY4YmllZGJxOE9fT21kbW55dEd0SEkwRmhRa0hleUVFMWVsTkJHdUhHMGFWMmI1YzVFZDhhLUdtVkcwbllFNlgxQ2xEWWpIdkJVUlpkVTh5UlhveERVd19WVTU1cE90eUVRNkRrSXJpRlRSYTlZclJVWDdhWEJLMkRkU2tta2NWMXp3b0h2SzhRcm5SR2dwTnRxYnJKd2hrbE1JczlGSUV2UUZja1dCM01uZw?oc=5",
+   "date": "2026-11-22T12:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Claxton, Hezonja, Austin, Cunningham, Haliburton",
    "link": "https://www.hoopsrumors.com/2026/11/central-notes-claxton-hezonja-austin-cunningham-haliburton.html",
    "date": "2026-11-21T17:04:11.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers’ Latest Loss Revealed a Problem They Must Fix Before the Season Starts To Heat Up",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa3FibWZEN3BQaFdpSlFqeXBSSnc2Nk9ST3JtRlZ5ei1mZkhqSnljOHNwRHNEaGJsUHRFQzQtVGNJZ0N0SGdKemFpQWw5eFdrcXdFWFF4Yk9zZEQwaDFmTjJWSVphZ3MtaGpVQXAwSHdfQ1EycVRFbWI4Y2xvX1BhdGdGb203T2JHM1N4dFBlS1R1UUwyVlU0dUF6VzlWbUNGUUhaSzYtc0N2dXgxQm54cl9BcUJWOWpaVHQ4ay1DdnFubmVsVWZmNTUyUVJnM3pIeXhpZkg4UE8?oc=5",
+   "date": "2026-11-21T17:00:03.000Z"
   },
   {
    "src": "The Inside Shot",
@@ -269,6 +257,12 @@
    "title": "Cavs’ Croatian Heritage Night showed Mario Hezonja that he’s never too far from home in Cleveland",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORVg3UHA3eHMtVW1QNEMxOS1pNU54NVVCTWxjRUQ1UVphamRLWGJPdXFibnJkcEdpZUVpdlkxZVdvZ1hNWGh6OXFfMUlHcVlpdXlZajJ2U2J4eTQ2YTFSTHBILVE1Nm04YlU3WHY1QkxrRlVhcTlVa05hZl94WDdWNGlTbTVoWjNhZlJOcGgzMDVaOTZseUNNc2hYdjRBOE5QMnluXzJZQjN1dTRCYkN6UTc5VG44TjBBNG1sbjZwdHF3dW1zUDc0YnRucmYxZWRvU2N6QjBR?oc=5",
    "date": "2026-11-21T09:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Meleek Thomas Flashes Disruptive Defensive Potential in Cavaliers’ Win Over Pacers",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHdYSDd2SlJuTUNRVmdRVHVvNDJHVXA4b3psTllHaXRJU1FqcUdoWFZsckR5WEhpTVVGNjFHRVZsM3V6YS1TeUlzaU9hVF9tSklDUHRkR0tvcmx0ZTNEZE4wTl9BU1d4ZS1waEZqLVF3UUVET05CVE1UWTlNMUhDTWhZLTl1OEFTWlkwclhEakV6WlR2VHNZUlhxaVI4dkp5Q3J0NWRvUUI2dnR3blBjRUdqNVA0emVWazgySEY5RmxCY2o5bFBaUkx2bkM?oc=5",
+   "date": "2026-11-21T08:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -302,8 +296,14 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "Has Thomas Bryant’s Surge Given the Cavaliers Reason To Trust Him As Their Third Big?",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVEYxZWxtU0pGclBneDcwZGNwMzZ0R0lOX0t5Qm02YVpJejVYb0otWDdhSUFRS2dxeGNhQnNhZmdrNWZpOEkzbHB4X2NrUFdUZjB6czgtRFN3LUk0MVhzV1o5VWNtRFIyRnpKbU9veElaWjBpT0NqVnpVNGx0ZFpTeHk5VVNOeUxoT0pnaUNGV0M0Qy1leS1Zaks3SnJjZHVQU0RBUkQyN0FaN3AzVTFtRk1YRHFoWXBtWXk0aUo0TkVpR0RpTVlWY0pWZFVRM3hR?oc=5",
+   "title": "Cavaliers vs. Pacers: How to Watch, Starting Lineups, Injury Report and More",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmhJelN5MlVxcThYMXVzYWRaUjVZZU5KU0tjdWI1anZINFFDY3UzYUlYVFNZZEF4UTJnWXl4bmxxVHl6NnhZclM2LXJkbUlIQkxuSnA3N0dGTnRUZWZkekE5R1BqWHBNX3J1WFZfLXNITURTRVhocU9DeHJyUlB0RGdBbkJMUFpFWENaeTdiWTZXQ3hDdXhhRzBtZkRSTklKdjVSMmlVQ3duNlpMamotLXdxN25XMlZLLW1DaFpuUGk?oc=5",
+   "date": "2026-11-20T08:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Will Cavs’ Peyton Watson play Friday vs. Indiana Pacers?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFFoZnRrY0M3MXBFVHFXTlBIOVdmeG1PelYwSTRReTdhSnhZTXhIcVctTjVTOWpLWnEzM2pHajZWWXM0NTI4NkRiZm00YUhKR0lqdF8zOFctdVlhcjF3Y1BYdFlRajF2bC1xYmhVNTdzWTFwRjg1eF9JLXFLZUJCMG9zaGVOMzNqdENUV2R1eVFwR3BOMXNPbmMwZGx3dw?oc=5",
    "date": "2026-11-20T08:00:00.000Z"
   },
   {
