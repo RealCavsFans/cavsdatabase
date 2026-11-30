@@ -5070,37 +5070,7 @@
   "status": "final",
   "score": "119-124",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Kenneth Gardner",
-    "75"
-   ],
-   [
-    "Referee",
-    "Erik Aellig",
-    "4"
-   ],
-   [
-    "Umpire",
-    "Austin Spiker",
-    "43"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    29,
-    29,
-    20,
-    41
-   ],
-   "opp": [
-    36,
-    20,
-    32,
-    36
-   ]
-  },
+  "top": "Donovan Mitchell: 27 pts, 4 reb, 9 ast",
   "out": [
    "Nae'Qwan Tomlin",
    "Evan Mobley"
@@ -5277,7 +5247,37 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 27 pts, 4 reb, 9 ast",
+  "qs": {
+   "cle": [
+    29,
+    29,
+    20,
+    41
+   ],
+   "opp": [
+    36,
+    20,
+    32,
+    36
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Kenneth Gardner",
+    "75"
+   ],
+   [
+    "Referee",
+    "Erik Aellig",
+    "4"
+   ],
+   [
+    "Umpire",
+    "Austin Spiker",
+    "43"
+   ]
+  ],
   "boxSrc": "NBA"
  },
  "2026-12-01": {

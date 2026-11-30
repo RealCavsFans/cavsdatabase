@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Cavs lose nail-biter to Heat, Mitchell scores 27 points",
+   "link": "https://www.fearthesword.com/cavs-scores-results/54907/cavs-lose-nail-biter-to-heat-mitchell-scores-27-points",
+   "date": "2026-11-29T23:09:30.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs provide injury update for Evan Mobley",
    "link": "https://www.fearthesword.com/cavs-injury-report/54904/cavs-provide-injury-update-for-evan-mobley",
    "date": "2026-11-29T21:00:49.000Z"
@@ -199,12 +205,6 @@
    "date": "2026-11-24T10:30:00.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Diving deeper into Cavs 122-108 loss to Bulls: Cleveland’s defense finds a new low",
-   "link": "https://www.fearthesword.com/cavs-analysis/54806/cavs-diving-deeper-chicago-bulls-cleveland-cavaliers-donovan-mitchell-defense-james-harden",
-   "date": "2026-11-24T05:12:59.000Z"
-  },
-  {
    "src": "Cavaliers on SI",
    "title": "The Cavaliers Have a Donovan Mitchell Problem That Goes Beyond His Scoring",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1FBdmRsVXZzcURSMUdZdjNUeklvWktmLWctc21fSGRZVlJ5VFI3TWdGc0hDRl91bHFXTy10YW1UZUJEVThwX3lJdERIZjdjUFN3a3ZOYWxBQkJWdHBGbkJBbl9GMjJJUTFCQzRweWdxdnZtN0RMdDEtY0xGeVlFVWNoN3RRd1o1YXBFeHk4OHlXeERyUHlEVnFwN0s1dTdJT0cxUTM3VWJGdVQ5WE1YbkhtT21TcENPRlItOXNyNlBnUlk?oc=5",
@@ -356,8 +356,15 @@
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Heat",
    "link": "https://www.youtube.com/watch?v=UbOPpRAFsXI",
-   "date": "2026-11-29T21:53:34.000Z",
+   "date": "2026-11-29T23:45:13.000Z",
    "id": "UbOPpRAFsXI"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers Fall as Controversial Giannis Antetokounmpo Calls DECIDE Result",
+   "link": "https://www.youtube.com/watch?v=0CcjeHt6sFE",
+   "date": "2026-11-29T23:38:12.000Z",
+   "id": "0CcjeHt6sFE"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -372,13 +379,6 @@
    "link": "https://www.youtube.com/watch?v=EQOeIOaPXoo",
    "date": "2026-11-29T16:55:02.000Z",
    "id": "EQOeIOaPXoo"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Face the Miami Heat at Rocket Arena",
-   "link": "https://www.youtube.com/watch?v=0CcjeHt6sFE",
-   "date": "2026-11-29T03:31:52.000Z",
-   "id": "0CcjeHt6sFE"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -606,6 +606,13 @@
   }
  ],
  "highlights": [
+  {
+   "src": "NBA",
+   "title": "HEAT at CAVALIERS | FULL GAME HIGHLIGHTS | November 29, 2026",
+   "link": "https://www.youtube.com/watch?v=7zlyFX_dCow",
+   "date": "2026-11-29T23:37:26.000Z",
+   "id": "7zlyFX_dCow"
+  },
   {
    "src": "NBA",
    "title": "CAVALIERS at KNICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 25, 2026",
