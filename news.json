@@ -31,12 +31,6 @@
    "date": "2026-11-30T10:00:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Are Kenny Atkinson and the Cavs’ stars enabling each other’s struggles? Wine and Gold Talk podcast",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVFZOdnM4X2hWcDZiWmloWGlXVUZ4ZmZOdnc3SEdSSFppN253bzF2TVRlTUs5VXhOTHZEV3diM3FBNFBpaU1FRm02Y21UQWVYVkNkX3VyNFVaV2w1M091aTA5aWpKT2xvVGdrYkRHSmEwdnBCZERReEtxXzBUdjZYbllkbGNiVHZ4NUFJZDZUWGtWSEg1YUhJWlljelJhVXpZdUVKNk5ha2ZlNW9HcERTTzZqaXFya19OSVpQNU95VU1RUU04N0ZmZDNldXVyWWtxRmRoSFJn?oc=5",
-   "date": "2026-11-30T10:00:00.000Z"
-  },
-  {
    "src": "Fear The Sword",
    "title": "Diving deeper into Cavs 124-119 loss to Heat: ‘The season’s not over’",
    "link": "https://www.fearthesword.com/cavs-analysis/54911/cavs-diving-deeper-cleveland-cavaliers-miami-heat-donovan-mitchell-giannis-antetokounmpo-jarrett-allen-meleek-thomas",
@@ -205,12 +199,6 @@
    "date": "2026-11-25T10:30:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Cavs at Knicks: preview, odds, injury report, TV",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVy1zbnBJVEpkbkFLZmVGaHNDSzFBMmRkQTYwZjdPTmpzZHJxbGRwazROeFNqY1hQUWZLMjhoYXdiMllNaHpEbEtnMlY3NTJock9TYUl5TFBHQkMzRjQtbXRsenRwa0Itd1BQWVAwX3FodVNBc1h2U2wyMVNfWFhCNDhTdUtFMkswWWxfcmEwR0U5TDFf?oc=5",
-   "date": "2026-11-25T10:02:00.000Z"
-  },
-  {
    "src": "Cavaliers on SI",
    "title": "These Cavaliers Players Aren't Living Up to Expectations in Their Current Roles",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXoyQ3pmM2dCVXNaVTBuUFNtaHVtcWFPdDJPTjdndUtvaUdfYV9zQWY0RnpGSWoxaHhOQUktTktJZEViUEZ3VU02cW1abGxhYVloV3VuMWZad0hCZHM2OVJfSmRuVmlFMWV2d0xGcnFmYmhPaERLdURLMW1iUWNnSXozd3ZoSmlPSXp5ZjRiS05TXzlIRVFXYzY1VHNLYkpuczhsRGZiS1ZiYlhvbkVYTzRqQjd1SFZIa2o0S2FCVHY5aUhEbFZYQWV3?oc=5",
@@ -289,6 +277,18 @@
    "date": "2026-11-21T08:00:00.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Inside James Harden’s ‘vintage’ performance — a night where he passed Kobe Bryant for 50-point games",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVnEwSnhnZlFCNkZRbEtqRW9oakFrb3pUTkJnckFRZUs2VHFlR04wWHBYQnpKZlU5ZnNhSU5DLUFFakpBdEZyWVNQdDg2R1JpaFZkWkREeXpDcDZFNWlFSmpoNVFqTkQtNzFBcXJpd01CS0dXWlZ2VUkxb3ktSElCWnFpWHQ3bXo3UDVndlVDLWRMc3R3Y3h0eGhqVHg5YXh0S2o1T3Z0Tnp6a3NPQVY5Wl9Pb0lZNGV3WnFhTHFFUnVxMEVvUEJMa3gzdXRYZ29Uam5IcVpn?oc=5",
+   "date": "2026-11-21T08:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs’ Croatian Heritage Night showed Mario Hezonja that he’s never too far from home in Cleveland",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORVg3UHA3eHMtVW1QNEMxOS1pNU54NVVCTWxjRUQ1UVphamRLWGJPdXFibnJkcEdpZUVpdlkxZVdvZ1hNWGh6OXFfMUlHcVlpdXlZajJ2U2J4eTQ2YTFSTHBILVE1Nm04YlU3WHY1QkxrRlVhcTlVa05hZl94WDdWNGlTbTVoWjNhZlJOcGgzMDVaOTZseUNNc2hYdjRBOE5QMnluXzJZQjN1dTRCYkN6UTc5VG44TjBBNG1sbjZwdHF3dW1zUDc0YnRucmYxZWRvU2N6QjBR?oc=5",
+   "date": "2026-11-21T08:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Eastern Notes: Harden, Pacers, Okongwu, Daniels",
    "link": "https://www.hoopsrumors.com/2026/11/eastern-notes-harden-pacers-okongwu-daniels.html",
@@ -360,7 +360,7 @@
  "videos": [
   {
    "src": "It's Cavalier Podcast",
-   "title": "REACTION: Cavs vs. Heat",
+   "title": "Cavs BLEW a Late Lead vs. Heat… What Went Wrong?!",
    "link": "https://www.youtube.com/watch?v=UbOPpRAFsXI",
    "date": "2026-11-30T11:48:07.000Z",
    "id": "UbOPpRAFsXI"
@@ -602,13 +602,6 @@
    "link": "https://www.youtube.com/watch?v=I8EvlUEkowo",
    "date": "2026-11-20T17:23:04.000Z",
    "id": "I8EvlUEkowo"
-  },
-  {
-   "src": "The Chase Down Podcast",
-   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Drop Tough Loss to Memphis",
-   "link": "https://www.youtube.com/watch?v=zibROQu0zV4",
-   "date": "2026-11-20T15:15:08.000Z",
-   "id": "zibROQu0zV4"
   }
  ],
  "highlights": [
