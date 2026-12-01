@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Hoops Rumors",
+   "title": "Cavs' Norchad Omier (Foot) Expected To Miss 3-6 Weeks",
+   "link": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
+   "date": "2026-12-01T19:58:29.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "Amid On-Court Struggles, Cavs Players Are Still Helping Cleveland Community Thrive",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ4Zk1nZDc1OVFFRG5MREt5OVZMYlpkWGhCSU5FVXpLWWpJU0V3UE9zeVlBRXNzUGZPc0pHblVkcTg3TVB0RTJDYWxpRWtyMGZpQl9iek9yamdFZmtHVFE1Y296Nm4yVUlqZ2pnQVJmaUtGZU1ZUzAwczJiVWxBdGFLUXFVd2NmeWZOclZCUzhHMzdiRDhPQUJxc1FmYVhSUmZreGlUUGR4NzltU1dyMGM3dEwwc0dUSzM1a2YyUWRMc1A5RlFXWDRVVjI?oc=5",
@@ -200,12 +206,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "Has the Cavs’ optimism crossed into delusion? Wine and Gold Talk podcast",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEhMaGxBckY5NGJ2dGg1S2RKb0l3RTc1clBQZFNWUFpRMXJXdm9jM09HOWVQUU5hWEVDN1FUbUJzRFVILWxoelBpTnNWTXZqTUJqUDQtV2FYak9mTjhXUVpya3Z6YUhLVWdZZS04TDdGeElxVmRfemRJV25fMkJmVGFKdXdUWDNldnZPNFNBNDRUNTVtTThSQzFDMDgwZ2Z1SWhHREhEMy1WTjlFV3hHOExmd0o?oc=5",
-   "date": "2026-11-26T09:00:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Who are the Cavs? They’re still trying to figure that out",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGgxMGIxekFVV1U4TGRWbVJBQ2NsU3JobjhFb0FKT3VnYjJ6bDV2dzV4b1c4YmRSTjltYTMtN1BiWHZ4NTg4ZGVTTDJxNEMzS3VoMkhXUlJ6VS1ER0tOUWI3T0d0dnJ1OEk5NWtJS2RoeFoxZUFlbHl1UnlrYTdnT1JRWUJCYURyQTlpd3FDSzZDd3B0TEVxODZfUlpmUjFm?oc=5",
    "date": "2026-11-26T07:22:00.000Z"
@@ -289,6 +289,12 @@
    "date": "2026-11-23T18:37:30.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Cavs at Bulls: preview, odds, injury report, TV",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGVGUzJiU0ZoZlczLTE2Q21odks2d1hxdFIwbngwREhlVElRQXp4RW14QW1GbzFuSFdjZWVja3cwLVZfOS1fVVRYN0tVSFY4X2dWNDVGODNacWZtVml0OTJjUjlReEFqMU1BTktTZTQ2cmlseUt2S3hLb05LX2VMT0NQaHZFaDBqR1BRWHlHVHo?oc=5",
+   "date": "2026-11-23T10:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Five Two-Way Players Making Early Cases For Promotions",
    "link": "https://www.hoopsrumors.com/2026/11/five-two-way-players-making-early-cases-for-promotions.html",
@@ -333,6 +339,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Another Cavs Injury Blow: Norchad Omier Out 3–6 Weeks",
+   "link": "https://www.youtube.com/watch?v=xmE_Aq4S2wU",
+   "date": "2026-12-01T20:04:08.000Z",
+   "id": "xmE_Aq4S2wU"
+  },
   {
    "src": "Locked On Cavs",
    "title": "PREVIEW: Can the Cleveland Cavaliers SPOIL Tyrese Haliburton's Return?!",
@@ -472,13 +485,6 @@
    "link": "https://www.youtube.com/watch?v=DRoXAIIXzzU",
    "date": "2026-11-28T19:35:49.000Z",
    "id": "DRoXAIIXzzU"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Random Iman Shumpert #cavs #clevelandcavaliers #cavaliers",
-   "link": "https://www.youtube.com/watch?v=OTqZ6rxJqbk",
-   "date": "2026-11-27T23:24:21.000Z",
-   "id": "OTqZ6rxJqbk"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
