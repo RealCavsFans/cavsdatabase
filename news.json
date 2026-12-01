@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Cavaliers on SI",
+   "title": "Amid On-Court Struggles, Cavs Players Are Still Helping Cleveland Community Thrive",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ4Zk1nZDc1OVFFRG5MREt5OVZMYlpkWGhCSU5FVXpLWWpJU0V3UE9zeVlBRXNzUGZPc0pHblVkcTg3TVB0RTJDYWxpRWtyMGZpQl9iek9yamdFZmtHVFE1Y296Nm4yVUlqZ2pnQVJmaUtGZU1ZUzAwczJiVWxBdGFLUXFVd2NmeWZOclZCUzhHMzdiRDhPQUJxc1FmYVhSUmZreGlUUGR4NzltU1dyMGM3dEwwc0dUSzM1a2YyUWRMc1A5RlFXWDRVVjI?oc=5",
+   "date": "2026-12-01T17:15:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Cavs vs. Pacers: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/55001/cavs-vs-pacers-preview-how-to-watch-odds-and-injury-report",
@@ -17,12 +23,6 @@
    "title": "Why Tyrese Haliburton’s return could reopen old wounds for the Cavs: Wine and Gold Talk podcast",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYklveThRZUdTUEZqdlRnZjE4OWg5elJKNVlqVXNTQ2VBTTdwa25tUGJheHZfZVNHVktuX3BkQVE1cjFkMklxbTVwcmE0VWUyd0lCOXdXYzl5Q0NtcmR6UjYzenI2QV95aVgxZkluaTVCVEJ0cWFQTzZSeE1IWXlfNXFzbGxOOGoyVmJhZ3NSQnUwWE5tWkh1a2xwSGd0aW1GUXF0ekJTZWRnRzVYYkcxRWtTWkU5ZlYxT1ZKNEhUNmJZS01kR3ptM2FDY2pDOXVodlAw?oc=5",
    "date": "2026-12-01T10:02:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
-   "title": "Cavs vs. Pacers: preview, odds, injury report, TV",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNV9mMHlpOTctTDhFZmt1NVZOVFIyc1JKbWYwamtjZEVmemYzZXRKNWFkb0RqZGItb01UaWdTWHRiLVN2WW9vcEZ6cE11bTQ1RjFVX2UzUWtwNVZ4VzN6WW9HSVREeUw1Y3hfVkRIaHJHOVdGc1o1b09zajN6UjZrdTFYM2llOXBtdW1STXpxaWNrQQ?oc=5",
-   "date": "2026-12-01T10:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -212,9 +212,9 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "Cavaliers Need Peyton Watson’s Recent Progress To Carry Into Knicks Matchup",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXlEVUtQX1BZZTg3cWx4cWNTSmE3MFIyalFrNVdMS3E0b0pKX2ktenlRMmVOamk1cG1BSlhWSVNfRkpOSHM0aUs0LUxZSENoRXFwUkNDMzhMTVBiOVFNaDBBN3ByOXB0cE5saFh5UzJtbjRUbkx0WG1NcE5iSmlnYjduZjdqaGgyU0NaSUNlQUx0bmZST2dsVm41WVJSc3ZwbVZGY3dYYlBnRHI0bDhtMTEyQzJYOXlyWU1VVlRvaE5SUzdI?oc=5",
-   "date": "2026-11-25T20:00:00.000Z"
+   "title": "Cavaliers Face Eastern Conference Finals Rival Knicks for Third Time This Season",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVY1WnpZOEtOOUg1V082UnZMc1NVOWV2dnBjSEsyRGhOVERzdHRRWUlGeWtudDFGS2JWb01VQ1gtVHh1dmRpLWp3MDFJY1dySHBBc3dDMTdGU3hwR3dtQWJITmxuQ21aZlI5U01Zck1SeFdQanUyQWpXZWROWUNOeFBDQ0s3X09UeGpWZ0tlaDl3NU9NNTRMNUgwcDY5WFoxSndrMy1QMnVLckFmTjEtSWFvakg4RFZtMmlJc0ZaS1lnWktIVlA4SjJyZw?oc=5",
+   "date": "2026-11-25T18:30:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -283,22 +283,16 @@
    "date": "2026-11-23T18:37:30.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Cavaliers Youngsters Showing How Harden and Mitchell Need To Continue Playing",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWE9TYWd0MzBlNmg5V25lNXpXcEtjek8wSV9PYnlsUENtNTkyZUZEcWRienBMak11WDBNcVFhQjU4d3FWakMxTWJQQ0k2bUJ5MVYwcjlYRGZYY0MzYmx0OW1VSWpMWGtNc0d5UTNSYjVacG1tejhwM25yT3VuTGNjc3A2UkxjTGg1bVZveVNxQ3VmMHM4eU1lQXVlbFRhdXZ5TExIYmtob2VtUzdSLXBmN0xrSEdvd1FLWEJra0ROb21ab0Y1cTFN?oc=5",
-   "date": "2026-11-23T08:00:00.000Z"
+   "src": "cleveland.com",
+   "title": "Cavs at Bulls: preview, odds, injury report, TV",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGVGUzJiU0ZoZlczLTE2Q21odks2d1hxdFIwbngwREhlVElRQXp4RW14QW1GbzFuSFdjZWVja3cwLVZfOS1fVVRYN0tVSFY4X2dWNDVGODNacWZtVml0OTJjUjlReEFqMU1BTktTZTQ2cmlseUt2S3hLb05LX2VMT0NQaHZFaDBqR1BRWHlHVHo?oc=5",
+   "date": "2026-11-23T10:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
    "title": "Five Two-Way Players Making Early Cases For Promotions",
    "link": "https://www.hoopsrumors.com/2026/11/five-two-way-players-making-early-cases-for-promotions.html",
    "date": "2026-11-22T18:21:05.000Z"
-  },
-  {
-   "src": "Hoops Rumors",
-   "title": "Central Notes: Claxton, Hezonja, Austin, Cunningham, Haliburton",
-   "link": "https://www.hoopsrumors.com/2026/11/central-notes-claxton-hezonja-austin-cunningham-haliburton.html",
-   "date": "2026-11-21T17:04:11.000Z"
   }
  ],
  "podcasts": [
