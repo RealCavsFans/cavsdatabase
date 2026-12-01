@@ -1,4 +1,4 @@
-2026-12-01T17:31:47.649Z
+2026-12-01T18:02:01.972Z
 NBA highlights: 3 new (YouTube API)
 Hoops Rumors: 7 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
 Cavaliers on SI: 15 from https://news.google.com/rss/search?q=site%3Asi.com%2Fnba%2Fcavaliers&hl=en-US&gl=US&ceid=US:en
