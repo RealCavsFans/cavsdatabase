@@ -1,6 +1,6 @@
-2026-12-01T04:03:53.485Z
+2026-12-01T04:31:47.256Z
 NBA highlights: 3 new (YouTube API)
-Hoops Rumors: 9 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
+Hoops Rumors: 8 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
 Cavaliers on SI: 15 from https://news.google.com/rss/search?q=site%3Asi.com%2Fnba%2Fcavaliers&hl=en-US&gl=US&ceid=US:en
 cleveland.com: 15 from https://news.google.com/rss/search?q=site%3Acleveland.com%2Fcavs&hl=en-US&gl=US&ceid=US:en
 Fear The Sword: 10 from https://www.fearthesword.com/rss/current.xml
@@ -15,4 +15,4 @@ The Block, The Shot, The Stop: 0 (YouTube API)
 Fear The Fro: 1 from https://feeds.transistor.fm/fear-the-fro-with-bob-schmidt-a-cavs-podcast
 Fear The Fro: 0 (YouTube API)
 Ultimate Cleveland Sports Show: 8 (YouTube API)
-Cavs Roundtable: 2 (YouTube API)
+Cavs Roundtable: 1 (YouTube API)
