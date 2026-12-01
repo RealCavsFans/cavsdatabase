@@ -146,7 +146,7 @@ const files = fs.readdirSync(DIR).filter(f => /^(\d+|b\d{8})\.json$/.test(f));
 /* season files: the whole game (season.json) plus one per period, so the live page's quarter, half and clutch buttons load one small file */
 function build(per, file) {
   const games = [];
-  const P = {}, B = {}, gp = {}, L = { 2: {}, 3: {}, 4: {}, 5: {} }, shots = [], oshots = [], asts = [], pz = {}, rot = {}, dx = {}, gu = {};   // gu (Nov 15): each Cav's on-floor team FGA, FTA and turnovers game by game, for his per-game usage on the player page   // dx: each Cav's defense and boards from the play-by-play (rim on/off, blocks, rebounds by miss type)   // rot: each Cav's stints game by game [gi, [[start sec, end sec, +/-], ...]]
+  const P = {}, B = {}, gp = {}, L = { 2: {}, 3: {}, 4: {}, 5: {} }, shots = [], oshots = [], asts = [], pz = {}, rot = {}, dx = {}, gu = {}, og = {};   // gu (Nov 15): each Cav's on-floor team FGA, FTA and turnovers game by game, for his per-game usage on the player page   // dx: each Cav's defense and boards from the play-by-play (rim on/off, blocks, rebounds by miss type)   // rot: each Cav's stints game by game [gi, [[start sec, end sec, +/-], ...]]
   const T = { cle: null, opp: null }, pc = {}, pcO = {}, cx = { cle: { t: [0, 0], h: [0, 0] }, opp: { t: [0, 0], h: [0, 0] } };
   const isT = q => (q.how === 'stl' || q.how === 'dreb') && q.first != null && q.first <= 7;   // Nov 19 audit: same rule as the game view (steal or defensive rebound, within 7 seconds; dead-ball turnovers don't count)
   const addObj = (a, b) => { for (const k in b) { if (typeof b[k] === 'number') a[k] = (a[k] || 0) + b[k]; } };
@@ -186,6 +186,8 @@ function build(per, file) {
       o.sec += l.sec; o.pf += l.pf; o.pa += l.pa; o.g++; for (const x in l.o) o.o[x] = (o.o[x] || 0) + l.o[x]; for (const x in l.d) o.d[x] = (o.d[x] || 0) + l.d[x];   // Nov 15: each side's own keys (a count only one side had was dropped)
       if (l.pb) { o.pb = o.pb || {}; for (const [id, q] of Object.entries(l.pb)) { const z = o.pb[id] = o.pb[id] || {}; for (const k in q) z[k] = (z[k] || 0) + q[k]; } }   // players' own numbers inside 2- and 5-man units (every period file too, so the quarter, clutch and garbage-time buttons keep them)
     }
+    /* Nov 30 (Luka): each player's 'off' counted only in games he played: the five-man units without him in those games (og), so on/off across seasons skips games before he arrived, after he left or that he missed */
+    { const U5 = Object.values(R.L['5'][5] || {}), who = new Set(U5.flatMap(l => l.ids)); for (const id of who) { const o = og[id] = og[id] || { sec: 0, pf: 0, pa: 0, o: {}, d: {}, g: 0 }; o.g++; for (const l of U5) { if (l.ids.includes(id)) continue; o.sec += l.sec; o.pf += l.pf; o.pa += l.pa; for (const x in l.o) o.o[x] = (o.o[x] || 0) + l.o[x]; for (const x in l.d) o.d[x] = (o.d[x] || 0) + l.d[x]; } } }
     if (per === 'all') for (const id of D.roster['5']) { const u = Object.values(R0.L['5'][5] || {}).filter(l => l.ids.includes(id)); if (!u.length) continue; const sm = k => u.reduce((t, l) => t + ((l.o || {})[k] || 0), 0); (gu[id] = gu[id] || []).push([gi, sm('fga'), sm('fta'), sm('to'), sm('fgm')]); }   // Nov 16 (Luka): + team FGM on the floor, for his assist rate in the role change tracker
     if (per === 'all') for (const [id, st] of Object.entries(R0.stints || {})) if (D.P[id] && D.P[id].team === '5' && st.length) (rot[id] = rot[id] || []).push([gi, st.map(([a, b, pm]) => [Math.round(a), Math.round(b), pm])]);
     /* opponents' shots too, so the season Shots tab can show what the Cavs allow */
@@ -248,7 +250,7 @@ function build(per, file) {
     gs.forEach((g, i) => { if (!lines[i]) return; const prior = lines.slice(0, i).filter(Boolean); for (const [l, t] of C.highsL(lines[i], prior, H)) g.rc.push([l, t]); });
     fs.writeFileSync(path.join(DIR, 'highs.json'), JSON.stringify(lines.filter(Boolean)));
   }
-  const out = { season: SEASON, per, updated: new Date().toISOString(), games: gs.map(({ recap, rc, hl, ...g }) => g), P, B, gp, L, shots, oshots, asts, pz: pz2, T, pc, pcO, cx, ...(per === 'all' ? { rot, dx, gu } : {}) };
+  const out = { season: SEASON, per, updated: new Date().toISOString(), games: gs.map(({ recap, rc, hl, ...g }) => g), P, B, gp, L, og, shots, oshots, asts, pz: pz2, T, pc, pcO, cx, ...(per === 'all' ? { rot, dx, gu } : {}) };
   fs.writeFileSync(path.join(DIR, file), JSON.stringify(out));
   if (per === 'all') fs.writeFileSync(path.join(DIR, 'index.json'), JSON.stringify(gs.map(g => ({ id: g.id, espn: g.espn, date: g.date, et: g.et, opp: g.opp, ha: g.ha, cle: g.cle, os: g.os, rc: g.rc }))));
   console.log(`${file}: ${gs.length} games, ${shots.length} shots, ${Object.keys(L[5]).length} five-man lineups`);
