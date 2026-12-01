@@ -5282,7 +5282,24 @@
  },
  "2026-12-01": {
   "url": "https://www.nba.com/game/ind-vs-cle-0022600319/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Gediminas Petraitis",
+    "50"
+   ],
+   [
+    "Referee",
+    "Marat Kogut",
+    "32"
+   ],
+   [
+    "Umpire",
+    "Brett Nansel",
+    "44"
+   ]
+  ]
  },
  "2026-12-03": {
   "url": "https://www.nba.com/game/cle-vs-chi-0022600338/box-score",
