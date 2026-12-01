@@ -1,81 +1,6 @@
 {
- "checked": "2026-11-30T23:53:16.556Z",
+ "checked": "2026-12-01T10:51:36.761Z",
  "games": {
-  "0022600245": {
-   "d": "20261116",
-   "g": "ORL@BOS",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909994",
-   "diffs": []
-  },
-  "0022600246": {
-   "d": "20261116",
-   "g": "CHI@CLE",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909995",
-   "diffs": [
-    "Matas Buzelis TO NBA 2 vs ESPN 3",
-    "Tre Jones TO NBA 1 vs ESPN 0"
-   ],
-   "reviewed": "Nov 29: Bulls turnovers split differently between two players; team total the same; we follow the NBA"
-  },
-  "0022600247": {
-   "d": "20261116",
-   "g": "MEM@WAS",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909996",
-   "diffs": []
-  },
-  "0022600248": {
-   "d": "20261116",
-   "g": "PHI@BKN",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909997",
-   "diffs": []
-  },
-  "0022600249": {
-   "d": "20261116",
-   "g": "HOU@MIA",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909998",
-   "diffs": []
-  },
-  "0022600250": {
-   "d": "20261116",
-   "g": "POR@MIN",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401909999",
-   "diffs": []
-  },
-  "0022600251": {
-   "d": "20261116",
-   "g": "GSW@NOP",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401910000",
-   "diffs": [
-    "Jaron Pierre Jr. REB NBA 3 vs ESPN 4",
-    "Jaron Pierre Jr. STL NBA 1 vs ESPN 0",
-    "AJ Johnson AST NBA 1 vs ESPN 0",
-    "Malik Dia AST NBA 0 vs ESPN 1",
-    "Brandin Podziemski BLK NBA 1 vs ESPN 2",
-    "Brandin Podziemski TO NBA 5 vs ESPN 4"
-   ]
-  },
-  "0022600252": {
-   "d": "20261116",
-   "g": "PHX@DEN",
-   "s": "2026-11-17T05:21",
-   "status": "ok",
-   "espn": "401910001",
-   "diffs": []
-  },
   "0022600253": {
    "d": "20261117",
    "g": "NYK@TOR",
@@ -845,12 +770,80 @@
    "status": "ok",
    "espn": "401910060",
    "diffs": []
+  },
+  "0022600312": {
+   "d": "20261130",
+   "g": "WAS@CHA",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910061",
+   "diffs": []
+  },
+  "0022600313": {
+   "d": "20261130",
+   "g": "DEN@DET",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910062",
+   "diffs": []
+  },
+  "0022600314": {
+   "d": "20261130",
+   "g": "OKC@BKN",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910063",
+   "diffs": [
+    "Julius Randle REB NBA 5 vs ESPN 6",
+    "Grant Nelson REB NBA 5 vs ESPN 4"
+   ]
+  },
+  "0022600315": {
+   "d": "20261130",
+   "g": "LAL@HOU",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910064",
+   "diffs": []
+  },
+  "0022600316": {
+   "d": "20261130",
+   "g": "BOS@DAL",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910065",
+   "diffs": [
+    "Walter Clayton Jr. AST NBA 3 vs ESPN 4",
+    "Santi Aldama BLK NBA 0 vs ESPN 1",
+    "Neemias Queta REB NBA 4 vs ESPN 5",
+    "Derrick White REB NBA 1 vs ESPN 2"
+   ]
+  },
+  "0022600317": {
+   "d": "20261130",
+   "g": "SAS@MIL",
+   "s": "2026-12-01T05:21",
+   "status": "ok",
+   "espn": "401910066",
+   "diffs": [
+    "Tyler Herro REB NBA 4 vs ESPN 3",
+    "Carter Bryant REB NBA 4 vs ESPN 5",
+    "Carter Bryant TO NBA 1 vs ESPN 2"
+   ]
+  },
+  "0022600318": {
+   "d": "20261130",
+   "g": "NOP@SAC",
+   "s": "2026-12-01T10:51",
+   "status": "ok",
+   "espn": "401910067",
+   "diffs": []
   }
  },
  "sanity": [],
  "pm": {
-  "games": 26,
-  "players": 547,
+  "games": 33,
+  "players": 695,
   "off1": 0,
   "flags": []
  }
