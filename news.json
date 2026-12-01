@@ -359,18 +359,18 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "UPDATE: Cleveland Cavaliers Getting Evan Mobley Back SOON?! | Will THAT Fix Their Defense!?",
+   "link": "https://www.youtube.com/watch?v=GS_dZOnIRbs",
+   "date": "2026-12-01T03:35:07.000Z",
+   "id": "GS_dZOnIRbs"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "Some Carmelo Anthony Scoring #knicks #newyorkknicks #nba",
    "link": "https://www.youtube.com/watch?v=RFZkeG5fMNo",
    "date": "2026-12-01T02:53:17.000Z",
    "id": "RFZkeG5fMNo"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "UPDATE: Cleveland Cavaliers Getting Evan Mobley Back SOON?! | Will THAT Fix Their Defense!?",
-   "link": "https://www.youtube.com/watch?v=GS_dZOnIRbs",
-   "date": "2026-12-01T02:38:29.000Z",
-   "id": "GS_dZOnIRbs"
   },
   {
    "src": "The Chase Down Podcast",
@@ -588,20 +588,6 @@
    "link": "https://www.youtube.com/watch?v=MgR2norfiPI",
    "date": "2026-11-21T04:04:06.000Z",
    "id": "MgR2norfiPI"
-  },
-  {
-   "src": "Cavs Roundtable",
-   "title": "Cleveland Cavaliers: Mario Hezonja Relishes Being Part of James Harden's 51-Point Night",
-   "link": "https://www.youtube.com/watch?v=O3AsPjEBP5M",
-   "date": "2026-11-21T03:47:37.000Z",
-   "id": "O3AsPjEBP5M"
-  },
-  {
-   "src": "Cavs Roundtable",
-   "title": "Cleveland Cavaliers: James Harden Reflects On His 51-Point Night After 128-119 Win Over Pacers",
-   "link": "https://www.youtube.com/watch?v=D49_9-Wru5o",
-   "date": "2026-11-21T03:47:32.000Z",
-   "id": "D49_9-Wru5o"
   }
  ],
  "highlights": [
@@ -625,20 +611,6 @@
    "link": "https://www.youtube.com/watch?v=fPuiys2IFmk",
    "date": "2026-11-24T03:47:18.000Z",
    "id": "fPuiys2IFmk"
-  },
-  {
-   "src": "NBA",
-   "title": "PACERS AT CAVALIERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-   "link": "https://www.youtube.com/watch?v=RenNhH3hB5k",
-   "date": "2026-11-21T03:43:53.000Z",
-   "id": "RenNhH3hB5k"
-  },
-  {
-   "src": "Cavs",
-   "title": "Cavs vs Pacers | Game Highlights | 11.20.2026",
-   "link": "https://www.youtube.com/watch?v=w5GYoO5DuY8",
-   "date": "2026-11-21T03:35:20.000Z",
-   "id": "w5GYoO5DuY8"
   }
  ]
 }
