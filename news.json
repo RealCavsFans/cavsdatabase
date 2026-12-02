@@ -1,28 +1,10 @@
 {
  "articles": [
   {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Pacers game thread",
-   "link": "https://www.fearthesword.com/cavs-game-previews/55000/cavs-vs-pacers-game-thread",
-   "date": "2026-12-02T00:00:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Kenny Atkinson calls out Donovan Mitchell and James Harden’s defense: ‘They got to be better’",
-   "link": "https://www.fearthesword.com/cavs-features-profiles/55016/cavs-donovan-mitchell-james-harden-cleveland-cavaliers",
-   "date": "2026-12-01T23:42:43.000Z"
-  },
-  {
    "src": "cleveland.com",
    "title": "James Harden a late addition to Cavs’ injury report: Will he play Tuesday vs. Pacers?",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS09PektRNmROYlUzejZFUC1hNF9kdFBUbGZkZnRleHIwT2k5VEcxNE1ISUw3ZXdNWEJ3dzJKY2pqZ1pVU3UyYldMRWgxN2lQLTZzZHR5bUx3SF9OSzNaZGRId2YxNUVGcUlPem1TWS1MaGJENy1uUjIxaThJYzhiN0JIem1GdnZDZmFQY2M3VW1GZTZ4dV9aVTNQZUk3aFNydFZGUHpaRkViWF9oRnNjNEpjMHhRUWtGeTFsSmZBclh0M1U?oc=5",
    "date": "2026-12-01T23:21:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Another Cavaliers forward added to the injury report",
-   "link": "https://www.fearthesword.com/cavs-injury-report/55011/another-cavaliers-forward-added-to-the-injury-report",
-   "date": "2026-12-01T23:16:04.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -151,6 +133,12 @@
    "date": "2026-11-30T03:00:00.000Z"
   },
   {
+   "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Heat – Another loss in the clutch",
+   "link": "https://www.fearthesword.com/cavs-analysis/54927/player-grades-cavs-vs-heat-another-loss-in-the-clutch",
+   "date": "2026-11-30T02:10:46.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "3 Takeaways from Cavs Stunning Matinee Loss Against Heat",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJQbGwyX3NUaXBGRmF0MVBXMlRReDlqcHZDczAybl9aSUtaMVZhVGhvYWU4Qk11RThDZkFEei1jVm5jV3gtNmhMWmRINXcwVlc1ZVFqV3NTd1VXSVVnSE8wOU1qSzdvQXRfdHQtcDBVQ0tjNmJnZ2p4WGhoT0JyR0VJRWVSOE9KX3RQdUJoVldXZWVJb1E2MnpFX1AyYTdhal83ZEYxb09hOTA?oc=5",
@@ -161,6 +149,18 @@
    "title": "Cavs’ slide continues with 124-119 loss to Miami Heat",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONk9VTEpGZ0UtRThPbm5ZbGkwMlUySW5WUFJ1VlhGakgwWVViODFrd3kxYi1qUnZsN0JrOTMxQnhjZzd6VXNBTVVFa3NGU3hMcG1Zb3g2enF6anZoTlJ0N0xOZDBWdldfV0h4NDdLZnhWU2x2WTNpcjNVNXZKU1RpU3AzdHZiODlxbWx4V0JQYl95YWxPWUZ0Vk1sa2Y?oc=5",
    "date": "2026-11-29T23:27:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs lose nail-biter to Heat, Mitchell scores 27 points",
+   "link": "https://www.fearthesword.com/cavs-scores-results/54907/cavs-lose-nail-biter-to-heat-mitchell-scores-27-points",
+   "date": "2026-11-29T23:09:30.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs provide injury update for Evan Mobley",
+   "link": "https://www.fearthesword.com/cavs-injury-report/54904/cavs-provide-injury-update-for-evan-mobley",
+   "date": "2026-11-29T21:00:49.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -227,6 +227,12 @@
    "title": "Game Night Observations: Another Meltdown at Madison Square Garden",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjFlNzVOU1VkRjY4V01wb2tZMjYwZmlaTWkzRDhEMlVqcmxxajZqSDd5R0Y5aFVRMFRETDEwN3NzWE82SzVlcEJsU3pLRG5kaDZEMktjbG82NHpVaWpwQ2psU1NDdTI0TjZpS1FNcVVOMlVJblF4dFotRTduendFWUJlZw?oc=5",
    "date": "2026-11-26T12:43:30.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "3 Reasons the NBA Should Start Scheduling Games on Thanksgiving",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkF1MTVZYXF3N3RubHZFeTNTZVA2WE1DRVRwZHhwWC0xUjgwNUtqajFuV0tMMUFPcER5ZUtoU1k5ckFWWTdFUjZGcTV2OTFxMWVqVVVzMmFMYVJ6T21PN0RpcDRNc3Brck1WbnE2ejQ5eHB6TEV6d1dGSUs2OF9Od2xCOG5jU1FlUmFockM4eHc3ZXVaTHFTcnp5LVNXZ0pwTUkxd1cyRHgxNE9GSWpNeEdGUWw?oc=5",
+   "date": "2026-11-26T12:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -299,12 +305,6 @@
    "title": "And-Ones: Early All-Stars, Neto, Nunnally, Perry",
    "link": "https://www.hoopsrumors.com/2026/11/and-ones-early-all-stars-neto-nunnally-perry.html",
    "date": "2026-11-23T18:37:30.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Cavaliers Youngsters Showing How Harden and Mitchell Need To Continue Playing",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWE9TYWd0MzBlNmg5V25lNXpXcEtjek8wSV9PYnlsUENtNTkyZUZEcWRienBMak11WDBNcVFhQjU4d3FWakMxTWJQQ0k2bUJ5MVYwcjlYRGZYY0MzYmx0OW1VSWpMWGtNc0d5UTNSYjVacG1tejhwM25yT3VuTGNjc3A2UkxjTGg1bVZveVNxQ3VmMHM4eU1lQXVlbFRhdXZ5TExIYmtob2VtUzdSLXBmN0xrSEdvd1FLWEJra0ROb21ab0Y1cTFN?oc=5",
-   "date": "2026-11-23T08:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
