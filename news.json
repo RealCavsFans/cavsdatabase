@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Cavaliers on SI",
+   "title": "3 Drastic Moves That Might Be on the Table for the Cavaliers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFo3TVpaaE4wYS1LUm1yTXZGSHdQWnhqMXdYd29oek4yOU04V1hUY2lnZlo5Yk1KdUZ3RkU0SGc2Rmh4SUtaSmFZUDN3TEgwaDVWcHd4ZHJsYkhVQ1dNZkMwN3BObnhWZW5iRE94cHZxLTN2dV8wNlc1MlNzYjdSeUc2Y1FnNmFKNFdSdUtRYUlQRGVLeUJCTjJtcEdPTXJ4dWY2UXJBN0twWjRuZFNpaw?oc=5",
+   "date": "2026-12-02T21:30:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "The Cavs haven’t constructed the right roster around Donovan Mitchell",
    "link": "https://www.fearthesword.com/cavs-features-profiles/55090/cavs-donovan-mitchell-cleveland-cavaliers-utah-jazz-james-harden",
@@ -241,12 +247,6 @@
    "date": "2026-11-26T03:14:00.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Cavaliers Need Peyton Watson’s Recent Progress To Carry Into Knicks Matchup",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXlEVUtQX1BZZTg3cWx4cWNTSmE3MFIyalFrNVdMS3E0b0pKX2ktenlRMmVOamk1cG1BSlhWSVNfRkpOSHM0aUs0LUxZSENoRXFwUkNDMzhMTVBiOVFNaDBBN3ByOXB0cE5saFh5UzJtbjRUbkx0WG1NcE5iSmlnYjduZjdqaGgyU0NaSUNlQUx0bmZST2dsVm41WVJSc3ZwbVZGY3dYYlBnRHI0bDhtMTEyQzJYOXlyWU1VVlRvaE5SUzdI?oc=5",
-   "date": "2026-11-25T20:00:00.000Z"
-  },
-  {
    "src": "cleveland.com",
    "title": "Cavs’ 122-108 loss to Chicago Bulls a microcosm of vexing 2026-27 season",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2dSTDgtOEo4enl2NWJPX3N2WFlSbDdKZUtlLWxXM0FjTTAxOTE0VzU1WV9NOFB6RjVKSnk3Qk5Sa3pIaUk0WUxYY0M3SjEtRnNZZVdjN1FsWnlkRTQxc1BiazdnVGd6LVB6YnNvUld4OEIyQVdJZG9KQ0VSZDluRHFPYXZEM3VVUWFVWXNTaGYxZkx5cWJ4eDVmeUNaemxwNTAwTV95ODZvVmpW?oc=5",
@@ -352,6 +352,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Are the Cavs BROKEN… or Can This Be Fixed?",
+   "link": "https://www.youtube.com/watch?v=tJVBjBwiL_w",
+   "date": "2026-12-02T21:28:58.000Z",
+   "id": "tJVBjBwiL_w"
+  },
   {
    "src": "It's Cavalier Podcast",
    "title": "Meleek Thomas continues to impress #cavs #clevelandcavaliers #cavaliers",
@@ -512,13 +519,6 @@
    "link": "https://www.youtube.com/watch?v=4JeAnBjRSdk",
    "date": "2026-11-30T00:50:50.000Z",
    "id": "4JeAnBjRSdk"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Derrick Rose Handles #bulls #timberwolves #nba",
-   "link": "https://www.youtube.com/watch?v=EQOeIOaPXoo",
-   "date": "2026-11-29T16:55:02.000Z",
-   "id": "EQOeIOaPXoo"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
