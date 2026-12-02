@@ -2068,6 +2068,7 @@ function dtable(id,cols,rows,opt={}){
   w.appendChild(tb);
   /* Nov 17 (Luka): long tables show the first opt.lim rows; the rest open with a button under the table */
   if(opt.lim&&rs.length>opt.lim){const mb=el('button','dt-more',st.all?'Show fewer ▴':'Show all '+rs.length+' ▾');mb.type='button';mb.onclick=()=>{st.all=!st.all;const nw=dtable(id,cols,rows,opt);nw.className=wrap.className;wrap.replaceWith(nw);if(!st.all)nw.scrollIntoView({block:'nearest'})};const wrap=el('div','dt-lim');wrap.append(w,mb);return wrap}
+  /* Dec 2 (Luka): re-sorting rebuilds the table, so mark the computer-only columns again (the phone table broke after a sort) */try{dskHead(tb)}catch(e){}
   return w;
 }
 const pmCls=v=>'pm '+(v>0?'p':v<0?'n':'');
