@@ -43,7 +43,7 @@ async function siteData() {
   const d = await page.evaluate(async md => {
     const tvw = d => { const t = tvFor(d); return [t.nat, t.loc].filter(Boolean)[0] || ''; };
     const NIANG = await fetch('/niang.json').then(r => r.ok ? r.json() : null).catch(() => null);
-    return { DRAFT_LAST: typeof DRAFT_LAST === 'object' ? DRAFT_LAST : [], NIANG, SCHEDULE, SCORES, SEASON, PRESEASON, TEAMS, INJURIES, INJ_ASSIGN: typeof INJ_ASSIGN !== "undefined" ? INJ_ASSIGN : [], CHARGE: typeof CHARGE !== "undefined" ? CHARGE : null, TW: typeof TWOWAY !== 'undefined' ? TWOWAY.map(x => x[0]).concat(typeof ROSTER !== 'undefined' ? ROSTER.filter(r => r[1] !== '—').map(r => r[0]) : []) : null   /* Nov 21 (Luka): Cavs players: two-way deals and standard-contract players on G League assignment (Diop) */, HISTORY, L14, TX: TX.slice(0, 60), DATES,
+    return { DRAFT_LAST: typeof DRAFT_LAST === 'object' ? DRAFT_LAST : [], NIANG, SCHEDULE, SCORES, SEASON, PRESEASON, TEAMS, INJURIES, INJ_ASSIGN: typeof INJ_ASSIGN !== "undefined" ? INJ_ASSIGN : [], CHARGE: typeof CHARGE !== "undefined" ? CHARGE : null, TWO: typeof TWOWAY !== 'undefined' ? TWOWAY.map(x => x[0]) : [], TW: typeof TWOWAY !== 'undefined' ? TWOWAY.map(x => x[0]).concat(typeof ROSTER !== 'undefined' ? ROSTER.filter(r => r[1] !== '—').map(r => r[0]) : []) : null   /* Nov 21 (Luka): Cavs players: two-way deals and standard-contract players on G League assignment (Diop) */, HISTORY, L14, TX: TX.slice(0, 60), DATES,
       PL: PLAYERS.map(p => [p[1], p[12]]), tv: Object.fromEntries(SCHEDULE.map(g => [g[0], tvw(g[0])])), radio: (radioFor(SCHEDULE[0][0]).cavs || '').split(' · ')[0],
       box: Object.fromEntries(SCHEDULE.map(g => [g[0], boxUrl(g[0])])), tips: Object.fromEntries(SCHEDULE.map(g => [g[0], tipOf(g).toISOString()])),
       TS: (typeof TSTATS === 'object' && TSTATS.CLE && TSTATS.CLE[0] + TSTATS.CLE[1] >= 1) ? TSTATS : (typeof TSTATS_PREV === 'object' ? TSTATS_PREV : {}), TS_CUR: !!(typeof TSTATS === 'object' && TSTATS.CLE && TSTATS.CLE[0] + TSTATS.CLE[1] >= 1),
@@ -173,9 +173,9 @@ function prep(D, g, score, top, boxLink, opts) {
   let ch = null;
   if (D.CHARGE && process.env.NL_CH_EXAMPLE) D.CHARGE = { ...D.CHARGE, record: '1–0', games: [['2026-11-02', 'Motor City Cruise', 'H', '7:00', 'W 118–110', '', 'https://www.basketball-reference.com/gleague/boxscores/', [['Khalifa Diop', 16, 11, 2, 28], ['Ernest Udeh Jr.', 9, 8, 1, 22]]], ...(D.CHARGE.games || [])] };   // mockup only
   if (D.CHARGE) { const G = D.CHARGE.games || [], last = G.filter(z => z[4] && z[0] <= issueDay && z[0] >= g[0]).pop(), next = G.find(z => z[0] >= issueDay && !z[4]);
-    if (last) ch = { kind: 'res', d: last[0], o: last[1], ha: last[2], res: last[4], rec: D.CHARGE.record, box: last[6] || '', lines: (last[7] || []).filter(r => !D.TW || D.TW.includes(r[0])) }   /* Nov 20 (Luka): only Cavs players (two-way, or on assignment) */, ch.nx = next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7 ? { d: next[0], o: next[1], ha: next[2], t: next[3] } : null;   // [7] = Cavs two-way and assignment players' lines [name, pts, reb, ast, min], kept by the daily update from the box score
+    if (last) ch = { kind: 'res', d: last[0], o: last[1], ha: last[2], res: last[4], rec: D.CHARGE.record, box: last[6] || '', lines: (last[7] || []).filter(r => !D.TW || D.TW.includes(r[0]) || (D.INJ_ASSIGN || []).some(a => a[0] === r[0])) }   /* Dec 2 (Luka): players on assignment too */   /* Nov 20 (Luka): only Cavs players (two-way, or on assignment) */, ch.nx = next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7 ? { d: next[0], o: next[1], ha: next[2], t: next[3] } : null;   // [7] = Cavs two-way and assignment players' lines [name, pts, reb, ast, min], kept by the daily update from the box score
     else if (next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7) ch = { kind: 'next', d: next[0], o: next[1], ha: next[2], t: next[3], rec: D.CHARGE.record, first: !G.some(z => z[4]), venue: next[5] || (next[2] === 'H' ? D.CHARGE.venue : '') };
-    if (ch) { ch.assign = (D.INJ_ASSIGN || []).map(r => r[0]); ch.lines = ch.lines || []; } }
+    if (ch) { ch.assign = (D.INJ_ASSIGN || []).map(r => r[0]); ch.tw = D.TWO || []; ch.lines = ch.lines || []; } }
   /* Nov 5 (Luka): drafted players' latest games, same as the home page's Prospect pipeline */
   const dp = (D.DRAFT_LAST || []).map(([n, d, team, opp, ha, res, url, st]) => ({ n, d, team, opp, ha, res, url, st }));
   { const J = D.NIANG, L = J && J.last; if (L && !L.dnp) { const m = String(J.score || '').match(/^LSU (\d+), .* (\d+)$/); dp.push({ n: 'Saliou Niang', d: L.d, team: 'LSU', opp: L.opp, ha: '', res: m ? (+m[1] > +m[2] ? 'W ' : 'L ') + m[1] + '–' + m[2] : 'Final', url: J.url, st: { pts: L.pts, reb: L.reb, ast: L.ast, stl: L.stl, blk: L.blk, ts: L.fga + L.fta > 0 ? (100 * L.pts / (2 * (L.fga + 0.44 * L.fta))).toFixed(1).replace(/\.0$/, '') + '%' : null } }); } }
@@ -307,9 +307,14 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
      under it if it's within a week; with no new result, just the next game (within a week); neither, no section. */
   if (x.ch) { const c = x.ch, wd = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }).replace(',', ''), o = (d, extra) => ({ left: esc(wd(d)), lw: 88, sm: 1, ...extra });
     const nx = n => `${n.first ? 'Season opener, ' : ''}${n.ha === 'H' ? 'vs' : 'at'} ${esc(n.o)} <span style="color:${P.muted}">· ${esc(n.t)} PM${n.venue ? ' · ' + esc(n.venue) : ''}</span>`;
-    const asg = c.assign.length && !c.lines.length ? `<div style="color:${P.muted}">On assignment: ${c.assign.map(esc).join(', ')}</div>` : '';
+    /* Dec 2 (Luka): Charge players laid out exactly like the drafted players: name + tag, then PTS REB AST STL BLK TS% (G League TS% counts each free throw as a trip, like the home page). Anyone on assignment who didn't play is listed too */
+    const tag = n => c.assign.includes(n) ? 'Assignment' : (c.tw || []).includes(n) ? 'Two-way' : '';
+    const prow = (n, st, note) => { const v = (k, q) => `<td style="padding:0 12px 0 0;white-space:nowrap"><b style="font:700 13.5px ${F.mono};color:${P.ink}">${q == null ? '–' : q}</b> <span style="font:700 9.5px ${F.sans};letter-spacing:1px;color:${P.muted}">${k}</span></td>`;
+      return `<div style="padding-top:7px"><div style="font:700 14px ${F.sans};color:${P.ink}">${esc(n)} <span style="font:700 10px ${F.sans};letter-spacing:1px;text-transform:uppercase;color:${P.muted}">${tag(n)}</span></div>${note ? `<div style="font:12.5px ${F.sans};color:${P.muted};margin-top:2px">${note}</div>` : `<div style="margin-top:4px">${T(`<tr>${v('PTS', st[0])}${v('REB', st[1])}${v('AST', st[2])}${v('STL', st[3])}${v('BLK', st[4])}${v('TS%', st[5])}<td width="100%"></td></tr>`, 'style="width:auto"')}</div>`}</div>`; };
+    const pl = c.lines.map(([nm, p, r, a2, mi, stl, blk, fga, fta]) => prow(nm, [p, r, a2, stl, blk, fga != null && fta != null && fga + fta > 0 ? (100 * p / (2 * (fga + fta))).toFixed(1).replace(/\.0$/, '') + '%' : null])).join('');
+    const asg = c.assign.filter(n => !c.lines.some(l => l[0] === n)).map(n => c.kind === 'res' ? prow(n, null, 'Did not play') : prow(n, null, 'With the Charge')).join('');
     const rows = c.kind === 'res'
-      ? li(`${c.box ? `<a href="${esc(c.box)}" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:1px solid #F2B231">${esc(c.res)}</a>` : `<b>${esc(c.res)}</b>`} <span style="color:${P.muted}">(${esc(c.rec)})</span>${c.lines.map(([nm, p, r, a2, mi]) => `<div style="padding-top:2px">${esc(nm)} ${p} pts, ${r} reb, ${a2} ast <span style="color:${P.muted}">· ${mi} min</span></div>`).join('')}${asg}`, o(c.d)) + (c.nx ? li(nx(c.nx), o(c.nx.d)) : '')
+      ? li(`${c.box ? `<a href="${esc(c.box)}" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:1px solid #F2B231">${esc(c.res)}</a>` : `<b>${esc(c.res)}</b>`} <span style="color:${P.muted}">(${esc(c.rec)})</span>${pl}${asg}`, o(c.d)) + (c.nx ? li(nx(c.nx), o(c.nx.d)) : '')
       : li(nx(c) + asg, o(c.d));
     x.chRows = rows; }
   /* Nov 5 (Luka): Prospect pipeline replaces Charge corner: the Charge plus the drafted players, like the home page */
@@ -436,8 +441,10 @@ const nIss = Object.keys(sent).length;
 const otdX = (() => { const x = prep(D, g, score, b.top || '', b.url || D.box[g[0]] || SITE + '/schedule', { issueDay: today, rcf, news, trivia: null, since, sinceTs, usedOtd: Object.values(sent).map(v => v.otd).filter(Boolean).slice(-60) }); return x.otd || null; })();
 const statCat = t => { t = String(t || '').toLowerCase(); return /rebound/.test(t) ? 'reb' : /assist/.test(t) ? 'ast' : /steal/.test(t) ? 'stl' : /block/.test(t) ? 'blk' : /three|3-point|3s\b|3-pointer/.test(t) ? '3pt' : /\bpoints?\b|scored/.test(t) ? 'pts' : 'other'; };
 const otdCat = otdX ? statCat(otdX[2]) : null;
-const okQ = q => !otdCat || otdCat === 'other' || statCat(q.q) !== otdCat;
-const pickFrom = (L, i0) => { if (!L.length) return null; for (let k = 0; k < L.length; k++) { const q = L[(i0 + k) % L.length]; if (okQ(q)) return q; } return L[i0 % L.length]; };
+/* Dec 2 (Luka): a question never runs twice. Each issue logs its question (sent[].tq) and the picker skips any already used */
+const usedQ = new Set(Object.values(sent).map(v => v.tq).filter(Boolean));
+const okQ = q => !usedQ.has(q.q) && (!otdCat || otdCat === 'other' || statCat(q.q) !== otdCat);
+const pickFrom = (L, i0) => { if (!L.length) return null; for (let k = 0; k < L.length; k++) { const q = L[(i0 + k) % L.length]; if (okQ(q)) return q; } const fresh = L.filter(q => !usedQ.has(q.q)); return fresh.length ? fresh[i0 % fresh.length] : L[i0 % L.length]; };
 const tqH = (() => { if (!triviaH.length || nIss % 2 === 0) return null; const md0 = today.slice(5, 7) + today.slice(8, 10); const dd = m => { const a = new Date('2001-' + m.slice(0, 2) + '-' + m.slice(2) + 'T12:00:00Z'), b = new Date('2001-' + md0.slice(0, 2) + '-' + md0.slice(2) + 'T12:00:00Z'); return Math.abs(a - b) / 864e5; };
   const near = triviaH.filter(x => dd(x.md) <= 7).sort((a, b) => dd(a.md) - dd(b.md) || a.y - b.y); const q = near.length ? pickFrom(near, Math.floor(nIss / 2)) : null; return q && okQ(q) ? q : null; })();
 const tq = tqH || (trivia.length ? pickFrom(trivia, Math.floor(nIss / (triviaH.length ? 2 : 1))) : null);
@@ -519,4 +526,4 @@ if (REAL) {
   await bd('/emails/' + email.id + '/send-draft', 'POST', {});
   console.log('test copy sent to the newsletter owner');
 }
-if (MODE === 'auto' || MODE === 'now') { sent[g[0]] = { id: email.id, live: LIVE, at: new Date().toISOString(), otd: otdKey }; await writeFile(sentFile, JSON.stringify(sent, null, 1) + '\n'); }
+if (MODE === 'auto' || MODE === 'now') { sent[g[0]] = { id: email.id, live: LIVE, at: new Date().toISOString(), otd: otdKey, tq: tq ? tq.q : undefined }; await writeFile(sentFile, JSON.stringify(sent, null, 1) + '\n'); }
