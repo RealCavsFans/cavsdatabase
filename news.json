@@ -1,10 +1,16 @@
 {
  "articles": [
   {
+   "src": "Cavaliers on SI",
+   "title": "All Duds, No Studs: Cavaliers Collapse in Second Half, Lose Fourth Straight to Pacers",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVRCOTNiX0NoeFk4NXpBNVl3RXBCN1NjLVAtWDZPQndmX2Z0R1k4SmRVNFFGVzN4bEt1WFZTbV90dGY4WGxTX201N3Rxc0xhQmt4bTFlV3RYU3JqM0dfdmR5U2NPcjdRNVJDX0JQSUU2S0R3bUdhMTgyZjdVTlIwWUFKVmZqcWFvSkppRG5oZDRUMFU1ODYtTXA5a0xXYTdYemdVRXJiQ19NS0Ribl9nN2pldDlBaUxkNzZJWURKTTJCbGQxdGhiX0pjS0NOUQ?oc=5",
+   "date": "2026-12-02T12:37:48.000Z"
+  },
+  {
    "src": "cleveland.com",
-   "title": "Have the Cavs overestimated what this roster is capable of? Wine and Gold Talk podcast",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOallTdjJVVnAyUDFCVVhZaHVXX0Q0WHpCMUNaMkMzbVk5OW8tNU9uNEtRQjg1VGdtcDQ5dmZBTVdqWjc0TWhBelczWEo4RXVwdkdEQVdLY2hoWXVHZHpCV2ZfaXF6Qy0tUWxJZ3pMWWt2ZUUzN2d2dHlTOElEU0NiV28yMFhnVWlabnc0TGZEdEVQZkQyZmhqaC1oSklxQ0lPRWMtWENlWGptRmgyTEowTzJTVGhJUVhITkNDc3FiX1RzUVpYT0RzbQ?oc=5",
-   "date": "2026-12-02T10:00:00.000Z"
+   "title": "‘Unacceptable’: Cavs forced to look inward as freefall continues and frustration grows",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3RzZGMwc09YVWh4d1JuNlFENXNmb19kWWNfX2NONmtiS1N5bE5LaUJLcS12TXBtT3BiY1RrU0VMMGswYlh3N3JVMzVrSm5lNjlPTzV3M0w4Zlp6cExJZnJVeXo1RzV4T1NkWG5HT0JidmM2Y2JIa0ZXZ2k3MjNYNkt3Ni11b3ByQ19zWEFjU3JIb1l2SG9xMmdiRDcwWG5JVUNNbVdSeGhqVHI5OVZ6VjJfNWM5a2IwN2Q4UUtkM1o3M1h5Y0E?oc=5",
+   "date": "2026-12-02T07:39:00.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -194,12 +200,6 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "3 Cavaliers Who Could Become Trade Candidates if Cleveland’s Season Doesn’t Turn Around",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmpLZTNFcGRNOW8tSkhHei0tSkhwRE01TkVUSE5MSHpNTmVIajd4ZkVaUF9LdkFEdUJTbHZjaGxtOFotUVIyUGxQQ0M5NWRTMUFBZFBkak5tUGJsVl9aYzFXa3ltRTlJVTdiWElDWUY5OTN2Y2ZfaUxlWEYzaFhNeVVvXzFKZVU0QWpnc1d4bUxGaGU3ZzFNTmJER0xLYk5WTVR4dGNfeG9jRE10X0VoekJFWGdFd21wMURocVJzdEZhaTFWUENsMnFNS3VNSlozX04xQQ?oc=5",
-   "date": "2026-11-27T22:00:01.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
    "title": "Cavaliers' Upcoming Home Stretch Will Put Their Contender Status to the Test",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFFETVNYRzBvVDg4b0pOdUtqZm45b1NxdXBrVzdlRnN3NzZxUFRpd2psLU1VSFNMZGFjb0lwb2wtcjRXTlZwY0tmM0xRQ2hRS1h3MDNmVWR3aW5NU0FiWHBydktXUy1vVlBlQnZEQmw1UHI0R1g2d1c0YW04QkE4X2M5VUUyT1JIS0Vjb1Z0M0hYSF90Y19zb0t0aHhnWDF3M04zc2djRG5yWURZT3NhNTJrT0Z3T0tlaU8yN0pIWGpfNlpz?oc=5",
    "date": "2026-11-27T20:21:09.000Z"
@@ -359,10 +359,17 @@
  ],
  "videos": [
   {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "FILM BREAKDOWN: The Cleveland Cavaliers have major defensive issues",
+   "link": "https://www.youtube.com/watch?v=0djqfrmW1nc",
+   "date": "2026-12-02T14:22:21.000Z",
+   "id": "0djqfrmW1nc"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers LOSE AGAIN! | Who Is to BLAME As Cavs are EXPOSED!?",
    "link": "https://www.youtube.com/watch?v=BRXBS_1rAWA",
-   "date": "2026-12-02T06:19:21.000Z",
+   "date": "2026-12-02T12:15:09.000Z",
    "id": "BRXBS_1rAWA"
   },
   {
