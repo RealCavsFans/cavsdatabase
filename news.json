@@ -79,12 +79,6 @@
    "date": "2026-12-01T10:02:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Cavs vs. Pacers: preview, odds, injury report, TV",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNV9mMHlpOTctTDhFZmt1NVZOVFIyc1JKbWYwamtjZEVmemYzZXRKNWFkb0RqZGItb01UaWdTWHRiLVN2WW9vcEZ6cE11bTQ1RjFVX2UzUWtwNVZ4VzN6WW9HSVREeUw1Y3hfVkRIaHJHOVdGc1o1b09zajN6UjZrdTFYM2llOXBtdW1STXpxaWNrQQ?oc=5",
-   "date": "2026-12-01T10:00:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Collins, Pacers, Hield, Cavs",
    "link": "https://www.hoopsrumors.com/2026/11/central-notes-collins-pacers-hield-cavs.html",
@@ -241,6 +235,12 @@
    "date": "2026-11-26T07:22:00.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Cavs collapse in the fourth quarter, lose to nemesis New York Knicks, 121-102",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNW9xbmpvdk9qNWI1NTN0aUtEYnZTb3lUUy15MzlmaDdIX0xCVUxIeHVtMzZDNzdGdmhYNHRYX3N2U3FzcWcwRU5rdDNScV9pUzZDeWNQN2NTRndNbWpOclhFczFVdU80Nl9JSTkyblNkT0habUExQjBtZnFEdmV3WjVUNWxUd0dUQ3ZXUGRwSzZfSktHTXlfaE9xLXVWQUpLMm1VVDVjSS01d0g4TlYtTlVVN1ZFNHhV?oc=5",
+   "date": "2026-11-26T03:14:00.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "Cavaliers Need Peyton Watson’s Recent Progress To Carry Into Knicks Matchup",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXlEVUtQX1BZZTg3cWx4cWNTSmE3MFIyalFrNVdMS3E0b0pKX2ktenlRMmVOamk1cG1BSlhWSVNfRkpOSHM0aUs0LUxZSENoRXFwUkNDMzhMTVBiOVFNaDBBN3ByOXB0cE5saFh5UzJtbjRUbkx0WG1NcE5iSmlnYjduZjdqaGgyU0NaSUNlQUx0bmZST2dsVm41WVJSc3ZwbVZGY3dYYlBnRHI0bDhtMTEyQzJYOXlyWU1VVlRvaE5SUzdI?oc=5",
@@ -352,6 +352,20 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers BLOW ANOTHER Double Digit Lead vs the Indiana Pacers",
+   "link": "https://www.youtube.com/watch?v=UwZrmBwx-H0",
+   "date": "2026-12-02T02:31:12.000Z",
+   "id": "UwZrmBwx-H0"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "REACTION: Cavs vs. Pacers",
+   "link": "https://www.youtube.com/watch?v=tw2IhFfFQ1w",
+   "date": "2026-12-02T02:27:04.000Z",
+   "id": "tw2IhFfFQ1w"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "Another Cavs Injury Blow: Norchad Omier Out 3–6 Weeks",
    "link": "https://www.youtube.com/watch?v=xmE_Aq4S2wU",
@@ -385,13 +399,6 @@
    "link": "https://www.youtube.com/watch?v=C6cOGUDgne8",
    "date": "2026-12-01T14:58:29.000Z",
    "id": "C6cOGUDgne8"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: Cavs try to stop losing streak vs Pacers & Haliburton",
-   "link": "https://www.youtube.com/watch?v=UwZrmBwx-H0",
-   "date": "2026-12-01T12:05:41.000Z",
-   "id": "UwZrmBwx-H0"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -490,13 +497,6 @@
    "link": "https://www.youtube.com/watch?v=3BMxf4Q-lCc",
    "date": "2026-11-28T23:52:49.000Z",
    "id": "3BMxf4Q-lCc"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Cooper Flagg was HUSTLING last night. #mavericks #dallasmaverics #nba",
-   "link": "https://www.youtube.com/watch?v=DRoXAIIXzzU",
-   "date": "2026-11-28T19:35:49.000Z",
-   "id": "DRoXAIIXzzU"
   },
   {
    "src": "Ultimate Cleveland Sports Show",

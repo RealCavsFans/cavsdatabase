@@ -5,13 +5,6 @@
  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918972",
  "next": [
   {
-   "d": "2026-12-01",
-   "opp": "Wake Forest",
-   "ha": "H",
-   "t": "9:00 PM ET",
-   "tv": "SEC Network"
-  },
-  {
    "d": "2026-12-05",
    "opp": "Hofstra",
    "ha": "H",
@@ -24,6 +17,13 @@
    "ha": "N",
    "t": "3:30 PM ET",
    "tv": "ESPN"
+  },
+  {
+   "d": "2026-12-18",
+   "opp": "High Point",
+   "ha": "H",
+   "t": "8:00 PM ET",
+   "tv": "SECN+"
   }
  ],
  "season": {
