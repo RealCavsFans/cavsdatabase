@@ -125,6 +125,19 @@
    "d": "2026-11-29",
    "o": "MIA",
    "notes": []
+  },
+  "0022600319": {
+   "d": "2026-12-01",
+   "o": "IND",
+   "notes": [
+    {
+     "n": "4",
+     "l": "losses in a row",
+     "t": "Longest losing streak since the 4 straight losses through Mar 21, 2025",
+     "h": "history/2024-25",
+     "a": "Mar 21, 2025"
+    }
+   ]
   }
  }
 }
