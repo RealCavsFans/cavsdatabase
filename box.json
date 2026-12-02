@@ -5285,37 +5285,7 @@
   "status": "final",
   "score": "107-124",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Gediminas Petraitis",
-    "50"
-   ],
-   [
-    "Referee",
-    "Marat Kogut",
-    "32"
-   ],
-   [
-    "Umpire",
-    "Brett Nansel",
-    "44"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    31,
-    32,
-    28,
-    16
-   ],
-   "opp": [
-    20,
-    35,
-    38,
-    31
-   ]
-  },
+  "top": "Donovan Mitchell: 27 pts, 1 reb, 3 ast",
   "out": [
    "James Harden",
    "Norchad Omier",
@@ -5494,7 +5464,38 @@
     "2"
    ]
   ],
-  "top": "Donovan Mitchell: 27 pts, 1 reb, 3 ast"
+  "qs": {
+   "cle": [
+    31,
+    32,
+    28,
+    16
+   ],
+   "opp": [
+    20,
+    35,
+    38,
+    31
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Gediminas Petraitis",
+    "50"
+   ],
+   [
+    "Referee",
+    "Marat Kogut",
+    "32"
+   ],
+   [
+    "Umpire",
+    "Brett Nansel",
+    "44"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-03": {
   "url": "https://www.nba.com/game/cle-vs-chi-0022600338/box-score",
