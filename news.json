@@ -13,12 +13,6 @@
    "date": "2026-12-02T02:36:09.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Cavs losing streak reaches season-high four games with 124-107 loss to Indiana Pacers",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnFPcHRpR3JpWnZCNTZxdHByR3VKWGxFTTFINUQwb1ZKRUo4dmFpNmlhYUI5a056T3B0WENnMFRwbldtcDUyUzMwUFRlWGoxWVpHY0VVQXh3ZnFsa1l2NFRxb29CTzRwSjdoZ09WSTVpX0JoNVY4ZjBYTngzU0c1OU56R2YwT3JPUmRNcDU1R2p3ZUpGVDljUjlkR1NOMU9NeEJ5MEM3RVBKUGxmNVhRTQ?oc=5",
-   "date": "2026-12-02T02:35:00.000Z"
-  },
-  {
    "src": "Cavaliers on SI",
    "title": "Cavaliers Look To Bounce Back in Tyrese Haliburton’s Return",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW1YbVdfRmwxdmtBb1l3b1BWV1U4TjBIaVE4X3VfekpEUE0zcWpWVHRNWFFNdks5WnNCcVVzNnBTZnUweGxjeGduVy04b0NUdnlfZG4zaXpjUHFvRG1JZi1UNllBWXl2SGJMT0c5clhsUmg4SnpSM0dpSlc0endCOExwczNidTNrOHZDc01HWjhuYUoxZVhJajhYajdrVFVsWUFBM1JQZUNVb0RwYnE0?oc=5",
@@ -35,6 +29,12 @@
    "title": "Kenny Atkinson calls out Donovan Mitchell and James Harden’s defense: ‘They got to be better’",
    "link": "https://www.fearthesword.com/cavs-features-profiles/55016/cavs-donovan-mitchell-james-harden-cleveland-cavaliers",
    "date": "2026-12-01T23:42:43.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "James Harden a late addition to Cavs’ injury report: Will he play Tuesday vs. Pacers?",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS09PektRNmROYlUzejZFUC1hNF9kdFBUbGZkZnRleHIwT2k5VEcxNE1ISUw3ZXdNWEJ3dzJKY2pqZ1pVU3UyYldMRWgxN2lQLTZzZHR5bUx3SF9OSzNaZGRId2YxNUVGcUlPem1TWS1MaGJENy1uUjIxaThJYzhiN0JIem1GdnZDZmFQY2M3VW1GZTZ4dV9aVTNQZUk3aFNydFZGUHpaRkViWF9oRnNjNEpjMHhRUWtGeTFsSmZBclh0M1U?oc=5",
+   "date": "2026-12-01T23:21:00.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -352,10 +352,17 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "Can the Cleveland Cavaliers Turn Their Season Around?",
+   "link": "https://www.youtube.com/watch?v=xPIN5Ddm9S4",
+   "date": "2026-12-02T03:40:18.000Z",
+   "id": "xPIN5Ddm9S4"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Pacers",
    "link": "https://www.youtube.com/watch?v=tw2IhFfFQ1w",
-   "date": "2026-12-02T03:15:55.000Z",
+   "date": "2026-12-02T03:35:23.000Z",
    "id": "tw2IhFfFQ1w"
   },
   {
@@ -518,13 +525,6 @@
    "link": "https://www.youtube.com/watch?v=kYxN2Q6Qmyo",
    "date": "2026-11-26T16:37:47.000Z",
    "id": "kYxN2Q6Qmyo"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "REACTION: Cleveland Cavaliers COLLAPSE AGAIN Against New York Knicks! | No Identity!?",
-   "link": "https://www.youtube.com/watch?v=UJ-qeFtIx5o",
-   "date": "2026-11-26T06:30:10.000Z",
-   "id": "UJ-qeFtIx5o"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
