@@ -683,9 +683,11 @@
    }
   }
  },
- "updated": "2026-12-01T10:51:34.848Z",
+ "updated": "2026-12-02T08:21:44.674Z",
  "debug": {
   "listed": 303,
-  "miss": []
+  "miss": [
+   "2026-12-01 IND: no pbpstats game"
+  ]
  }
 }
