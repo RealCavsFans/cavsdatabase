@@ -5499,7 +5499,24 @@
  },
  "2026-12-03": {
   "url": "https://www.nba.com/game/cle-vs-chi-0022600338/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Klajdi Mulla",
+    "79"
+   ],
+   [
+    "Referee",
+    "Ashley Olsen",
+    "25"
+   ],
+   [
+    "Umpire",
+    "Emily Murphy",
+    "27"
+   ]
+  ]
  },
  "2026-12-06": {
   "url": "https://www.nba.com/game/orl-vs-cle-0022601207/box-score",
