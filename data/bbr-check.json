@@ -202,7 +202,16 @@
    "url": "https://www.basketball-reference.com/boxscores/202611290CLE.html",
    "at": "2026-11-30T21:39:02.956Z",
    "players": 20
+  },
+  "0022600319": {
+   "v": 2,
+   "et": "2026-12-01",
+   "opp": "IND",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612010CLE.html",
+   "at": "2026-12-03T08:46:18.370Z",
+   "players": 20
   }
  },
- "checked": "2026-11-30T21:39:02.956Z"
+ "checked": "2026-12-03T08:46:18.371Z"
 }
