@@ -9,7 +9,7 @@ import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { extname } from 'node:path';
 import { execSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync, appendFileSync } from 'node:fs';
 
 const MODE = process.argv[2] || 'auto';
 const LIVE = process.env.NEWSLETTER_LIVE === 'true';
@@ -184,7 +184,8 @@ function prep(D, g, score, top, boxLink, opts) {
   return { g, cs, os, win, issueDay, md, w, l, hasRec: rec.length > 0, tn, tl, recap, hl, reads, play, moves, week, otd, nx: nxInfo, tape, inj, injNote, gl, stand, meet, around, lu, ch, drafted, notes, tq: opts.trivia, shot: opts.milestone || '', sotn: opts.sotn || null, names: (D.PL || []).map(p => p[0]),
     pid: n => (D.PL.find(p => p[0] === n) || [])[1], qs: opts.qs || null, where: (g[2] === 'H' ? 'vs ' : 'at ') + D.TEAMS[g[1]], whereShort: g[2] === 'H' ? 'Rocket Arena' : 'at ' + D.TEAMS[g[1]].split(' ').slice(-1)[0], boxLink, preseason: opts.preseason, test: opts.test, TEAMS: D.TEAMS };
 }
-const fontLink = `<!--[if !mso]><!--><link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&family=Geist+Mono:wght@700&display=swap" rel="stylesheet"><!--<![endif]-->`;
+/* Dec 4 (Luka): no Outlook conditional comments; Buttondown's default frame printed "<!--[if !mso]><!-->" as text at the top of the issue */
+const fontLink = `<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&family=Geist+Mono:wght@700&display=swap" rel="stylesheet">`;
 const wrapOpen = bg => `<meta name="viewport" content="width=device-width,initial-scale=1">${fontLink}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEF0F2"><tr><td align="center" style="padding:0">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:${bg}">
 <tr><td><a href="${SITE}"><img src="${SITE}/nl/header.png" width="600" alt="Cavs &amp; Coffee · freshly brewed after every game · presented by cavs_db" style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>`;
@@ -194,7 +195,7 @@ const FOOT_LOGO = ['logo-t.png', 120];   /* Nov 3: transparent wordmark (Luka's 
 const footer = (rule) => {
   const lk = (href, label) => `<a href="${href}" style="color:#860038;text-decoration:none;font-weight:700;white-space:nowrap">${label}</a>`;
   return `<tr><td style="padding:20px 16px 24px;text-align:center;font:12px/1.7 ${F.sans};color:#5D646C">${rule || ''}
-<a href="${SITE}" style="text-decoration:none"><img src="${SITE}/nl/${FOOT_LOGO[0]}" width="${FOOT_LOGO[1]}" alt="cavs_db" style="display:block;width:${FOOT_LOGO[1]}px;height:auto;border:0;margin:0 auto 10px"></a>
+<table role="presentation" align="center" cellpadding="0" cellspacing="0" style="margin:0 auto 10px"><tr><td align="center"><a href="${SITE}" style="text-decoration:none"><img src="${SITE}/nl/${FOOT_LOGO[0]}" width="${FOOT_LOGO[1]}" alt="cavs_db" style="display:block;width:${FOOT_LOGO[1]}px;height:auto;border:0;margin:0"></a></td></tr></table>
 <div style="font:12.5px/1.8 ${F.sans}">${footLinks.map(([t, r]) => lk(`${SITE}/${r}`, t)).join(' &nbsp;·&nbsp; ')}</div>
 <div style="font:12.5px/1.8 ${F.sans};margin:6px 0 14px">${lk('https://buttondown.com/cavscoffee/?referral_code={{ subscriber.referral_code }}', 'Share with a Cavs fan &rarr;')} &nbsp;·&nbsp; ${lk('https://www.buymeacoffee.com/cavsdb', '&#9749; Buy cavs_db a coffee')}</div>
 <div style="font:600 11.5px/1.5 ${F.sans};color:#5D646C;margin:-6px 0 14px;white-space:nowrap">Add us to your contacts to skip the spam folder.</div>
@@ -258,7 +259,8 @@ function coffeeBox(x, P, cell) {
   const cav = (bg, fg, sub, dim, pad) => `<td width="50%" align="center" valign="top" bgcolor="${bg}" style="background:${bg};padding:${pad}"><div style="font:800 20px/1 ${F.cond};color:${fg}">CLE</div><div style="font:700 36px/1.15 ${F.mono};color:${dim ? '#9A948B' : fg}">${x.cs}</div><div style="font:11px ${F.sans};color:${sub}">Cavaliers</div>${chip}</td>`;
   const opp = (pad) => cell(x.g[1], x.os, !x.win, NICK[x.g[1]] || '').replace('<td ', '<td valign="top" ').replace('padding:10px 0 9px;', `padding:${pad};`).replace(/border-bottom:4px solid [^;]+;/, '');
   const box = rows => T(rows, `bgcolor="${PAPER}" style="border:2px solid ${P.ink};background:${PAPER};border-collapse:collapse"`);
-  if (x.win) return box(`<tr><td width="50%" style="padding:6px 0 0">${img('steam', 42)}</td><td width="50%"></td></tr><tr><td width="50%" style="padding:0;line-height:0;font-size:0">${img('crema', '100%')}</td><td width="50%"></td></tr><tr>${cav(CO, PAPER, '#E9D6BE', false, '2px 0 10px')}${opp('2px 0 10px')}</tr>`);
+  /* Dec 4 (Luka): steam squiggles dropped, they read as a stray "(((" */
+  if (x.win) return box(`<tr><td width="50%" style="padding:10px 0 0;line-height:0;font-size:0">&nbsp;</td><td width="50%"></td></tr><tr><td width="50%" style="padding:0;line-height:0;font-size:0">${img('crema', '100%')}</td><td width="50%"></td></tr><tr>${cav(CO, PAPER, '#E9D6BE', false, '2px 0 10px')}${opp('2px 0 10px')}</tr>`);
   return box(`<tr>${cav(PAPER, '#9A948B', P.muted, true, '16px 0 2px')}${opp('16px 0 2px')}</tr><tr><td width="50%" bgcolor="${PAPER}" style="background:${PAPER};padding:0 10px 6px;line-height:0;font-size:0">${img('ring', '100%')}</td><td></td></tr>`)
     + T(`<tr><td width="50%" style="padding:0 0 0 2px;line-height:0;font-size:0"><img src="${SITE}/nl/drip.png" width="100%" alt="" style="display:block;width:100%;height:auto;border:0;margin-top:-3px"></td><td width="50%"></td></tr>`);
 }
@@ -290,7 +292,8 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
   /* email can't play video (Gmail and Outlook strip players), so this is built to look like one: the video's own frame plus a player bar; a tap opens it on YouTube */
   if (x.hl && x.hl.id) s.push(`<tr><td style="padding:12px 14px 0"><a href="${esc(x.hl.link)}" style="text-decoration:none"><img src="https://i.ytimg.com/vi/${esc(x.hl.id)}/hq720.jpg" width="572" alt="Play the full game highlights" style="display:block;width:100%;height:auto;border:0">${T(`<tr><td bgcolor="#101419" style="background:#101419;padding:10px 12px;font:800 13px ${F.sans};letter-spacing:.5px;color:#FFFFFF"><span style="display:inline-block;background:#C8102E;color:#FFFFFF;padding:3px 9px;margin-right:8px">&#9654;</span>PLAY HIGHLIGHTS</td><td bgcolor="#101419" align="right" style="background:#101419;padding:10px 12px;font:12px ${F.sans};color:#B9B2A8;white-space:nowrap">${x.hl.src === 'Cavs' ? 'Cavs' : 'NBA'} on YouTube</td></tr>`)}</a></td></tr>`);
   if (x.hl || x.recap) s.push(B(`${x.hl && !x.hl.id ? li(a(x.hl.link, '&#9654;&nbsp; Full game highlights'), { meta: x.hl.nba ? 'NBA.com' : 'NBA · YouTube' }) : ''}${x.recap ? li(a(x.recap.link, esc(x.recap.title)), { meta: 'RealCavsFans recap' }) : ''}`));
-  if (x.shot) s.push(B(`<div style="border-left:3px solid #F2B231;background:#FFFDF8;padding:9px 12px;margin-top:6px;font:14px/1.5 ${F.serif};color:${P.ink}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:2px solid #F2B231">${esc(nm)}</a>`) : t; })()}</div>`));
+  /* Dec 4 (Luka): espresso shot in the house style (sans text, wine kicker, dotted rules, name in wine), not a cream serif card */
+  if (x.shot) s.push(B(`<div style="border-top:1px dotted ${P.dot};border-bottom:1px dotted ${P.dot};padding:9px 0;margin-top:6px;font:14px/1.5 ${F.sans};color:${P.ink}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.wine};font-weight:700;text-decoration:none">${esc(nm)}</a>`) : t; })()}</div>`));
   if (x.nx) {
     const n = x.nx;
     s.push(K(n.tonight ? 'Tonight' : 'Up next', ['Preview', `${SITE}/games/${n.slug}`]), B(`<div style="font:800 26px/1 ${F.cond};color:${P.ink}"><span style="color:${P.wine}">CLE</span> ${n.home ? 'vs' : 'at'} ${n.o}</div><div style="font:12.5px ${F.sans};color:${P.muted};margin:4px 0 4px">${esc(short(n.date))} · ${esc(n.tip)} PM ET${n.tv ? ' · ' + esc(n.tv) : ''} · ${esc(n.radio)}</div>`));
@@ -485,7 +488,7 @@ const darkify = h => {
     return `<${tag}${pre} class="${[...cls].join(' ')}" style="${st}"${post}>`;
   });
   /* the footer wordmark: a light-text copy for dark mode (wine "cavs" would vanish); mail apps without dark mode never show it */
-  const out2 = out.replace(/(<img src="https:\/\/cavsdatabase\.com\/nl\/logo-t\.png"[^>]*?)style="([^"]*)"([^>]*>)/, (m, a, st, b) => `<div class="dm-lt">${a}style="${st}"${b}</div><!--[if !mso]><!--><div class="dm-dk" style="display:none;max-height:0;overflow:hidden;mso-hide:all">${a.replace('logo-t.png', 'logo-t-dark.png')}style="${st}"${b}</div><!--<![endif]-->`);
+  const out2 = out.replace(/(<img src="https:\/\/cavsdatabase\.com\/nl\/logo-t\.png"[^>]*?)style="([^"]*)"([^>]*>)/, (m, a, st, b) => `<div class="dm-lt">${a}style="${st}"${b}</div><div class="dm-dk" style="display:none;max-height:0;overflow:hidden;mso-hide:all">${a.replace('logo-t.png', 'logo-t-dark.png')}style="${st}"${b}</div>`);
   css.push(['dm-lt', 'display:none!important'], ['dm-dk', 'display:block!important;max-height:none!important;overflow:visible!important']);
   const uniq = [...new Map(css.map(([n, r]) => [n, r])).entries()];
   const block = `<meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><style>:root{color-scheme:light dark;supported-color-schemes:light dark}@media (prefers-color-scheme:dark){${uniq.map(([n, r]) => `.${n}{${r}}`).join('')}}${uniq.map(([n, r]) => `[data-ogsc] .${n}{${r}}`).join('')}</style>`;
@@ -504,12 +507,24 @@ void msBit; void topBit;
 await mkdir(new URL('nl/', root), { recursive: true });
 await writeFile(new URL('nl/last-issue.html', root), `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>${esc(subj)}</title><body style="margin:0">${html.replace('<!--UNSUB-->', '')}</body>`);
 
+/* Dec 4 (Luka): a check on the exact body before it goes to Buttondown. Anything a reader would see as code or a broken value
+   stops the send (the job fails and the phone alert fires); the later backup runs try again after a fix. */
+{ const body = html.replace(/<(style|script)[\s\S]*?<\/\1>/gi, ''), vis = body.replace(/<!--UNSUB-->/g, '').replace(/<[^>]+>/g, ' ');
+  const probs = [];
+  if (/<!--\[if|<!\[endif\]|<!--<!\[endif/i.test(body)) probs.push('Outlook conditional comment (shows as text outside our own template)');
+  const bad = vis.match(/\b(undefined|NaN|null|\[object \w+\]|Infinity)\b/g); if (bad) probs.push('broken value in text: ' + [...new Set(bad)].join(', '));
+  const tags = (body.match(/\{\{[^}]*\}\}/g) || []).filter(t => !/^\{\{ (subscriber\.referral_code|unsubscribe_url) \}\}$/.test(t)); if (tags.length) probs.push('unknown template tag ' + tags.join(', '));
+  if (/&lt;\/?[a-z]+[ >]|&lt;!--/i.test(vis)) probs.push('escaped HTML showing as text');
+  const imgs = [...body.matchAll(/<img [^>]*src="https:\/\/cavsdatabase\.com\/nl\/([^"]+)"/g)].map(m => m[1]).filter(f => !existsSync(new URL('nl/' + f, root)));
+  if (imgs.length) probs.push('missing image ' + imgs.join(', '));
+  if (probs.length) { console.log('::error::newsletter check failed, not sending:\n  ' + probs.join('\n  ')); process.exit(1); }
+  console.log('newsletter check: clean'); }
 if (DRY) { console.log('dry run:', subj); process.exit(0); }
 /* naked template: no Buttondown frame around the email (no "did someone forward you this", no repeated title, full phone width).
    Buttondown only allows it on some plans and then requires our own unsubscribe link, so fall back to the normal frame if it's refused */
 let email;
 try { email = await bd('/emails', 'POST', { subject: subj, body: html.replace('<!--UNSUB-->', '<br><a href="{{ unsubscribe_url }}" style="color:#8A8F96">Unsubscribe</a>'), status: 'draft', template: 'naked' }); console.log('naked template'); }
-catch (e) { console.log('naked template refused, using the default frame:', String(e).slice(0, 160)); email = await bd('/emails', 'POST', { subject: subj, body: html.replace('<!--UNSUB-->', ''), status: 'draft' }); }
+catch (e) { console.log('::warning::naked template refused, using the default frame:', String(e).slice(0, 160)); try { if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'frame=default\n'); } catch {} email = await bd('/emails', 'POST', { subject: subj, body: html.replace('<!--UNSUB-->', ''), status: 'draft' }); }
 console.log('draft created', email.id);
 const REAL = LIVE && (MODE === 'auto' || MODE === 'now');
 if (REAL) {

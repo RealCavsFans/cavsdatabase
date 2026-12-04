@@ -56,6 +56,9 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
       let top = stack[stack.length - 1]; if (!top || top.ind !== ind) { top = { ind, keys: new Set() }; stack.push(top); }
       if (top.keys.has(m[3])) dup = `${f} line ${i + 1}: "${m[3]}" repeated`; top.keys.add(m[3]); });
     dup ? bad(`workflow: ${dup}`) : ok(`workflow ${f}: no repeated keys`); } }
+/* Dec 4 (Luka): the newsletter body has no Outlook conditional comments; outside our own template Buttondown printed one as text */
+{ const fs3 = await import('fs'); const t = fs3.readFileSync('scripts/newsletter.mjs', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  /<!--\[if|<!\[endif\]/.test(t) ? bad('newsletter: Outlook conditional comment in the email body') : ok('newsletter: no conditional comments'); }
 /* Nov 13 (Luka): wording rules: these are never hyphenated. Nov 22 house style check: every source page, the newsletter and
    share-image scripts, not just the two main pages. Also: no pink (named pinks, or a new light wine tint not already
    approved), no ASCII "->" arrows in what readers see, and no "61.0%"-style zero decimals typed into page text. */

@@ -32,6 +32,7 @@ jobs:
           node-version: 22
       - run: npm i --no-save --no-package-lock --no-audit --no-fund playwright-core@1.56.0
       - name: Build and hand to Buttondown (waits for 6:19 AM ET)
+        id: nl
         run: node scripts/newsletter.mjs "$MODE"
         env:
           MODE: ${{ github.event.inputs.mode || 'auto' }}
@@ -56,3 +57,11 @@ jobs:
         run: |
           [ -n "$NTFY_TOPIC" ] || exit 0
           curl -s -m 15 -H "Title: cavsdatabase: ${{ github.workflow }} failed" -H "Priority: high" -H "Tags: warning" -H "Click: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" -d "The job stopped with an error. Tap to open the run on GitHub." "https://ntfy.sh/$NTFY_TOPIC" || true
+      # Dec 4 (Luka): never silent again. Buttondown refused our clean template and wrapped the issue in its own frame; say so on the phone
+      - name: Alert on Buttondown's default frame
+        if: steps.nl.outputs.frame == 'default'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || exit 0
+          curl -s -m 15 -H "Title: Cavs & Coffee went out in Buttondown's frame" -H "Priority: high" -H "Tags: warning" -d "Buttondown refused the clean (naked) template, so the issue has Buttondown's title on top and its footer at the bottom. The naked template needs the Professional plan." "https://ntfy.sh/$NTFY_TOPIC" || true
