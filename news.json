@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "cleveland.com",
+   "title": "What one word should apply to the Cavs’ Kenny Atkinson right now? — Terry Pluto",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkNGeXZRd0lmaXRSV2RkRXQ3YmVodmhJVzd4SVlsdUJ2d0VZZkUxNnNMR3NheHEtS1EzVVowT0JmdE5jZGdDRVdwYVdkM1dLQ1I3UFFBWXhsY0NMampscjc2MmlzUE1pdHREYWxBaUFVcGJwQXBpVGxCTm5nS201X0laaDZObXZlcHRfNGZaOGp3N09PTWg1SzJQMmJsbnZoMUJHQVJhYVAxVGxVYWt5blAtNmltQQ?oc=5",
+   "date": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
    "title": "How a player-led film session helped the Cavs to a streak-snapping and morale-boosting win over the Bulls",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmo3RS1HTEFxSWFPTFZjV2hqTzNqcHVBbFhkREVRS2ZyNmprTXExS3EtY0ZzME1wcVJfaFlrSlJsUnlwSlZ5WDFvSGZfYy1mZTBPNmVxdU9vZ3FrMjU2TDMwOEJwVElEaW91QlYtaUNxSHJ3YUFITkJ6UUgzbkYySk56WEV5OEJBeHYxdzlYbXNQWTZxekp4ZW5ldjZrN2FyVmxSV1pKQkt2V3E0cVVDa29YMDJHdUpZRG1BbjA0NnpFbGpRMkYxampxSk1CcUxSLUliV3hB?oc=5",
    "date": "2026-12-04T08:09:00.000Z"
@@ -44,12 +50,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "History may not repeat, but it sure rhymes: The Brooklyn warning signs are following Kenny Atkinson in Cleveland",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHB4RUk1V093MjJfNFM4MWloZ2xLclc0VnRhUkZQNF9OOWI4T0NKeFBoLVBQNWZsYUpST1dwdURxdkozSVM2WG1nZlVWZXZRNzFpUDdZUVJPOTRrblRWVXlLNTBYdXVKLXZzYnZWc0lQaEJ5RlRBVmtfOFhTdks2azdVRElMemFyX3RfZk1sR0RVRVhYdWlWWUhWajMzanVzQU9NTXZRNmV6QXRKdUZIU3d3VHV2LU5iYWJPbjhYajI5aWxKSDVBN0hVSDJ0d0ZfNGZKeDctUmdqZlN6MV9wVW45Uzh2LVFINmc?oc=5",
-   "date": "2026-12-03T11:30:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Was the Cavs’ Eastern Conference finals run fool’s gold all along?",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1h6ejN4Y1RoTGhsQml1ZXF5UGhEbkp3aUIwTU9CN1N3VDdMa0ZKY2ZKTTBUWnJCc296Ym9yRm96b2hHZTRQOUluMGhqbWZudWd3OW1rM2ZUaldDNnh5bFJtOG9vRnF3amZDYVljMlFGb043dE8zNkRZYnlRYkswTTBkSDZaOGMwQ25DM0g1MVNjOGpjbDk4YjFYdXhKY2hFMk1lbllXdDhaZDg?oc=5",
    "date": "2026-12-03T10:30:00.000Z"
@@ -58,7 +58,7 @@
    "src": "Cavaliers on SI",
    "title": "Cavaliers' Losing Streak Raises Major Questions About Kenny Atkinson and Players",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2hIUTYzNnA3SzBIaWg5YlhSVldEdW1yc3A1clZYMEZXVTZuNGs2SDA2QXc4S25Tdy1TdnNkS08yOE5XODZ4dmtXc1JLQnpsbUp4TmxrRkxJS2pQUGFVc3VkYTlnaDdqTXZ3X2V1TlJOTXp4dkpHbGtWcmhnMU9faDJuYmZiQkoydDFpa1BpMzVmZkpyVXRsY1VOOF9tcnEzTmVrNVU0SWlvVEFUNGNad25uMXBsZzNEcDctbGZyeHBTcHpjekROWHpn?oc=5",
-   "date": "2026-12-03T01:00:00.000Z"
+   "date": "2026-12-03T01:00:59.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -205,6 +205,12 @@
    "date": "2026-11-30T18:29:58.000Z"
   },
   {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers Must Embrace 'Defense Wins Championships' Mindset to Turn Season Around",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHV3ZEh5eWhmSnRaTl92VHJLRnJPQjlUZGxxaU9jUVRJYXdDNGc2RU9qM2FzdFpiVGJqMzl1WDNQT2VEbzk4X05KNUxpVVF0dWFmQUFYOUR0b2xPbHctTFlxeHUwbFBLcjhCSUduRVlyVEhicHliNlhicUtROEVwRmhjeUR6ZUwzX20yOWlRckRDTnZrdHdrd19NS19jSm9vNjZpSDVqT0hMTXRqUUJKQ0xfdTFsWUVTVXhpWG8yN0ttYWxSTUItZkdn?oc=5",
+   "date": "2026-11-30T12:59:45.000Z"
+  },
+  {
    "src": "cleveland.com",
    "title": "Meleek Thomas is finding his voice as the Cavs search for theirs",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYVJDb0R1blVQbWhBSkRkSlhjVWpDejdCSUtCbkwteTdtRExqOFM0T2pNdjBqYmI1UGVUcFBKcmNLSFd3WmdLNmJBX0JZNjd3MEFuY0ZpMFpJUE9hWW13WkVTMkZxZHpVMkRwV3V4VmZINk9ja0R0cllBWHVOaWNmWGpOdHMyWVNQc0hJZmNlWDJCeXhiRTJRMlNQcEhpNWVFMHZ2ZGZQZzk2NkZG?oc=5",
@@ -287,12 +293,6 @@
    "title": "Who are the Cavs? They’re still trying to figure that out",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGgxMGIxekFVV1U4TGRWbVJBQ2NsU3JobjhFb0FKT3VnYjJ6bDV2dzV4b1c4YmRSTjltYTMtN1BiWHZ4NTg4ZGVTTDJxNEMzS3VoMkhXUlJ6VS1ER0tOUWI3T0d0dnJ1OEk5NWtJS2RoeFoxZUFlbHl1UnlrYTdnT1JRWUJCYURyQTlpd3FDSzZDd3B0TEVxODZfUlpmUjFm?oc=5",
    "date": "2026-11-26T07:22:00.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "3 Players The Cavaliers Should Consider Moving Before The NBA Trade Deadline",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX1hjeWpVZzlqMGl5NTRKSTZNaGFWamJRNFotUDBNZEF5NmZwOUR6MWRseG84eFFNbUhzWjFWMWRNN3RnM3oteUZXTDNGV2I5NmhtLWg5S0FWQzd2RlY1OUI0T0pUTmUyRFNjVW5xT0hwQ2h0SWZ3WEhsdVNQbzZOdjJOSkJ1OXpHQXFNQ3JMSUJPdWVLVGhmRnk1MWVnaXFaMmdBMk1Rd2lOWHNiczVSaTNCS0tGeHk4MDhrdmlVMThBOGFZcWc?oc=5",
-   "date": "2026-11-24T16:00:00.000Z"
   }
  ],
  "podcasts": [
@@ -348,6 +348,27 @@
  ],
  "videos": [
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Beat Bulls in Chicago, End Skid",
+   "link": "https://www.youtube.com/watch?v=XVyfXJ06DUo",
+   "date": "2026-12-04T17:19:08.000Z",
+   "id": "XVyfXJ06DUo"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers SHUT DOWN Chicago Bulls as Jarrett Allen LEADS Epic Victory",
+   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
+   "date": "2026-12-04T17:08:52.000Z",
+   "id": "lxQNt6rYJ9U"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Cavs FINALLY Respond! Allen Dominates, Harden Closes Out Bulls",
+   "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
+   "date": "2026-12-04T16:48:59.000Z",
+   "id": "JlH6RIFh7sk"
+  },
+  {
    "src": "Ultimate Cleveland Sports Show",
    "title": "Did a PLAYERS ONLY film session save the Cavaliers season? | Cleveland CRUSHES Chicago to snap skid",
    "link": "https://www.youtube.com/watch?v=RoSUi32UKUc",
@@ -374,27 +395,6 @@
    "link": "https://www.youtube.com/watch?v=Ns3bVfarTo0",
    "date": "2026-12-04T04:50:00.000Z",
    "id": "Ns3bVfarTo0"
-  },
-  {
-   "src": "The Chase Down Podcast",
-   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Beat Bulls in Chicago, End Skid",
-   "link": "https://www.youtube.com/watch?v=XVyfXJ06DUo",
-   "date": "2026-12-04T04:49:52.000Z",
-   "id": "XVyfXJ06DUo"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Cavs FINALLY Respond! Allen Dominates, Harden Closes Out Bulls",
-   "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
-   "date": "2026-12-04T04:20:40.000Z",
-   "id": "JlH6RIFh7sk"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: Cleveland Cavaliers SHUT DOWN Chicago Bulls as Jarrett Allen LEADS Epic Victory",
-   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
-   "date": "2026-12-04T03:56:51.000Z",
-   "id": "lxQNt6rYJ9U"
   },
   {
    "src": "It's Cavalier Podcast",
