@@ -5502,37 +5502,7 @@
   "status": "final",
   "score": "116-104",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Klajdi Mulla",
-    "79"
-   ],
-   [
-    "Referee",
-    "Ashley Olsen",
-    "25"
-   ],
-   [
-    "Umpire",
-    "Emily Murphy",
-    "27"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    26,
-    32,
-    27,
-    31
-   ],
-   "opp": [
-    23,
-    31,
-    24,
-    26
-   ]
-  },
+  "top": "Jarrett Allen: 22 pts, 12 reb, 1 ast",
   "out": [
    "Norchad Omier",
    "Nae'Qwan Tomlin",
@@ -5744,7 +5714,38 @@
     "1"
    ]
   ],
-  "top": "Jarrett Allen: 22 pts, 12 reb, 1 ast"
+  "qs": {
+   "cle": [
+    26,
+    32,
+    27,
+    31
+   ],
+   "opp": [
+    23,
+    31,
+    24,
+    26
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Klajdi Mulla",
+    "79"
+   ],
+   [
+    "Referee",
+    "Ashley Olsen",
+    "25"
+   ],
+   [
+    "Umpire",
+    "Emily Murphy",
+    "27"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-06": {
   "url": "https://www.nba.com/game/orl-vs-cle-0022601207/box-score",

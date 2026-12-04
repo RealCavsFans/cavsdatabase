@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs. Bulls – Cleveland picks up much-needed win",
+   "link": "https://www.fearthesword.com/cavs-analysis/55139/player-grades-cavs-vs-bulls-cleveland-picks-up-much-needed-win",
+   "date": "2026-12-04T04:03:55.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Jarrett Allen posts double-double in Cavs 116-104 win over Bulls",
    "link": "https://www.fearthesword.com/cavs-scores-results/55136/jarrett-allen-posts-double-double-in-cavs-116-104-win-over-bulls",
    "date": "2026-12-04T03:32:03.000Z"
@@ -56,9 +62,9 @@
   },
   {
    "src": "cleveland.com",
-   "title": "Have the Cavs overestimated what this roster is capable of? Wine and Gold Talk podcast",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOallTdjJVVnAyUDFCVVhZaHVXX0Q0WHpCMUNaMkMzbVk5OW8tNU9uNEtRQjg1VGdtcDQ5dmZBTVdqWjc0TWhBelczWEo4RXVwdkdEQVdLY2hoWXVHZHpCV2ZfaXF6Qy0tUWxJZ3pMWWt2ZUUzN2d2dHlTOElEU0NiV28yMFhnVWlabnc0TGZEdEVQZkQyZmhqaC1oSklxQ0lPRWMtWENlWGptRmgyTEowTzJTVGhJUVhITkNDc3FiX1RzUVpYT0RzbQ?oc=5",
-   "date": "2026-12-02T10:00:00.000Z"
+   "title": "Cleveland.com 2026 Archives December 01, Page C",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jczdwT00yN0ZTaVU4V1NVSmRhcjU2NGpudUxjaUJCMGprU3hQanJrUlI0dE5OQ2NKZk1PYUhEUFFxeEkxdWVxWVR2VlBYdG91Q1E?oc=5",
+   "date": "2026-12-02T13:13:33.000Z"
   },
   {
    "src": "cleveland.com",
@@ -113,12 +119,6 @@
    "title": "James Harden a late addition to Cavs’ injury report: Will he play Tuesday vs. Pacers?",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS09PektRNmROYlUzejZFUC1hNF9kdFBUbGZkZnRleHIwT2k5VEcxNE1ISUw3ZXdNWEJ3dzJKY2pqZ1pVU3UyYldMRWgxN2lQLTZzZHR5bUx3SF9OSzNaZGRId2YxNUVGcUlPem1TWS1MaGJENy1uUjIxaThJYzhiN0JIem1GdnZDZmFQY2M3VW1GZTZ4dV9aVTNQZUk3aFNydFZGUHpaRkViWF9oRnNjNEpjMHhRUWtGeTFsSmZBclh0M1U?oc=5",
    "date": "2026-12-01T23:21:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Another Cavaliers forward added to the injury report",
-   "link": "https://www.fearthesword.com/cavs-injury-report/55011/another-cavaliers-forward-added-to-the-injury-report",
-   "date": "2026-12-01T23:16:04.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -348,25 +348,25 @@
  ],
  "videos": [
   {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: Jarrett Allen Leads the Cleveland Cavaliers in SNAPPING Their Losing Streak vs Bulls",
-   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
-   "date": "2026-12-04T03:56:51.000Z",
-   "id": "lxQNt6rYJ9U"
+   "src": "It's Cavalier Podcast",
+   "title": "REACTION: Cavs vs. Bulls",
+   "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
+   "date": "2026-12-04T04:20:40.000Z",
+   "id": "JlH6RIFh7sk"
   },
   {
    "src": "The Chase Down Podcast",
    "title": "Chase Down Podcast Live, presented by LECOM: Cavs Beat Bulls in Chicago, End Skid",
    "link": "https://www.youtube.com/watch?v=XVyfXJ06DUo",
-   "date": "2026-12-04T03:36:49.000Z",
+   "date": "2026-12-04T04:16:50.000Z",
    "id": "XVyfXJ06DUo"
   },
   {
-   "src": "It's Cavalier Podcast",
-   "title": "REACTION: Cavs vs. Bulls",
-   "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
-   "date": "2026-12-04T03:35:08.000Z",
-   "id": "JlH6RIFh7sk"
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers SHUT DOWN Chicago Bulls as Jarrett Allen LEADS Epic Victory",
+   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
+   "date": "2026-12-04T03:56:51.000Z",
+   "id": "lxQNt6rYJ9U"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -587,6 +587,20 @@
   }
  ],
  "highlights": [
+  {
+   "src": "Cavs",
+   "title": "Cavs at Bulls | Donovan Mitchell & Jarrett Allen Highlights | 12.03.2026",
+   "link": "https://www.youtube.com/watch?v=P9DU56b0rEs",
+   "date": "2026-12-04T04:06:17.000Z",
+   "id": "P9DU56b0rEs"
+  },
+  {
+   "src": "Cavs",
+   "title": "Cavs at Bulls | Game Highlights | 12.03.2026",
+   "link": "https://www.youtube.com/watch?v=ZFdnusknu7E",
+   "date": "2026-12-04T04:04:43.000Z",
+   "id": "ZFdnusknu7E"
+  },
   {
    "src": "NBA",
    "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
