@@ -2,9 +2,21 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Jarrett Allen posts double-double in Cavs 116-104 win over Bulls",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55136/jarrett-allen-posts-double-double-in-cavs-116-104-win-over-bulls",
+   "date": "2026-12-04T03:32:03.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs at Bulls game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55120/cavs-at-bulls-game-thread",
    "date": "2026-12-04T01:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Are The Cavaliers Asking Peyton Watson To Play The Wrong Position?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkd1aVlsVHZ1R1pncHlGZVdEZU1yN2p4X0xiNUllNHBmX3dNSHRHTzhyLXVUUUpKT3Y5V19hTlhLNzNBVE5PYVoxdExCTnMtSW9UN1lZc1h2WTBZajNMREE1VFp5YjNPek1vbDJBb1VySFRvdHJYbE5USjVDVUdYTlNJUEhmQWNqWnJpc0kxTHBHd2VsbTF6YkZwNTd4Z0hiSEtoYUt5ZVZtR3JoZVJoMVh5eDRCQkk?oc=5",
+   "date": "2026-12-03T21:28:39.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -121,12 +133,6 @@
    "date": "2026-12-01T21:09:19.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Meleek Thomas Could Force Cavaliers Into a Rotation Decision Sooner Than Expected",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONW9TU2Q2dExqTTRTV1BsODlmUEdRa2VMdUJqcFRJMUtobWVDd0RkaTJVSDl5TDhndll0U2E5MDhjWWxkVlB2NFhkZW1CYlB2OXlYMXNSVURNeVY2RW1PbERCWTlYVVd4eTdNOUt0SnZ0RDI3ZlUxdXVMRmdJY3hjVWpFckhZY0RGX2pxSW8ycm0zaTNFYjRibnZ6ejF6c3RKVk9MZkhiVTdveE53WGxyZmZsTHNuaGFsSXVPOGlkLUlYWFhZM1Z1STFLTm4?oc=5",
-   "date": "2026-12-01T21:00:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "NBA Names Wemby, Giannis Players Of The Month",
    "link": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
@@ -143,12 +149,6 @@
    "title": "Amid On-Court Struggles, Cavs Players Are Still Helping Cleveland Community Thrive",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ4Zk1nZDc1OVFFRG5MREt5OVZMYlpkWGhCSU5FVXpLWWpJU0V3UE9zeVlBRXNzUGZPc0pHblVkcTg3TVB0RTJDYWxpRWtyMGZpQl9iek9yamdFZmtHVFE1Y296Nm4yVUlqZ2pnQVJmaUtGZU1ZUzAwczJiVWxBdGFLUXFVd2NmeWZOclZCUzhHMzdiRDhPQUJxc1FmYVhSUmZreGlUUGR4NzltU1dyMGM3dEwwc0dUSzM1a2YyUWRMc1A5RlFXWDRVVjI?oc=5",
    "date": "2026-12-01T17:15:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Pacers: Preview, how to watch, odds, and injury report",
-   "link": "https://www.fearthesword.com/cavs-injury-report/55001/cavs-vs-pacers-preview-how-to-watch-odds-and-injury-report",
-   "date": "2026-12-01T16:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -348,10 +348,24 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Jarrett Allen Leads the Cleveland Cavaliers in SNAPPING Their Losing Streak vs Bulls",
+   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
+   "date": "2026-12-04T03:56:51.000Z",
+   "id": "lxQNt6rYJ9U"
+  },
+  {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Beat Bulls in Chicago, End Skid",
+   "link": "https://www.youtube.com/watch?v=XVyfXJ06DUo",
+   "date": "2026-12-04T03:36:49.000Z",
+   "id": "XVyfXJ06DUo"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Bulls",
    "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
-   "date": "2026-12-04T03:01:22.000Z",
+   "date": "2026-12-04T03:35:08.000Z",
    "id": "JlH6RIFh7sk"
   },
   {
@@ -360,13 +374,6 @@
    "link": "https://www.youtube.com/watch?v=5AMdH0o7Y3U",
    "date": "2026-12-03T21:50:02.000Z",
    "id": "5AMdH0o7Y3U"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Look to End Losing Streak in Chicago vs the Bulls",
-   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
-   "date": "2026-12-03T17:33:47.000Z",
-   "id": "lxQNt6rYJ9U"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
@@ -582,6 +589,13 @@
  "highlights": [
   {
    "src": "NBA",
+   "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
+   "link": "https://www.youtube.com/watch?v=buvwyeLqkQw",
+   "date": "2026-12-04T03:47:14.000Z",
+   "id": "buvwyeLqkQw"
+  },
+  {
+   "src": "NBA",
    "title": "PACERS at CAVALIERS | FULL GAME HIGHLIGHTS | December 1, 2026",
    "link": "https://www.youtube.com/watch?v=N2wlTLvjpUk",
    "date": "2026-12-02T02:36:42.000Z",
@@ -600,13 +614,6 @@
    "link": "https://www.youtube.com/watch?v=ijXNLi63Xxw",
    "date": "2026-11-26T03:11:37.000Z",
    "id": "ijXNLi63Xxw"
-  },
-  {
-   "src": "NBA",
-   "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | November 23, 2026",
-   "link": "https://www.youtube.com/watch?v=fPuiys2IFmk",
-   "date": "2026-11-24T03:47:18.000Z",
-   "id": "fPuiys2IFmk"
   }
  ]
 }
