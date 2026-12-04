@@ -2,7 +2,7 @@
  "articles": [
   {
    "src": "cleveland.com",
-   "title": "How a player-led film session helped Cavs to streak-snapping and morale-boosting win over Bulls",
+   "title": "How a player-led film session helped the Cavs to a streak-snapping and morale-boosting win over the Bulls",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmo3RS1HTEFxSWFPTFZjV2hqTzNqcHVBbFhkREVRS2ZyNmprTXExS3EtY0ZzME1wcVJfaFlrSlJsUnlwSlZ5WDFvSGZfYy1mZTBPNmVxdU9vZ3FrMjU2TDMwOEJwVElEaW91QlYtaUNxSHJ3YUFITkJ6UUgzbkYySk56WEV5OEJBeHYxdzlYbXNQWTZxekp4ZW5ldjZrN2FyVmxSV1pKQkt2V3E0cVVDa29YMDJHdUpZRG1BbjA0NnpFbGpRMkYxampxSk1CcUxSLUliV3hB?oc=5",
    "date": "2026-12-04T08:09:00.000Z"
   },
@@ -349,6 +349,13 @@
  "videos": [
   {
    "src": "Ultimate Cleveland Sports Show",
+   "title": "Did a PLAYERS ONLY film session save the Cavaliers season? | Cleveland CRUSHES Chicago to snap skid",
+   "link": "https://www.youtube.com/watch?v=RoSUi32UKUc",
+   "date": "2026-12-04T15:43:16.000Z",
+   "id": "RoSUi32UKUc"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
    "title": "Is Donovan Mitchell the #1 person to blame for the Cleveland Cavaliers early season struggles?",
    "link": "https://www.youtube.com/watch?v=dGpJ7hEL0DI",
    "date": "2026-12-04T15:22:37.000Z",
@@ -570,20 +577,6 @@
    "link": "https://www.youtube.com/watch?v=4L8LP_wVQSk",
    "date": "2026-11-25T15:40:50.000Z",
    "id": "4L8LP_wVQSk"
-  },
-  {
-   "src": "The Chase Down Podcast",
-   "title": "Chase Down Podcast Live, presented by LECOM: Chicago Runs Away from the Cavs",
-   "link": "https://www.youtube.com/watch?v=DkDpztGyZOk",
-   "date": "2026-11-24T19:19:43.000Z",
-   "id": "DkDpztGyZOk"
-  },
-  {
-   "src": "Ultimate Cleveland Sports Show",
-   "title": "Has the NBA gone TOO FAR by adding another set of alternate uniforms?",
-   "link": "https://www.youtube.com/watch?v=rX64iyTnViQ",
-   "date": "2026-11-24T16:36:05.000Z",
-   "id": "rX64iyTnViQ"
   }
  ],
  "highlights": [
