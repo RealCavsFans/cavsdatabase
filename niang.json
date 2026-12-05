@@ -5,13 +5,6 @@
  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909731",
  "next": [
   {
-   "d": "2026-12-05",
-   "opp": "Hofstra",
-   "ha": "H",
-   "t": "2:00 PM ET",
-   "tv": "SECN+"
-  },
-  {
    "d": "2026-12-13",
    "opp": "Houston",
    "ha": "N",
@@ -24,6 +17,13 @@
    "ha": "H",
    "t": "8:00 PM ET",
    "tv": "SECN+"
+  },
+  {
+   "d": "2026-12-22",
+   "opp": "Louisiana",
+   "ha": "H",
+   "t": "6:00 PM ET",
+   "tv": "SEC Network"
   }
  ],
  "season": {
