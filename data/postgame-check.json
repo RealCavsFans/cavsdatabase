@@ -1,0 +1,31 @@
+{
+ "game": "0022600338",
+ "checked": "2026-12-04T06:11:08.168Z",
+ "box": {
+  "checked": "2026-12-04T06:11:07.758Z",
+  "mode": "recent",
+  "games": [
+   {
+    "game": "2026-12-03 @ CHI",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-12-01 vs IND",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-11-29 vs MIA",
+    "issues": [],
+    "notes": []
+   }
+  ]
+ },
+ "season": {
+  "checked": "2026-12-04T06:11:07.998Z",
+  "season": "2026-27",
+  "games": 22,
+  "issues": []
+ }
+}

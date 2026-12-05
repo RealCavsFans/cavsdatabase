@@ -1,0 +1,598 @@
+{
+ "articles": [
+  {
+   "src": "Cavaliers on SI",
+   "title": "The Cavaliers May Have Found a Rotation Formula They Need to Stick With",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEl3TFg5Z20zSGJnYTkxWV9WeFRvUzNNWTFUai13RGZMeDNld0owWTBiUC12Sy1pQXVFN0JVc2NkanBGaXNZS3c2V2otLXEyQm9FNllxa09Lenk2dVBteE1TbEZqdHNwMWk5SDA1YXFrdC1kS3dVZUtKY3Rza193bldNRVlmM0R1Q0xCb3dLVDB4ckVkazVEckhlZzJkX2xWcElPSVFIdEFzZFVKanBWZ0FXMjdXYzdBajBqRExyQQ?oc=5",
+   "date": "2026-12-05T20:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Ranking Cleveland’s Biggest Midseason Questions From Most to Least Urgent",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdU83THZlWUhRNFEyUFBQbkRqTTdnZnZlSEM3WGl6ZzZPb2d2LXVibjd1cjV3T0VOMWFWdmVwYlhPQTFVSHhxYV85b09CaW5fc2E4M3dlamstU0JTVU1xNEZJdnlsRjFNb3h4YjF5cTZOdC1mU2FwaVVnMVY1MVFYZGRlZVNrMklhbGNkZXdqZmlLcWwxUFhTbE9EbVNHV1BfOEVCWjN0eXM1YWlaM3djM1ZZRC1aZklDaUJsNkdld0laQQ?oc=5",
+   "date": "2026-12-05T16:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Why this is a much different situation for Shedeur Sanders — Terry Pluto",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjQ4bkk1UHRrclJNWm9oQTFNVmxuekVkV0I0TVVXbWxrRkEzOXdKajhHNUlHX3ZYT2ctYTRaMWJkaTI4d1B4X2dvX3FQRzVZMFl5ZmN0T2trVUlYYUtDXzctRXY4NUkwT2tzUUZuRDVCeXFpQlI1SkVPdG16OVVIeUVJZkRNR2w3UVNkLVJveFZfeWZ5UWM5bm5ub3U3NUVrZDFseVh0S1FlMkFpS3Q3WU04TEs?oc=5",
+   "date": "2026-12-05T11:00:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Defense is ‘the only thing that matters’ after Cavs player-only meeting",
+   "link": "https://www.fearthesword.com/cavs-features-profiles/55151/defense-is-the-only-thing-that-matters-after-cavs-player-only-meeting",
+   "date": "2026-12-04T17:53:27.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "What one word should apply to the Cavs’ Kenny Atkinson right now? — Terry Pluto",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkNGeXZRd0lmaXRSV2RkRXQ3YmVodmhJVzd4SVlsdUJ2d0VZZkUxNnNMR3NheHEtS1EzVVowT0JmdE5jZGdDRVdwYVdkM1dLQ1I3UFFBWXhsY0NMampscjc2MmlzUE1pdHREYWxBaUFVcGJwQXBpVGxCTm5nS201X0laaDZObXZlcHRfNGZaOGp3N09PTWg1SzJQMmJsbnZoMUJHQVJhYVAxVGxVYWt5blAtNmltQQ?oc=5",
+   "date": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "How a player-led film session helped the Cavs to a streak-snapping and morale-boosting win over the Bulls",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmo3RS1HTEFxSWFPTFZjV2hqTzNqcHVBbFhkREVRS2ZyNmprTXExS3EtY0ZzME1wcVJfaFlrSlJsUnlwSlZ5WDFvSGZfYy1mZTBPNmVxdU9vZ3FrMjU2TDMwOEJwVElEaW91QlYtaUNxSHJ3YUFITkJ6UUgzbkYySk56WEV5OEJBeHYxdzlYbXNQWTZxekp4ZW5ldjZrN2FyVmxSV1pKQkt2V3E0cVVDa29YMDJHdUpZRG1BbjA0NnpFbGpRMkYxampxSk1CcUxSLUliV3hB?oc=5",
+   "date": "2026-12-04T08:09:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs. Bulls – Cleveland picks up much-needed win",
+   "link": "https://www.fearthesword.com/cavs-analysis/55139/player-grades-cavs-vs-bulls-cleveland-picks-up-much-needed-win",
+   "date": "2026-12-04T04:03:55.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs snap four-game losing streak with 116-104 win over Chicago Bulls",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXZoYlVaS05vSDBKUG1BUmJMQ1NpZXlrYlNCa3FBWmxRVWhOQVhhdDhIRldGWWV6MERqTjhMQXRJZWNpcXEyRC1FbmlKTlJ5dTV5NGw5MkhUVFZldjFOdEREUERVdGZ1cWVQYTlqenlxbDRzSUZiNmVZc1FxR3Bndms5RVJFaldtcWIzRnBqdlMxRzk2N2FBV1N1dlFic0xNQWRWNWstQ3RtMXlVNTZiUEZOUQ?oc=5",
+   "date": "2026-12-04T03:41:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Jarrett Allen posts double-double in Cavs 116-104 win over Bulls",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55136/jarrett-allen-posts-double-double-in-cavs-116-104-win-over-bulls",
+   "date": "2026-12-04T03:32:03.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs at Bulls game thread",
+   "link": "https://www.fearthesword.com/cavs-game-previews/55120/cavs-at-bulls-game-thread",
+   "date": "2026-12-04T01:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Are The Cavaliers Asking Peyton Watson To Play The Wrong Position?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkd1aVlsVHZ1R1pncHlGZVdEZU1yN2p4X0xiNUllNHBmX3dNSHRHTzhyLXVUUUpKT3Y5V19hTlhLNzNBVE5PYVoxdExCTnMtSW9UN1lZc1h2WTBZajNMREE1VFp5YjNPek1vbDJBb1VySFRvdHJYbE5USjVDVUdYTlNJUEhmQWNqWnJpc0kxTHBHd2VsbTF6YkZwNTd4Z0hiSEtoYUt5ZVZtR3JoZVJoMVh5eDRCQkk?oc=5",
+   "date": "2026-12-03T21:28:39.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs at Bulls: Preview, how to watch, odds, and injury report",
+   "link": "https://www.fearthesword.com/cavs-injury-report/55121/cavs-vs-bulls-preview-how-to-watch-odds-and-injury-report",
+   "date": "2026-12-03T16:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Curtis Jones’ Scoring surge Gives Cavaliers a Prospect Worth Watching",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkV2WXFYYUdwOVNEUkxRSktBeG0wRXZvMFBhUWt2V0Z0dGU5NFgzQW5WSWpRQmppUG1TZm5iU1NuaGFCLTdZOWN3LVFtQ0w1bUpGQWRUS0ZrZzBjaUtDVUFGQTd3bU1tOVdzT3lPUzdfc0J5Uk1TY0ZzcTE1WXpjdVVvbzdsd051WjhNTmpmWEpZWFZ3bEtJNlNyTHotaGFGUmJMMHFQbU55QXYtY2dualNORFFjOVJMaDVR?oc=5",
+   "date": "2026-12-03T15:00:01.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "History may not repeat, but it sure rhymes: The Brooklyn warning signs are following Kenny Atkinson in Cleveland",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHB4RUk1V093MjJfNFM4MWloZ2xLclc0VnRhUkZQNF9OOWI4T0NKeFBoLVBQNWZsYUpST1dwdURxdkozSVM2WG1nZlVWZXZRNzFpUDdZUVJPOTRrblRWVXlLNTBYdXVKLXZzYnZWc0lQaEJ5RlRBVmtfOFhTdks2azdVRElMemFyX3RfZk1sR0RVRVhYdWlWWUhWajMzanVzQU9NTXZRNmV6QXRKdUZIU3d3VHV2LU5iYWJPbjhYajI5aWxKSDVBN0hVSDJ0d0ZfNGZKeDctUmdqZlN6MV9wVW45Uzh2LVFINmc?oc=5",
+   "date": "2026-12-03T11:30:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Was the Cavs’ Eastern Conference finals run fool’s gold all along?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1h6ejN4Y1RoTGhsQml1ZXF5UGhEbkp3aUIwTU9CN1N3VDdMa0ZKY2ZKTTBUWnJCc296Ym9yRm96b2hHZTRQOUluMGhqbWZudWd3OW1rM2ZUaldDNnh5bFJtOG9vRnF3amZDYVljMlFGb043dE8zNkRZYnlRYkswTTBkSDZaOGMwQ25DM0g1MVNjOGpjbDk4YjFYdXhKY2hFMk1lbllXdDhaZDg?oc=5",
+   "date": "2026-12-03T10:30:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers' Losing Streak Raises Major Questions About Kenny Atkinson and Players",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2hIUTYzNnA3SzBIaWg5YlhSVldEdW1yc3A1clZYMEZXVTZuNGs2SDA2QXc4S25Tdy1TdnNkS08yOE5XODZ4dmtXc1JLQnpsbUp4TmxrRkxJS2pQUGFVc3VkYTlnaDdqTXZ3X2V1TlJOTXp4dkpHbGtWcmhnMU9faDJuYmZiQkoydDFpa1BpMzVmZkpyVXRsY1VOOF9tcnEzTmVrNVU0SWlvVEFUNGNad25uMXBsZzNEcDctbGZyeHBTcHpjekROWHpn?oc=5",
+   "date": "2026-12-03T01:00:59.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "The Cavaliers Are a Disaster. What Happens Now?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUpRbW5ZaUtqeVNCbjVjdWdzNDQwYndwODlpblR3ZFI2TEVpcm43Q2tIbjBqYU01aTBJSWtON3NmMzhJbEVSenlBQm5OWnhnRFlnZzk1SEJVV09uZXM5VGpHY3o1MHdCQmFDbVptTkdvaHA1Vjcwb2NkdW5pY1V6ODdB?oc=5",
+   "date": "2026-12-02T22:47:35.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Central Notes: Cavs, Watson, Hezonja, Cunningham, Hawkins",
+   "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-slide-watson-hezonja-cunningham-hawkins.html",
+   "date": "2026-12-02T21:53:56.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "‘Unacceptable’: Cavs forced to look inward as freefall continues and frustration grows",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3RzZGMwc09YVWh4d1JuNlFENXNmb19kWWNfX2NONmtiS1N5bE5LaUJLcS12TXBtT3BiY1RrU0VMMGswYlh3N3JVMzVrSm5lNjlPTzV3M0w4Zlp6cExJZnJVeXo1RzV4T1NkWG5HT0JidmM2Y2JIa0ZXZ2k3MjNYNkt3Ni11b3ByQ19zWEFjU3JIb1l2SG9xMmdiRDcwWG5JVUNNbVdSeGhqVHI5OVZ6VjJfNWM5a2IwN2Q4UUtkM1o3M1h5Y0E?oc=5",
+   "date": "2026-12-02T19:56:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "The Cavs haven’t constructed the right roster around Donovan Mitchell",
+   "link": "https://www.fearthesword.com/cavs-features-profiles/55090/cavs-donovan-mitchell-cleveland-cavaliers-utah-jazz-james-harden",
+   "date": "2026-12-02T19:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cleveland.com 2026 Archives December 01, Page C",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jczdwT00yN0ZTaVU4V1NVSmRhcjU2NGpudUxjaUJCMGprU3hQanJrUlI0dE5OQ2NKZk1PYUhEUFFxeEkxdWVxWVR2VlBYdG91Q1E?oc=5",
+   "date": "2026-12-02T13:13:33.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "All Duds, No Studs: Cavaliers Collapse in Second Half, Lose Fourth Straight to Pacers",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVRCOTNiX0NoeFk4NXpBNVl3RXBCN1NjLVAtWDZPQndmX2Z0R1k4SmRVNFFGVzN4bEt1WFZTbV90dGY4WGxTX201N3Rxc0xhQmt4bTFlV3RYU3JqM0dfdmR5U2NPcjdRNVJDX0JQSUU2S0R3bUdhMTgyZjdVTlIwWUFKVmZqcWFvSkppRG5oZDRUMFU1ODYtTXA5a0xXYTdYemdVRXJiQ19NS0Ribl9nN2pldDlBaUxkNzZJWURKTTJCbGQxdGhiX0pjS0NOUQ?oc=5",
+   "date": "2026-12-02T12:37:48.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "‘With talent comes responsibility’: Donovan Mitchell must lead the way back for the Cavs before the season slips away — Ethan Sands",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVXF0bm1ZU3dpVHF0MUFBTF83elRnZHhiLUdMdW56Wko1TnJoX2g1cVY1bFhpQnJMdHEwNFpBTGEzVllEQ1VESlVCX2YxZmtBZ0swUEljY1JnemJuVEFsQmdDQl9sSjVJWFBuakxORnZ1dXJMVUowMkVJZVZFY25HQXA1Nkt2OEphclFybjBEeE5PYXBUWVp2ZkZTcV9iTklLbWVLY3BvV2UwTGhxODl6cFNDQlYyYkdGM3B1d3RKQmRUNUxwR0w0NURZMS0zQzlSLTA0cDhrcHhPNEM5NTRFMlF1c00?oc=5",
+   "date": "2026-12-02T11:00:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Diving deeper into Cavs 124-107 loss to Pacers: Cleveland’s defense is broken",
+   "link": "https://www.fearthesword.com/cavs-analysis/55040/cavs-diving-deeper-cleveland-cavaliers-indiana-pacers-donovan-mitchell-tyrese-haliburton-jarrett-allen",
+   "date": "2026-12-02T06:09:26.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Pacers – Donovan Mitchell empties the clip",
+   "link": "https://www.fearthesword.com/cavs-analysis/55043/player-grades-cavs-vs-pacers-donovan-mitchell-empties-the-clip",
+   "date": "2026-12-02T02:50:12.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs booed off the floor as Pacers beat them 124-107",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55042/cavs-booed-off-the-floor-as-pacers-beat-them-124-107",
+   "date": "2026-12-02T02:36:09.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs’ losing streak reaches season-high four games with 124-107 loss to Indiana Pacers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnFPcHRpR3JpWnZCNTZxdHByR3VKWGxFTTFINUQwb1ZKRUo4dmFpNmlhYUI5a056T3B0WENnMFRwbldtcDUyUzMwUFRlWGoxWVpHY0VVQXh3ZnFsa1l2NFRxb29CTzRwSjdoZ09WSTVpX0JoNVY4ZjBYTngzU0c1OU56R2YwT3JPUmRNcDU1R2p3ZUpGVDljUjlkR1NOMU9NeEJ5MEM3RVBKUGxmNVhRTQ?oc=5",
+   "date": "2026-12-02T02:35:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers Look To Bounce Back in Tyrese Haliburton’s Return, Start Slow Tuesday Night",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW1YbVdfRmwxdmtBb1l3b1BWV1U4TjBIaVE4X3VfekpEUE0zcWpWVHRNWFFNdks5WnNCcVVzNnBTZnUweGxjeGduVy04b0NUdnlfZG4zaXpjUHFvRG1JZi1UNllBWXl2SGJMT0c5clhsUmg4SnpSM0dpSlc0endCOExwczNidTNrOHZDc01HWjhuYUoxZVhJajhYajdrVFVsWUFBM1JQZUNVb0RwYnE0?oc=5",
+   "date": "2026-12-02T01:36:40.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs vs. Pacers game thread",
+   "link": "https://www.fearthesword.com/cavs-game-previews/55000/cavs-vs-pacers-game-thread",
+   "date": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Warriors' Lendeborg, Wizards' Dybantsa Named Rookies Of The Month",
+   "link": "https://www.hoopsrumors.com/2026/12/warriors-lendeborg-wizards-dybantsa-named-rookies-of-the-month.html",
+   "date": "2026-12-01T21:13:24.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers Injury Woes Worsen As Norchad Omier Expected To Be Sidelined Indefinitely",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbjhxWlRIUThIcnBaa0V3TE0xLUNHbTNPZmRXMDhhLVczSGJyc0JYSkU3VVNUUzFyOTdZbGlFcGFLR3dRMFJmTVhYalltLV9aaUpkZTNDZmhvT1pzSmYyNDJoVGJvV0IzSkZjVEl3clhRLWFfdzdCZ3c4RWpTQUdrdHUtdlJlT28tVDV1TGVULXNJT0twWVdMc2ZYaDg3RU1Nb1UtSU1JQmZNdGc5YkZDRFNjcW5xcnhwME5SMVZzc1hLSHEybmR3ckpNYV9ZZw?oc=5",
+   "date": "2026-12-01T21:09:19.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Meleek Thomas Could Force Cavaliers Into a Rotation Decision Sooner Than Expected",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONW9TU2Q2dExqTTRTV1BsODlmUEdRa2VMdUJqcFRJMUtobWVDd0RkaTJVSDl5TDhndll0U2E5MDhjWWxkVlB2NFhkZW1CYlB2OXlYMXNSVURNeVY2RW1PbERCWTlYVVd4eTdNOUt0SnZ0RDI3ZlUxdXVMRmdJY3hjVWpFckhZY0RGX2pxSW8ycm0zaTNFYjRibnZ6ejF6c3RKVk9MZkhiVTdveE53WGxyZmZsTHNuaGFsSXVPOGlkLUlYWFhZM1Z1STFLTm4?oc=5",
+   "date": "2026-12-01T21:00:00.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "NBA Names Wemby, Giannis Players Of The Month",
+   "link": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
+   "date": "2026-12-01T20:47:27.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Cavs' Norchad Omier (Foot) Expected To Miss 3-6 Weeks",
+   "link": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
+   "date": "2026-12-01T19:58:29.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Amid On-Court Struggles, Cavs Players Are Still Helping Cleveland Community Thrive",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ4Zk1nZDc1OVFFRG5MREt5OVZMYlpkWGhCSU5FVXpLWWpJU0V3UE9zeVlBRXNzUGZPc0pHblVkcTg3TVB0RTJDYWxpRWtyMGZpQl9iek9yamdFZmtHVFE1Y296Nm4yVUlqZ2pnQVJmaUtGZU1ZUzAwczJiVWxBdGFLUXFVd2NmeWZOclZCUzhHMzdiRDhPQUJxc1FmYVhSUmZreGlUUGR4NzltU1dyMGM3dEwwc0dUSzM1a2YyUWRMc1A5RlFXWDRVVjI?oc=5",
+   "date": "2026-12-01T17:15:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers’ Latest Loss Is Strong Evidence Against Realistic Championship Hopes",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekd2MVlUSUNZMWFUa3FsR29adFBFYVdmNmlDeGxEQ08zY3hkZWxPWFJJYm1YeXF6MXV1SXpMc3AwWllKYm5WYzVZODRwMnU2eUJ2UEc5YUlwWGtGUDY5TEF6UU9ZbGl4cU9ScUFIZDQxallVMks1bzg3cmM1X3hYRFpYMVRvZjVabUdmOHd3RW8zOWN5bWNqUEJsTUNHSDhTM21qRG9ETjA3cThUZWdiVVBPRnlxR2xnWENNNjc3MHNMSElib0dF?oc=5",
+   "date": "2026-12-01T12:49:20.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Central Notes: Collins, Pacers, Hield, Cavs",
+   "link": "https://www.hoopsrumors.com/2026/11/central-notes-collins-pacers-hield-cavs.html",
+   "date": "2026-12-01T05:05:09.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs’ Evan Mobley receives promising news following recent injury re-evaluation",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2dkcm1fdHVvcHhrM0cya2tXWU9ycjhmVVpoUk1NR0E5bkJNVnBjVnN3SHNhU01OM3V2cm1wbGd2M3BPNFRjS3otUV80VXlwV1pjcjBySWFHZmZ2VWwwNllpcGVhbXF5dUQyVUFLdXR1VzJyXzR1MTZ6NWVKTTRkbFk3ODNzQTNjdkNKcFVvMEpLU0xvelZLVUJDWmdXNmYwR0YzdHZ4YmVmX2VFeFItVTZweXZfQUo3N0lkNXMzYw?oc=5",
+   "date": "2026-11-30T21:07:00.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Cavs' Evan Mobley (Toe) Expected To Return In 1-2 Weeks",
+   "link": "https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html",
+   "date": "2026-11-30T18:29:58.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Meleek Thomas is finding his voice as the Cavs search for theirs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYVJDb0R1blVQbWhBSkRkSlhjVWpDejdCSUtCbkwteTdtRExqOFM0T2pNdjBqYmI1UGVUcFBKcmNLSFd3WmdLNmJBX0JZNjd3MEFuY0ZpMFpJUE9hWW13WkVTMkZxZHpVMkRwV3V4VmZINk9ja0R0cllBWHVOaWNmWGpOdHMyWVNQc0hJZmNlWDJCeXhiRTJRMlNQcEhpNWVFMHZ2ZGZQZzk2NkZG?oc=5",
+   "date": "2026-11-30T10:05:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Underwhelming Cavs reach uncharted territory in Kenny Atkinson era",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnhIdFpNZXFab2lzN0RWNDBtdFd3dllRamp4aVhmejQ4amhRMU50NXJwcjYtZzRFZUlGem9iRnNOM1FLYUUwN1lyVnVWelRtdEF3ZmtDUjN6dHpEV3BZVXBiR0xwd3FsQTFIMGdrNXZDeWVDSmdEa19RRGRsejA5Mjhwd0hPM210MTNSMm01bFZNVF90OXBRSmNmYUNjOFh2ZUlSelhYczVfLWNhakFz?oc=5",
+   "date": "2026-11-30T10:00:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs’ slide continues with 124-119 loss to Miami Heat",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONk9VTEpGZ0UtRThPbm5ZbGkwMlUySW5WUFJ1VlhGakgwWVViODFrd3kxYi1qUnZsN0JrOTMxQnhjZzd6VXNBTVVFa3NGU3hMcG1Zb3g2enF6anZoTlJ0N0xOZDBWdldfV0h4NDdLZnhWU2x2WTNpcjNVNXZKU1RpU3AzdHZiODlxbWx4V0JQYl95YWxPWUZ0Vk1sa2Y?oc=5",
+   "date": "2026-11-29T23:27:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers Set For Critical Matinee with Heat: Starting Lineups, Injuries and More",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTHgzdVFFT1BOQ2Z2OHNLaHhmMWp5bGJkUkN0aHAzUGowcE9NTC03QTVhVmN6UTlDQXRCcGNZRkhHYkkzMTdGQVlsREc2ZGhncmpaNm8zajFMVnlvdGFCVWJIZlZFWXFPY1dpQkJIRVA4SG1UUWdjQ1lwcS12d2ZwMXdXS2N5NzBOUC14Z1ZKVlp6TTVTMWFfZWExQmp5c0JIZ0lGZlFJNnI3UlRzdTFqUGRwbDctMFZlejd4M0RmRWltSTlubzQxLVpn?oc=5",
+   "date": "2026-11-29T15:02:39.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "NBA Announces Newly Scheduled Games For 22 Non-Cup Qualifiers",
+   "link": "https://www.hoopsrumors.com/2026/11/nba-announces-schedule-updates-for-non-cup-qualifiers.html",
+   "date": "2026-11-28T14:14:53.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "The Numbers Behind Cleveland's Defensive Regression Should Concern Every Cavaliers Fan",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVpfNlRLNk5fVDhVV3FzN0w4Vl90ZHZxWXJBcEZ4OFZCUmFPTVB3UjZFc2x0TTd4VzNTeHNBU2xxLWM5Z2JLWG1FaVRFTzB2V2lvUEtiNWR0SUFiYnU0c3B5aXFsTXo1U0NEMW5UY1l1c0ppOGhLM0FhTlNFcGZIMEFsUUxmOFMxRi12dzctTnJKcVNUNFhXM0N2NENvamF5bFFkMVpva0RHdUVyMThfY1NmQnlFVHVTRVVpdmhpbmZYSXQ1Z3BFNVBIeXRZSXZTSE5R?oc=5",
+   "date": "2026-11-28T12:00:01.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Cavs’ NBA Cup fate officially determined",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclRYZm5zZDIwVWdKNzhEeW8ya2FPVHVLSjR3ZDFxaU5aa05TVEQ5Zlo2X3psWldpbm1hM0gzNzVFa1lpeHFaMzBRbC1rWjZLLTIxb3kzRktPeE4tV1N3QlhiWkhFWnRSZmc0VHlNSUtFeDdiMWUwVHRkTDVvMlF0aWhKblA5QUFrQUJB?oc=5",
+   "date": "2026-11-28T03:47:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "3 Cavaliers Who Could Become Trade Candidates if Cleveland’s Season Doesn’t Turn Around",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmpLZTNFcGRNOW8tSkhHei0tSkhwRE01TkVUSE5MSHpNTmVIajd4ZkVaUF9LdkFEdUJTbHZjaGxtOFotUVIyUGxQQ0M5NWRTMUFBZFBkak5tUGJsVl9aYzFXa3ltRTlJVTdiWElDWUY5OTN2Y2ZfaUxlWEYzaFhNeVVvXzFKZVU0QWpnc1d4bUxGaGU3ZzFNTmJER0xLYk5WTVR4dGNfeG9jRE10X0VoekJFWGdFd21wMURocVJzdEZhaTFWUENsMnFNS3VNSlozX04xQQ?oc=5",
+   "date": "2026-11-27T22:00:01.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "NBA Cup Clinching Scenarios For Friday's Games",
+   "link": "https://www.hoopsrumors.com/2026/11/nba-cup-clinching-scenarios-for-fridays-games.html",
+   "date": "2026-11-27T14:55:14.000Z"
+  },
+  {
+   "src": "Hoops Rumors",
+   "title": "Central Notes: Cavs, Watson, Cunningham, Nesmith, Buzelis",
+   "link": "https://www.hoopsrumors.com/2026/11/central-notes-cavs-watson-cunningham-nesmith-buzelis.html",
+   "date": "2026-11-27T02:14:19.000Z"
+  }
+ ],
+ "podcasts": [
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Reacting to the Cavs’ win over the Bulls: Can Cleveland build on its new defensive philosophy?",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM5906212448.mp3",
+   "date": "2026-12-04T09:39:00.000Z",
+   "dur": "36 min"
+  },
+  {
+   "src": "Wine and Gold Talk",
+   "title": "The Cavs' expectations have evolved. Is Kenny Atkinson's past holding him back?",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM6595017074.mp3",
+   "date": "2026-12-03T10:00:00.000Z",
+   "dur": "25 min"
+  },
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Have the Cavs overestimated what this roster is capable of?",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM5209058500.mp3",
+   "date": "2026-12-02T08:57:00.000Z",
+   "dur": "37 min"
+  },
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Why Tyrese Haliburton’s return could reopen old wounds for the Cavs",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM9990793223.mp3",
+   "date": "2026-12-01T09:00:00.000Z",
+   "dur": "24 min"
+  },
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Are Kenny Atkinson and the Cavs’ stars enabling each other’s struggles?",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM8366248467.mp3",
+   "date": "2026-11-30T12:51:00.000Z",
+   "dur": "37 min"
+  },
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Reacting to the Cavs' collapse against the Knicks ahead of the Thanksgiving break",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM9731508092.mp3",
+   "date": "2026-11-26T07:19:00.000Z",
+   "dur": "30 min"
+  }
+ ],
+ "videos": [
+  {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Beat Bulls in Chicago, End Skid",
+   "link": "https://www.youtube.com/watch?v=XVyfXJ06DUo",
+   "date": "2026-12-04T17:19:08.000Z",
+   "id": "XVyfXJ06DUo"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers SHUT DOWN Chicago Bulls as Jarrett Allen LEADS Epic Victory",
+   "link": "https://www.youtube.com/watch?v=lxQNt6rYJ9U",
+   "date": "2026-12-04T17:08:52.000Z",
+   "id": "lxQNt6rYJ9U"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Cavs FINALLY Respond! Allen Dominates, Harden Closes Out Bulls",
+   "link": "https://www.youtube.com/watch?v=JlH6RIFh7sk",
+   "date": "2026-12-04T16:48:59.000Z",
+   "id": "JlH6RIFh7sk"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Did a PLAYERS ONLY film session save the Cavaliers season? | Cleveland CRUSHES Chicago to snap skid",
+   "link": "https://www.youtube.com/watch?v=RoSUi32UKUc",
+   "date": "2026-12-04T15:43:16.000Z",
+   "id": "RoSUi32UKUc"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Is Donovan Mitchell the #1 person to blame for the Cleveland Cavaliers early season struggles?",
+   "link": "https://www.youtube.com/watch?v=dGpJ7hEL0DI",
+   "date": "2026-12-04T15:22:37.000Z",
+   "id": "dGpJ7hEL0DI"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "REACTION: Cleveland Cavaliers Finally SNAP Losing Streak! | Best DEFENSIVE Performance Yet!",
+   "link": "https://www.youtube.com/watch?v=TblF7bhLMSc",
+   "date": "2026-12-04T12:15:10.000Z",
+   "id": "TblF7bhLMSc"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "Peyton Watson is a GAME CHANGING Player for the Cleveland Cavaliers",
+   "link": "https://www.youtube.com/watch?v=Ns3bVfarTo0",
+   "date": "2026-12-04T04:50:00.000Z",
+   "id": "Ns3bVfarTo0"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "A Quick Word On The Cavs",
+   "link": "https://www.youtube.com/watch?v=5AMdH0o7Y3U",
+   "date": "2026-12-03T21:50:02.000Z",
+   "id": "5AMdH0o7Y3U"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Would the Cleveland Cavaliers be struggling this much if they signed LeBron James this summer?",
+   "link": "https://www.youtube.com/watch?v=wj6993WiTKs",
+   "date": "2026-12-03T16:23:34.000Z",
+   "id": "wj6993WiTKs"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "LEADERSHIP: Why Donovan Mitchell MUST Step Up and TRANSFORM Cleveland Cavaliers!",
+   "link": "https://www.youtube.com/watch?v=cTfhtBQUD9o",
+   "date": "2026-12-03T12:15:09.000Z",
+   "id": "cTfhtBQUD9o"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Blake Griffin Highlights #nba #clippers #losangelesclippers",
+   "link": "https://www.youtube.com/watch?v=GIgXH5_FFK4",
+   "date": "2026-12-03T00:33:47.000Z",
+   "id": "GIgXH5_FFK4"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Are the Cavs BROKEN… or Can This Be Fixed?",
+   "link": "https://www.youtube.com/watch?v=tJVBjBwiL_w",
+   "date": "2026-12-02T21:28:58.000Z",
+   "id": "tJVBjBwiL_w"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Meleek Thomas continues to impress #cavs #clevelandcavaliers #cavaliers",
+   "link": "https://www.youtube.com/watch?v=q1RdTpKlz8U",
+   "date": "2026-12-02T18:38:29.000Z",
+   "id": "q1RdTpKlz8U"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers BLOW ANOTHER Double-Digit Lead vs the Indiana Pacers",
+   "link": "https://www.youtube.com/watch?v=UwZrmBwx-H0",
+   "date": "2026-12-02T15:01:16.000Z",
+   "id": "UwZrmBwx-H0"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "FILM BREAKDOWN: The Cleveland Cavaliers have major defensive issues",
+   "link": "https://www.youtube.com/watch?v=0djqfrmW1nc",
+   "date": "2026-12-02T14:22:21.000Z",
+   "id": "0djqfrmW1nc"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "REACTION: Cleveland Cavaliers LOSE AGAIN! | Who Is to BLAME As Cavs are EXPOSED!?",
+   "link": "https://www.youtube.com/watch?v=BRXBS_1rAWA",
+   "date": "2026-12-02T12:15:09.000Z",
+   "id": "BRXBS_1rAWA"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "Can the Cleveland Cavaliers Turn Their Season Around?",
+   "link": "https://www.youtube.com/watch?v=xPIN5Ddm9S4",
+   "date": "2026-12-02T03:40:18.000Z",
+   "id": "xPIN5Ddm9S4"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Cavs COLLAPSE vs. Pacers… Why Does This Keep Happening?!",
+   "link": "https://www.youtube.com/watch?v=tw2IhFfFQ1w",
+   "date": "2026-12-02T03:35:23.000Z",
+   "id": "tw2IhFfFQ1w"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Another Cavs Injury Blow: Norchad Omier Out 3–6 Weeks",
+   "link": "https://www.youtube.com/watch?v=xmE_Aq4S2wU",
+   "date": "2026-12-01T20:04:08.000Z",
+   "id": "xmE_Aq4S2wU"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "PREVIEW: Can the Cleveland Cavaliers SPOIL Tyrese Haliburton's Return?!",
+   "link": "https://www.youtube.com/watch?v=ojDLLPJfw3o",
+   "date": "2026-12-01T17:00:08.000Z",
+   "id": "ojDLLPJfw3o"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "Cavs need time to find their rhythm, and last year proves it",
+   "link": "https://www.youtube.com/watch?v=dVHtYQ5JqZc",
+   "date": "2026-12-01T16:42:23.000Z",
+   "id": "dVHtYQ5JqZc"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Could the Cleveland Cavaliers make coaching change if the team loses to the Indiana Pacers at home?",
+   "link": "https://www.youtube.com/watch?v=thySNzEakak",
+   "date": "2026-12-01T16:24:31.000Z",
+   "id": "thySNzEakak"
+  },
+  {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Recapping November, Looking Forward",
+   "link": "https://www.youtube.com/watch?v=C6cOGUDgne8",
+   "date": "2026-12-01T14:58:29.000Z",
+   "id": "C6cOGUDgne8"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Evan Mobley CLEARED! Cavs Return Near?",
+   "link": "https://www.youtube.com/watch?v=qeb8lYtKDdw",
+   "date": "2026-12-01T07:09:53.000Z",
+   "id": "qeb8lYtKDdw"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "UPDATE: Cleveland Cavaliers Getting Evan Mobley Back SOON?! | Will THAT Fix Their Defense!?",
+   "link": "https://www.youtube.com/watch?v=GS_dZOnIRbs",
+   "date": "2026-12-01T03:35:07.000Z",
+   "id": "GS_dZOnIRbs"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Some Carmelo Anthony Scoring #knicks #newyorkknicks #nba",
+   "link": "https://www.youtube.com/watch?v=RFZkeG5fMNo",
+   "date": "2026-12-01T02:53:17.000Z",
+   "id": "RFZkeG5fMNo"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Jarrett Allen was AWESOME vs Miami #cavs #clevelandcavaliers #cavaliers",
+   "link": "https://www.youtube.com/watch?v=0AyWZij20pw",
+   "date": "2026-11-30T21:39:35.000Z",
+   "id": "0AyWZij20pw"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "The Cleveland Cavaliers just capped off the WORST MONTH of the Donovan Mitchell era w/ a loss to MIA",
+   "link": "https://www.youtube.com/watch?v=XGgiMRNf3wc",
+   "date": "2026-11-30T16:58:02.000Z",
+   "id": "XGgiMRNf3wc"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "The Cleveland Cavaliers are heading down a dangerous path right now & major changes could be coming",
+   "link": "https://www.youtube.com/watch?v=B194uxhoQo4",
+   "date": "2026-11-27T15:35:43.000Z",
+   "id": "B194uxhoQo4"
+  },
+  {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Knicks Run Away for a Cup Win",
+   "link": "https://www.youtube.com/watch?v=kYxN2Q6Qmyo",
+   "date": "2026-11-26T16:37:47.000Z",
+   "id": "kYxN2Q6Qmyo"
+  }
+ ],
+ "highlights": [
+  {
+   "src": "Cavs",
+   "title": "Cavs at Bulls | Donovan Mitchell & Jarrett Allen Highlights | 12.03.2026",
+   "link": "https://www.youtube.com/watch?v=P9DU56b0rEs",
+   "date": "2026-12-04T04:06:17.000Z",
+   "id": "P9DU56b0rEs"
+  },
+  {
+   "src": "Cavs",
+   "title": "Cavs at Bulls | Game Highlights | 12.03.2026",
+   "link": "https://www.youtube.com/watch?v=ZFdnusknu7E",
+   "date": "2026-12-04T04:04:43.000Z",
+   "id": "ZFdnusknu7E"
+  },
+  {
+   "src": "NBA",
+   "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
+   "link": "https://www.youtube.com/watch?v=buvwyeLqkQw",
+   "date": "2026-12-04T03:47:14.000Z",
+   "id": "buvwyeLqkQw"
+  },
+  {
+   "src": "NBA",
+   "title": "PACERS at CAVALIERS | FULL GAME HIGHLIGHTS | December 1, 2026",
+   "link": "https://www.youtube.com/watch?v=N2wlTLvjpUk",
+   "date": "2026-12-02T02:36:42.000Z",
+   "id": "N2wlTLvjpUk"
+  },
+  {
+   "src": "NBA",
+   "title": "HEAT at CAVALIERS | FULL GAME HIGHLIGHTS | November 29, 2026",
+   "link": "https://www.youtube.com/watch?v=7zlyFX_dCow",
+   "date": "2026-11-29T23:37:26.000Z",
+   "id": "7zlyFX_dCow"
+  },
+  {
+   "src": "NBA",
+   "title": "CAVALIERS at KNICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 25, 2026",
+   "link": "https://www.youtube.com/watch?v=ijXNLi63Xxw",
+   "date": "2026-11-26T03:11:37.000Z",
+   "id": "ijXNLi63Xxw"
+  }
+ ]
+}
