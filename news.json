@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "cleveland.com",
+   "title": "Cavs vs. Magic: preview, odds, injury report, TV",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZXJpXzRPNmdDc2Q1d1BGSlMtQUpVNGJ6bFRqYXNzd0ZDNGlUSGFQZF9TaGYxRjlfZTZYejROSHRRZkg1RzQ2VGpDQVk0S0s3NkIwUjNXenpYN1d2SHFQX04wNU1uWThiU2ZsZ2lsUlgtcjZyVlp5UkhRX1VVZE1DS0dxQ1I5UjFJRk52RjJ0ODg?oc=5",
+   "date": "2026-12-06T10:00:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/55161/cavs-vs-magic-preview-how-to-watch-odds-and-injury-report",
@@ -83,12 +89,6 @@
    "title": "Curtis Jones’ Scoring surge Gives Cavaliers a Prospect Worth Watching",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkV2WXFYYUdwOVNEUkxRSktBeG0wRXZvMFBhUWt2V0Z0dGU5NFgzQW5WSWpRQmppUG1TZm5iU1NuaGFCLTdZOWN3LVFtQ0w1bUpGQWRUS0ZrZzBjaUtDVUFGQTd3bU1tOVdzT3lPUzdfc0J5Uk1TY0ZzcTE1WXpjdVVvbzdsd051WjhNTmpmWEpZWFZ3bEtJNlNyTHotaGFGUmJMMHFQbU55QXYtY2dualNORFFjOVJMaDVR?oc=5",
    "date": "2026-12-03T15:00:01.000Z"
-  },
-  {
-   "src": "cleveland.com",
-   "title": "History may not repeat, but it sure rhymes: The Brooklyn warning signs are following Kenny Atkinson in Cleveland",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHB4RUk1V093MjJfNFM4MWloZ2xLclc0VnRhUkZQNF9OOWI4T0NKeFBoLVBQNWZsYUpST1dwdURxdkozSVM2WG1nZlVWZXZRNzFpUDdZUVJPOTRrblRWVXlLNTBYdXVKLXZzYnZWc0lQaEJ5RlRBVmtfOFhTdks2azdVRElMemFyX3RfZk1sR0RVRVhYdWlWWUhWajMzanVzQU9NTXZRNmV6QXRKdUZIU3d3VHV2LU5iYWJPbjhYajI5aWxKSDVBN0hVSDJ0d0ZfNGZKeDctUmdqZlN6MV9wVW45Uzh2LVFINmc?oc=5",
-   "date": "2026-12-03T11:30:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -193,12 +193,6 @@
    "date": "2026-12-01T21:09:19.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Meleek Thomas Could Force Cavaliers Into a Rotation Decision Sooner Than Expected",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONW9TU2Q2dExqTTRTV1BsODlmUEdRa2VMdUJqcFRJMUtobWVDd0RkaTJVSDl5TDhndll0U2E5MDhjWWxkVlB2NFhkZW1CYlB2OXlYMXNSVURNeVY2RW1PbERCWTlYVVd4eTdNOUt0SnZ0RDI3ZlUxdXVMRmdJY3hjVWpFckhZY0RGX2pxSW8ycm0zaTNFYjRibnZ6ejF6c3RKVk9MZkhiVTdveE53WGxyZmZsTHNuaGFsSXVPOGlkLUlYWFhZM1Z1STFLTm4?oc=5",
-   "date": "2026-12-01T21:00:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "NBA Names Wemby, Giannis Players Of The Month",
    "link": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
@@ -215,6 +209,12 @@
    "title": "Amid On-Court Struggles, Cavs Players Are Still Helping Cleveland Community Thrive",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ4Zk1nZDc1OVFFRG5MREt5OVZMYlpkWGhCSU5FVXpLWWpJU0V3UE9zeVlBRXNzUGZPc0pHblVkcTg3TVB0RTJDYWxpRWtyMGZpQl9iek9yamdFZmtHVFE1Y296Nm4yVUlqZ2pnQVJmaUtGZU1ZUzAwczJiVWxBdGFLUXFVd2NmeWZOclZCUzhHMzdiRDhPQUJxc1FmYVhSUmZreGlUUGR4NzltU1dyMGM3dEwwc0dUSzM1a2YyUWRMc1A5RlFXWDRVVjI?oc=5",
    "date": "2026-12-01T17:15:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers’ Latest Loss Is Strong Evidence Against Realistic Championship Hopes",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekd2MVlUSUNZMWFUa3FsR29adFBFYVdmNmlDeGxEQ08zY3hkZWxPWFJJYm1YeXF6MXV1SXpMc3AwWllKYm5WYzVZODRwMnU2eUJ2UEc5YUlwWGtGUDY5TEF6UU9ZbGl4cU9ScUFIZDQxallVMks1bzg3cmM1X3hYRFpYMVRvZjVabUdmOHd3RW8zOWN5bWNqUEJsTUNHSDhTM21qRG9ETjA3cThUZWdiVVBPRnlxR2xnWENNNjc3MHNMSElib0dF?oc=5",
+   "date": "2026-12-01T12:49:20.000Z"
   },
   {
    "src": "Hoops Rumors",
