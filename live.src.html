@@ -4468,6 +4468,8 @@ function vLuHub(v,D,R){
   [['groups','Groups'],['onoff','On/off'],['rot','Rotations']].forEach(([k,l])=>{if(S.season&&k==='rot')return;const b=el('button',null,l);b.type='button';b.setAttribute('aria-pressed',S.lu===k);b.onclick=()=>{S.lu=k;try{localStorage.setItem('cdb-live-lu',k)}catch(e){}renderNav(S.R);renderView()};sg.appendChild(b)});
   v.appendChild(sg);
   ({groups:vLineups,onoff:vOnOff,rot:vRot})[S.lu](v,D,R);
+  /* Dec 6 (Luka): RAPM sits under On/off (was under Groups) */
+  if(S.season&&S.lu==='onoff'&&(S.f.ooTeam||D.focus.id)===D.focus.id){try{const rc=rapmCard(D);if(rc)v.appendChild(rc)}catch(e){console.warn('rapm',e)}}
 }
 /* the full advanced spread for one lineup: the group's numbers next to their opponents' while it was on the floor */
 function luSpread(D,t,l){const w=el('div','lsp');const o=l.o,d=l.d;if(o.fgm==null){w.appendChild(el('p','note','Full numbers fill in for games played after Oct 23.'));return w}
@@ -4535,7 +4537,7 @@ const sg1=x=>x==null?'–':(x>0.05?'+':x<-0.05?'−':'')+Math.abs(x).toFixed(1);
 /* Nov 25 (Luka): RAPM, regularized adjusted plus-minus (Sill, MIT Sloan 2010), from scripts/rapm.mjs: every NBA regular season
    possession, credited to the ten players on the floor, with every teammate and opponent accounted for at once. Files are
    pdata/rapm/<from>_<to>.json, one fit per range of seasons (refreshed nightly when the range includes this season). */
-const RAPMF={};function rapmGet(a,b){const k=a+'_'+b;if(!RAPMF[k]){RAPMF[k]={};getJSON('/pdata/rapm/'+k+'.json').then(j=>{RAPMF[k].j=j;if(S.season&&S.tab==='lineups')renderView()}).catch(()=>{RAPMF[k].err=1;if(S.season&&S.tab==='lineups')renderView()})}return RAPMF[k]}
+const RAPMF={};function rapmGet(a,b){const k=a+'_'+b;if(!RAPMF[k]){RAPMF[k]={};getJSON('/pdata/rapm/'+k+'.json').then(j=>{RAPMF[k].j=j;if(S.season&&S.tab==='lineups'&&S.lu==='onoff')renderView()}).catch(()=>{RAPMF[k].err=1;if(S.season&&S.tab==='lineups'&&S.lu==='onoff')renderView()})}return RAPMF[k]}
 function rapmCard(D){const se=String(S.season||'');const m=/^(\d{4}-\d\d)~(\d{4}-\d\d)~([rpb])$/.exec(se);const one=se.replace('/po','');const AS=ARCH_SEASONS.slice().reverse();
   let opts;if(m){const a=AS.indexOf(m[1])<=AS.indexOf(m[2])?m[1]:m[2],b=a===m[1]?m[2]:m[1];opts=[[a,b,SLAB(a+'~'+b+'~r').replace(' + playoffs','')]]}else{const i=AS.indexOf(one);if(i<0)return null;const a3=AS[Math.max(0,i-2)];opts=[[one,one,'This season'],...(a3!==one?[[a3,one,i>=2?'Last 3 seasons':'Last '+(i+1)+' seasons']]:[])]}
   let pick=Math.min(S.f.rapmW||0,opts.length-1);const [a,b]=opts[pick];const F=rapmGet(a,b);
@@ -4618,7 +4620,6 @@ function vLineups(v,D,R){
   if(comb&&comb.o.fgm!=null){/* Nov 25 (Luka): a closed drop-down, so the page stays short */const box=document.createElement('details');box.className='luc luc-dd noshot';box.open=!!S.f.lucOpen;box.ontoggle=()=>{S.f.lucOpen=box.open};const sm=document.createElement('summary');sm.appendChild(el('h3',null,inc.length+' group'+(inc.length===1?'':'s')+' together'));sm.appendChild(el('span','dt-more','Every advanced number for the ticked groups, added up'));box.appendChild(sm);const sp=luSpread(D,t,comb);const hb=sp.querySelector('.lsp-h b');if(hb)hb.textContent=comb.common.length?'Every group here with '+comb.common.map(id=>D.P[id].last).join(', '):'The groups ticked above, added up';const pk2=sp.querySelector('.lsp-k');if(pk2)pk2.textContent='Players in these groups';sp.querySelectorAll('p.note').forEach(p=>{if(/^Each player/.test(p.textContent))p.textContent='Each player’s own numbers in the minutes these groups played.'});box.appendChild(sp);c.appendChild(box)}
   c.appendChild(el('p','note',SG?'ORTG, DRTG and NET are per 100 possessions. '+(LR?'Adj. net = opponents’ threes and free throws at their average over these games (luck taken out). ':'')+'Poss = possessions together; Noise under 100, Thin 100–300, Fair 300–750, Solid 750+, and faded rows are mostly noise. Lineups are rebuilt from substitutions.':'OFF, DEF and NET are per 100 possessions; small samples swing hard. Gold edge = on the floor now. Lineups are rebuilt from substitutions.'));
   v.appendChild(c);
-  if(S.season&&t.id===D.focus.id){try{const rc=rapmCard(D);if(rc)v.appendChild(rc)}catch(e){console.warn('rapm',e)}}
 }
 
 /* ---------- Shots ---------- */
