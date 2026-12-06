@@ -5749,7 +5749,24 @@
  },
  "2026-12-06": {
   "url": "https://www.nba.com/game/orl-vs-cle-0022601207/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Kevin Cutler",
+    "34"
+   ],
+   [
+    "Referee",
+    "Tre Maddox",
+    "23"
+   ],
+   [
+    "Umpire",
+    "Simone Jelks",
+    "81"
+   ]
+  ]
  },
  "2026-12-10": {
   "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
