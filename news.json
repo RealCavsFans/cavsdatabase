@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Kenny Atkinson wants Cavs to have more player-led film sessions: ‘It’s a great tool’",
+   "link": "https://www.fearthesword.com/cavs-features-profiles/55171/cavs-kenny-atkinson-cleveland-cavaliers-defense-james-harden-donovan-mitchell-orlando-magic-chicago-bulls",
+   "date": "2026-12-06T23:07:31.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs vs. Magic game thread",
+   "link": "https://www.fearthesword.com/cavs-game-previews/55160/cavs-vs-magic-game-thread",
+   "date": "2026-12-06T23:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Cavs, Hezonja, Sellers, Jenkins, Pistons",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
@@ -181,18 +193,6 @@
    "date": "2026-12-02T06:09:26.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Player Grades: Cavs vs Pacers – Donovan Mitchell empties the clip",
-   "link": "https://www.fearthesword.com/cavs-analysis/55043/player-grades-cavs-vs-pacers-donovan-mitchell-empties-the-clip",
-   "date": "2026-12-02T02:50:12.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs booed off the floor as Pacers beat them 124-107",
-   "link": "https://www.fearthesword.com/cavs-scores-results/55042/cavs-booed-off-the-floor-as-pacers-beat-them-124-107",
-   "date": "2026-12-02T02:36:09.000Z"
-  },
-  {
    "src": "Cavaliers on SI",
    "title": "Cavaliers Look To Bounce Back in Tyrese Haliburton’s Return, Start Slow Tuesday Night",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW1YbVdfRmwxdmtBb1l3b1BWV1U4TjBIaVE4X3VfekpEUE0zcWpWVHRNWFFNdks5WnNCcVVzNnBTZnUweGxjeGduVy04b0NUdnlfZG4zaXpjUHFvRG1JZi1UNllBWXl2SGJMT0c5clhsUmg4SnpSM0dpSlc0endCOExwczNidTNrOHZDc01HWjhuYUoxZVhJajhYajdrVFVsWUFBM1JQZUNVb0RwYnE0?oc=5",
@@ -339,6 +339,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Should Cavs Fans Be WORRIED About Jaylon Tyson?",
+   "link": "https://www.youtube.com/watch?v=n8T0bvv8fAk",
+   "date": "2026-12-06T23:07:25.000Z",
+   "id": "n8T0bvv8fAk"
+  },
   {
    "src": "It's Cavalier Podcast",
    "title": "Some more Cavs Kyrie Irving #cavs #clevelandcavaliers #cavaliers",
@@ -520,13 +527,6 @@
    "link": "https://www.youtube.com/watch?v=qeb8lYtKDdw",
    "date": "2026-12-01T07:09:53.000Z",
    "id": "qeb8lYtKDdw"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Some Carmelo Anthony Scoring #knicks #newyorkknicks #nba",
-   "link": "https://www.youtube.com/watch?v=RFZkeG5fMNo",
-   "date": "2026-12-01T02:53:17.000Z",
-   "id": "RFZkeG5fMNo"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
