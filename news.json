@@ -7,6 +7,12 @@
    "date": "2026-12-07T12:30:00.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "The Cavs need Evan Mobley back — but he won’t solve everything",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGxHUUhKR2g0czlHVHdDWjc5VmlQUllzYTExLWRrY09vaHRTM1MzanlZQlV5THpYb1JUQnI1Rkg3UHQ3TnMzb3A3aHlBb1o2YVBmU3NLRkhDV1d0OThQalNfOF9kOUF1d2t6bmRmTG10TW12OUI3UDAtRHFOZ0NCT2NlZUxjeldINzNVZkNraE12UzBDeU5NYmxmNEo2d0FfRmRoZjRB?oc=5",
+   "date": "2026-12-07T11:00:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Cavs still support Kenny Atkinson despite recent losses: ‘It’s more so on the group’",
    "link": "https://www.fearthesword.com/cavs-features-profiles/55209/cavs-kenny-atkinson-cleveland-cavaliers-donovan-mitchell-peyton-watson-orlando-magic",
@@ -254,12 +260,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "Meleek Thomas is finding his voice as the Cavs search for theirs",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYVJDb0R1blVQbWhBSkRkSlhjVWpDejdCSUtCbkwteTdtRExqOFM0T2pNdjBqYmI1UGVUcFBKcmNLSFd3WmdLNmJBX0JZNjd3MEFuY0ZpMFpJUE9hWW13WkVTMkZxZHpVMkRwV3V4VmZINk9ja0R0cllBWHVOaWNmWGpOdHMyWVNQc0hJZmNlWDJCeXhiRTJRMlNQcEhpNWVFMHZ2ZGZQZzk2NkZG?oc=5",
-   "date": "2026-11-30T10:05:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Underwhelming Cavs reach uncharted territory in Kenny Atkinson era",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnhIdFpNZXFab2lzN0RWNDBtdFd3dllRamp4aVhmejQ4amhRMU50NXJwcjYtZzRFZUlGem9iRnNOM1FLYUUwN1lyVnVWelRtdEF3ZmtDUjN6dHpEV3BZVXBiR0xwd3FsQTFIMGdrNXZDeWVDSmdEa19RRGRsejA5Mjhwd0hPM210MTNSMm01bFZNVF90OXBRSmNmYUNjOFh2ZUlSelhYczVfLWNhakFz?oc=5",
    "date": "2026-11-30T10:00:00.000Z"
@@ -341,18 +341,18 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Cavs COLLAPSE in the 4th! Wagner Drops 37 as Cleveland Falls to Magic",
+   "link": "https://www.youtube.com/watch?v=zh8nCC4C2FM",
+   "date": "2026-12-07T14:27:02.000Z",
+   "id": "zh8nCC4C2FM"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers COLLAPSE Against Orlando Magic! | Scary Struggles CONTINUE for Cavs!",
    "link": "https://www.youtube.com/watch?v=SIdkJcNqt1k",
    "date": "2026-12-07T05:30:08.000Z",
    "id": "SIdkJcNqt1k"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Cavs COLLAPSE in the 4th! Wagner Drops 37 as Cleveland Falls to Magic",
-   "link": "https://www.youtube.com/watch?v=zh8nCC4C2FM",
-   "date": "2026-12-07T02:14:43.000Z",
-   "id": "zh8nCC4C2FM"
   },
   {
    "src": "Locked On Cavs",
