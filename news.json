@@ -2,6 +2,18 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Magic – Donovan Mitchell scores 31 in tough loss",
+   "link": "https://www.fearthesword.com/cavs-analysis/55182/player-grades-cavs-vs-magic-donovan-mitchell-scores-31-in-tough-loss",
+   "date": "2026-12-07T01:53:12.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs are in free fall; lose 118-105 to Magic",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55181/cavs-are-in-free-fall-lose-118-105-to-magic",
+   "date": "2026-12-07T01:40:32.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Kenny Atkinson wants Cavs to have more player-led film sessions: ‘It’s a great tool’",
    "link": "https://www.fearthesword.com/cavs-features-profiles/55171/cavs-kenny-atkinson-cleveland-cavaliers-defense-james-harden-donovan-mitchell-orlando-magic-chicago-bulls",
    "date": "2026-12-06T23:07:31.000Z"
@@ -169,22 +181,10 @@
    "date": "2026-12-02T19:56:00.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "The Cavs haven’t constructed the right roster around Donovan Mitchell",
-   "link": "https://www.fearthesword.com/cavs-features-profiles/55090/cavs-donovan-mitchell-cleveland-cavaliers-utah-jazz-james-harden",
-   "date": "2026-12-02T19:00:00.000Z"
-  },
-  {
    "src": "cleveland.com",
    "title": "‘With talent comes responsibility’: Donovan Mitchell must lead the way back for the Cavs before the season slips away — Ethan Sands",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVXF0bm1ZU3dpVHF0MUFBTF83elRnZHhiLUdMdW56Wko1TnJoX2g1cVY1bFhpQnJMdHEwNFpBTGEzVllEQ1VESlVCX2YxZmtBZ0swUEljY1JnemJuVEFsQmdDQl9sSjVJWFBuakxORnZ1dXJMVUowMkVJZVZFY25HQXA1Nkt2OEphclFybjBEeE5PYXBUWVp2ZkZTcV9iTklLbWVLY3BvV2UwTGhxODl6cFNDQlYyYkdGM3B1d3RKQmRUNUxwR0w0NURZMS0zQzlSLTA0cDhrcHhPNEM5NTRFMlF1c00?oc=5",
    "date": "2026-12-02T11:00:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Diving deeper into Cavs 124-107 loss to Pacers: Cleveland’s defense is broken",
-   "link": "https://www.fearthesword.com/cavs-analysis/55040/cavs-diving-deeper-cleveland-cavaliers-indiana-pacers-donovan-mitchell-tyrese-haliburton-jarrett-allen",
-   "date": "2026-12-02T06:09:26.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -340,10 +340,17 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers Get CRUSHED On The Glass By Franz Wagner, & Orlando Magic",
+   "link": "https://www.youtube.com/watch?v=g5Af3lFv10g",
+   "date": "2026-12-07T02:03:28.000Z",
+   "id": "g5Af3lFv10g"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Magic",
    "link": "https://www.youtube.com/watch?v=zh8nCC4C2FM",
-   "date": "2026-12-07T01:15:41.000Z",
+   "date": "2026-12-07T01:33:57.000Z",
    "id": "zh8nCC4C2FM"
   },
   {
@@ -359,13 +366,6 @@
    "link": "https://www.youtube.com/watch?v=SmMVEdZf9-4",
    "date": "2026-12-06T16:06:32.000Z",
    "id": "SmMVEdZf9-4"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Face the Orlando Magic at Rocket Arena",
-   "link": "https://www.youtube.com/watch?v=g5Af3lFv10g",
-   "date": "2026-12-06T13:09:45.000Z",
-   "id": "g5Af3lFv10g"
   },
   {
    "src": "Locked On Cavs",
@@ -544,6 +544,13 @@
   }
  ],
  "highlights": [
+  {
+   "src": "NBA",
+   "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
+   "link": "https://www.youtube.com/watch?v=Ap_XjK9DX3A",
+   "date": "2026-12-07T01:59:03.000Z",
+   "id": "Ap_XjK9DX3A"
+  },
   {
    "src": "Cavs",
    "title": "Cavs at Bulls | Donovan Mitchell & Jarrett Allen Highlights | 12.03.2026",
