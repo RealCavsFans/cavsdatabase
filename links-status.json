@@ -1,8 +1,20 @@
 {
- "checked": "2026-12-01T00:05:02.721Z",
- "total": 990,
+ "checked": "2026-12-07T11:01:39.544Z",
+ "total": 996,
  "broken": [],
  "unsure": [
+  [
+   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Ugboaja_Ejike_cle.jpg",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Gudaitis_Arturas_21.jpg",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Seibutis_Renaldas_dal.jpg",
+   403
+  ],
   [
    "https://basketball.realgm.com/nba/teams/Cleveland-Cavaliers/5/Transaction_History/2018",
    403
@@ -20,15 +32,7 @@
    403
   ],
   [
-   "https://basketball.realgm.com/player/wd/Summary/120",
-   403
-  ],
-  [
    "https://basketball.realgm.com/player/Renaldas-Seibutis/Bio/20",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/wd/Summary/1639",
    403
   ],
   [
@@ -36,24 +40,20 @@
    403
   ],
   [
+   "https://basketball.realgm.com/player/wd/Summary/1639",
+   403
+  ],
+  [
    "https://basketball.realgm.com/player/wd/Summary/26545",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/player/wd/Summary/120",
    403
   ],
   [
    "https://dailycaller.com/2010/05/02/lebron-james-wins-mvp-award-in-landslide-vote",
    403
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Paul_Silas",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Ricky_Davis",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Shawn_Kemp",
-   429
   ],
   [
    "https://en.wikipedia.org/wiki/Stan_Albeck",
@@ -76,7 +76,7 @@
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/Walt_Wesley",
+   "https://en.wikipedia.org/wiki/Tristan_Thompson",
    429
   ],
   [
@@ -84,8 +84,16 @@
    429
   ],
   [
+   "https://en.wikipedia.org/wiki/Walt_Wesley",
+   429
+  ],
+  [
+   "https://en.wikipedia.org/wiki/Zydrunas_Ilgauskas",
+   429
+  ],
+  [
    "https://formsubmit.co/ajax/rcfwriter@gmail.com",
-   405
+   521
   ],
   [
    "https://theanalyst.com/articles/the-biggest-blowouts-in-nba-history/",
@@ -94,6 +102,14 @@
   [
    "https://theinsideshot.substack.com",
    403
+  ],
+  [
+   "https://www.365scores.com/en-us/basketball/team/pallacanestro-varese-287",
+   503
+  ],
+  [
+   "https://www.bball-index.com",
+   429
   ],
   [
    "https://www.cbafaq.com",
@@ -108,10 +124,6 @@
    403
   ],
   [
-   "https://www.nbadraft.net/players/arturas-gudaitis/",
-   403
-  ],
-  [
    "https://www.nbadraft.net/players/ismael-kamagate/",
    403
   ],
@@ -120,11 +132,11 @@
    403
   ],
   [
-   "https://www.researchgate.net/publication/354350478_Impact_of_Patellar_Tendinopathy_on_Player_Performance_in_the_National_Basketball_Association",
+   "https://www.nbadraft.net/players/arturas-gudaitis/",
    403
   ],
   [
-   "https://www.spokesman.com/stories/2017/sep/27/its-done-wade-makes-it-official-signs-with-clevela/",
+   "https://www.researchgate.net/publication/354350478_Impact_of_Patellar_Tendinopathy_on_Player_Performance_in_the_National_Basketball_Association",
    403
   ],
   [
