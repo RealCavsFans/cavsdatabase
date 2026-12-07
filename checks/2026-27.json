@@ -1,11 +1,11 @@
 {
  "season": "2026-27",
- "checked": "2026-12-06T18:54:25.458Z",
+ "checked": "2026-12-07T05:21:22.515Z",
  "tally": {
-  "games": 329,
-  "clean": 327,
+  "games": 336,
+  "clean": 333,
   "nba": 0,
-  "ours": 2,
+  "ours": 3,
   "poss": 1,
   "espn": 0
  },
@@ -31,6 +31,26 @@
     "J. Smith Jr. (HOU): pm 15/14 (NBA/ours)",
     "A. Sengun (HOU): pm 17/16 (NBA/ours)",
     "S. Adams (HOU): pm -5/-4 (NBA/ours)"
+   ]
+  },
+  "0022601205": {
+   "d": "20261206",
+   "m": "PHX@HOU",
+   "ours": [
+    "A. Sengun (HOU): pm 11/10 (NBA/ours)",
+    "A. Thompson (HOU): pm 7/6 (NBA/ours)",
+    "M. Smart (HOU): pm 10/9 (NBA/ours)",
+    "I. Crawford (HOU): pm -6/-5 (NBA/ours)",
+    "J. Tate (HOU): pm -6/-5 (NBA/ours)",
+    "B. Thornton (HOU): pm -6/-5 (NBA/ours)",
+    "D. Brooks (PHX): pm -6/-5 (NBA/ours)",
+    "M. Bridges (PHX): pm -5/-4 (NBA/ours)",
+    "D. Booker (PHX): pm -8/-7 (NBA/ours)",
+    "C. Gillespie (PHX): pm 0/1 (NBA/ours)",
+    "J. Bouyea (PHX): pm 0/-1 (NBA/ours)",
+    "R. Fleming (PHX): pm 6/5 (NBA/ours)",
+    "K. Peat (PHX): pm 6/5 (NBA/ours)",
+    "D. Reath (PHX): pm 6/5 (NBA/ours)"
    ]
   }
  }
