@@ -188,7 +188,7 @@ function prep(D, g, score, top, boxLink, opts) {
 const fontLink = `<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&family=Geist+Mono:wght@700&display=swap" rel="stylesheet">`;
 const wrapOpen = bg => `<meta name="viewport" content="width=device-width,initial-scale=1">${fontLink}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEF0F2"><tr><td align="center" style="padding:0">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:${bg}">
-<tr><td><a href="${SITE}"><img src="${SITE}/nl/header.png" width="600" alt="Cavs &amp; Coffee · freshly brewed after every game · presented by cavs_db" style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>`;
+<tr><td><a href="${SITE}"><img src="${SITE}/nl/header.png?v=2" width="600" alt="Cavs &amp; Coffee · freshly brewed after every game · presented by cavs_db" style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>`;
 const footLinks = [['Live stats', 'live'], ['Cap', 'cap'], ['Assets', 'assets'], ['Roster', 'roster'], ['History', 'history']];
 const FOOT_LOGO = ['logo-t.png', 120];   /* Nov 3: transparent wordmark (Luka's pick over the wine block, nl/logo.png) */
 /* Nov 3 footer (Luka: the old one was too clunky): small logo, one row of links, the two asks as plain links on one line, then the fine print in one small block */
@@ -515,7 +515,7 @@ await writeFile(new URL('nl/last-issue.html', root), `<!doctype html><meta chars
   const bad = vis.match(/\b(undefined|NaN|null|\[object \w+\]|Infinity)\b/g); if (bad) probs.push('broken value in text: ' + [...new Set(bad)].join(', '));
   const tags = (body.match(/\{\{[^}]*\}\}/g) || []).filter(t => !/^\{\{ (subscriber\.referral_code|unsubscribe_url) \}\}$/.test(t)); if (tags.length) probs.push('unknown template tag ' + tags.join(', '));
   if (/&lt;\/?[a-z]+[ >]|&lt;!--/i.test(vis)) probs.push('escaped HTML showing as text');
-  const imgs = [...body.matchAll(/<img [^>]*src="https:\/\/cavsdatabase\.com\/nl\/([^"]+)"/g)].map(m => m[1]).filter(f => !existsSync(new URL('nl/' + f, root)));
+  const imgs = [...body.matchAll(/<img [^>]*src="https:\/\/cavsdatabase\.com\/nl\/([^"]+)"/g)].map(m => m[1].split('?')[0]).filter(f => !existsSync(new URL('nl/' + f, root)));
   if (imgs.length) probs.push('missing image ' + imgs.join(', '));
   if (probs.length) { console.log('::error::newsletter check failed, not sending:\n  ' + probs.join('\n  ')); process.exit(1); }
   console.log('newsletter check: clean'); }
