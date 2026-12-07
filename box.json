@@ -5752,37 +5752,7 @@
   "status": "final",
   "score": "105-118",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Kevin Cutler",
-    "34"
-   ],
-   [
-    "Referee",
-    "Tre Maddox",
-    "23"
-   ],
-   [
-    "Umpire",
-    "Simone Jelks",
-    "81"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    21,
-    22,
-    29,
-    33
-   ],
-   "opp": [
-    18,
-    29,
-    31,
-    40
-   ]
-  },
+  "top": "Donovan Mitchell: 31 pts, 5 reb, 8 ast",
   "out": [
    "Meleek Thomas",
    "Norchad Omier",
@@ -6012,7 +5982,38 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 31 pts, 5 reb, 8 ast"
+  "qs": {
+   "cle": [
+    21,
+    22,
+    29,
+    33
+   ],
+   "opp": [
+    18,
+    29,
+    31,
+    40
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Kevin Cutler",
+    "34"
+   ],
+   [
+    "Referee",
+    "Tre Maddox",
+    "23"
+   ],
+   [
+    "Umpire",
+    "Simone Jelks",
+    "81"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-10": {
   "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
