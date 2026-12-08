@@ -1,10 +1,22 @@
 {
  "articles": [
   {
+   "src": "cleveland.com",
+   "title": "The Cavs’ small forward problem has become a crack in their armor, and it’s getting harder to fix: Ethan Sands",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUtHaUp4Y01UVS0wTDdaZ1FJN0otOW5UcG5wV2g4UkpHeXg4VDRBS3Fod0RSVlpJM013QTZUQVBCcC03VmIyRnJNa0lEZkxUM05oM21vNnM5V19BN0xIODJ0RGw1YzhHaVNacVNNSWc0eURTeDZUU29qZUl3akdSNTcwUDh4emw5d1o0Qzc0dXJwbXhKcjVNQjhIWlB0aXFhYmJJZjgtakZIZ2FzSmljSDgwbDZUTVZFenJIQVVQWkJydDBuNV9BS0N2ZWYybzE2Z29mZTFxcXhmWGpjQS1NaDZlTnk?oc=5",
+   "date": "2026-12-08T10:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "And-Ones: J. Porter, D-Lo, Jordan, All-Star Voting, More",
    "link": "https://www.hoopsrumors.com/2026/12/and-ones-j-porter-d-lo-jordan-all-star-voting-more.html",
    "date": "2026-12-08T04:57:53.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cleveland Charge Land Former Mavericks Sharpshooter in Three-Team Trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDUyRGtRUGtHODhNNlcxeVp4VFkzbFYwUEszNXpvZjltNmdVa2QyVEg0VEdTbGxOT1BlbDhMbm5idzBZb0toeU5wV1V4Ynl0MzRBVzhhb2VhT19OSTNLZU81LV9JX3BtRGhSRFRzd3ZVcE1MZ2FfbDRQbUx2cXhiajRmcndYcFFnRGhfNld5ZWNmMkplOE9sMzJQVjY5OGFab3N0OHhHREt3aHNteWlBS1VqbENyZE85RlBvQTNlUQ?oc=5",
+   "date": "2026-12-07T21:30:00.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -17,6 +29,12 @@
    "title": "‘Already lost too much’: Cavs stressing urgency, accountability as spiral continues",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmtEdHVGdFUtenhWYWRwZ2pvSFoyV2tQejM0ZU1JZ0xqQkpmclJOaDhHYlVTWEdObzlUNlZiTzJ0QVRsNXRrWWZIY0d6QzkxZ3dER3FZRVVyS3FVYVBrc0ZtMmpYNHgyY2ZVM2pPUUh1cklTSU5UUzNJNkNwY0dBZzllcDcwSllPUTllZF9URTlETmI5OTR2WVFSa0k0ZTlVbFFkMkFBaHhhRTNXOHQ5NHhsUzhMdE1OZmM4YUM5YUY?oc=5",
    "date": "2026-12-07T16:04:00.000Z"
+  },
+  {
+   "src": "The Inside Shot",
+   "title": "Game Night Observations: One Step Forward, Two Steps Back",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13Vk1QMWNLdmZCVXdIX2NscUZQeTJzQmVaRFRTOWw4UnBNdWRYVVF0UGtWN1lZd0ptbXlUeDJ4Umc3NWlMRHRvYjlHM0lIMDl0cWFlTG94YUJNUFNlVTRxajRIRzlnWUVrS1ZQQ0pxbmw0VzJIaFIzRg?oc=5",
+   "date": "2026-12-07T12:44:29.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -169,12 +187,6 @@
    "date": "2026-12-03T21:28:39.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Curtis Jones’ Scoring surge Gives Cavaliers a Prospect Worth Watching",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkV2WXFYYUdwOVNEUkxRSktBeG0wRXZvMFBhUWt2V0Z0dGU5NFgzQW5WSWpRQmppUG1TZm5iU1NuaGFCLTdZOWN3LVFtQ0w1bUpGQWRUS0ZrZzBjaUtDVUFGQTd3bU1tOVdzT3lPUzdfc0J5Uk1TY0ZzcTE1WXpjdVVvbzdsd051WjhNTmpmWEpZWFZ3bEtJNlNyTHotaGFGUmJMMHFQbU55QXYtY2dualNORFFjOVJMaDVR?oc=5",
-   "date": "2026-12-03T15:00:01.000Z"
-  },
-  {
    "src": "cleveland.com",
    "title": "Was the Cavs’ Eastern Conference finals run fool’s gold all along?",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1h6ejN4Y1RoTGhsQml1ZXF5UGhEbkp3aUIwTU9CN1N3VDdMa0ZKY2ZKTTBUWnJCc296Ym9yRm96b2hHZTRQOUluMGhqbWZudWd3OW1rM2ZUaldDNnh5bFJtOG9vRnF3amZDYVljMlFGb043dE8zNkRZYnlRYkswTTBkSDZaOGMwQ25DM0g1MVNjOGpjbDk4YjFYdXhKY2hFMk1lbllXdDhaZDg?oc=5",
@@ -257,12 +269,6 @@
    "title": "Central Notes: Collins, Pacers, Hield, Cavs",
    "link": "https://www.hoopsrumors.com/2026/11/central-notes-collins-pacers-hield-cavs.html",
    "date": "2026-12-01T05:05:09.000Z"
-  },
-  {
-   "src": "cleveland.com",
-   "title": "Cavs’ Evan Mobley receives promising news following recent injury re-evaluation",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2dkcm1fdHVvcHhrM0cya2tXWU9ycjhmVVpoUk1NR0E5bkJNVnBjVnN3SHNhU01OM3V2cm1wbGd2M3BPNFRjS3otUV80VXlwV1pjcjBySWFHZmZ2VWwwNllpcGVhbXF5dUQyVUFLdXR1VzJyXzR1MTZ6NWVKTTRkbFk3ODNzQTNjdkNKcFVvMEpLU0xvelZLVUJDWmdXNmYwR0YzdHZ4YmVmX2VFeFItVTZweXZfQUo3N0lkNXMzYw?oc=5",
-   "date": "2026-11-30T21:07:00.000Z"
   },
   {
    "src": "Hoops Rumors",
