@@ -1,12 +1,6 @@
 {
  "articles": [
   {
-   "src": "cleveland.com",
-   "title": "The Cavs’ small forward problem has become a crack in their armor, and it’s getting harder to fix: Ethan Sands",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUtHaUp4Y01UVS0wTDdaZ1FJN0otOW5UcG5wV2g4UkpHeXg4VDRBS3Fod0RSVlpJM013QTZUQVBCcC03VmIyRnJNa0lEZkxUM05oM21vNnM5V19BN0xIODJ0RGw1YzhHaVNacVNNSWc0eURTeDZUU29qZUl3akdSNTcwUDh4emw5d1o0Qzc0dXJwbXhKcjVNQjhIWlB0aXFhYmJJZjgtakZIZ2FzSmljSDgwbDZUTVZFenJIQVVQWkJydDBuNV9BS0N2ZWYybzE2Z29mZTFxcXhmWGpjQS1NaDZlTnk?oc=5",
-   "date": "2026-12-08T10:00:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "And-Ones: J. Porter, D-Lo, Jordan, All-Star Voting, More",
    "link": "https://www.hoopsrumors.com/2026/12/and-ones-j-porter-d-lo-jordan-all-star-voting-more.html",
@@ -95,6 +89,12 @@
    "title": "Cavs vs. Magic game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55160/cavs-vs-magic-game-thread",
    "date": "2026-12-06T23:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Key Stat Shows Cavs Are Missing More From Evan Mobley Than Just His Defense",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNFBIdnFBaFlpcEFEcWhoalp5cVJjNTBTS1pFdzA2eXFUNUdyOU9JQXlCa1NVRTNNSVhjX292cEhUNDNoNmlDWDFpUnl0aXV5enpqMGpISmhpTjA0bU5xRHZaUzBrVmJPRXZXa0tDYWRQbEZJR1JyVlNwMHVLSUs4MTJUc3lzTXlXeXVqM002Yi0wNW1SeXFCOEt1cy16WkFVQlhvY0hRQ3ZqYV93ejlvNGlvVlNYQXJSQmhPZHdhWW1XQUJp?oc=5",
+   "date": "2026-12-06T19:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -199,12 +199,6 @@
    "date": "2026-12-03T01:00:59.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "The Cavaliers Are a Disaster. What Happens Now?",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUpRbW5ZaUtqeVNCbjVjdWdzNDQwYndwODlpblR3ZFI2TEVpcm43Q2tIbjBqYU01aTBJSWtON3NmMzhJbEVSenlBQm5OWnhnRFlnZzk1SEJVV09uZXM5VGpHY3o1MHdCQmFDbVptTkdvaHA1Vjcwb2NkdW5pY1V6ODdB?oc=5",
-   "date": "2026-12-02T22:47:35.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Cavs, Watson, Hezonja, Cunningham, Hawkins",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-slide-watson-hezonja-cunningham-hawkins.html",
@@ -271,6 +265,12 @@
    "date": "2026-12-01T05:05:09.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Cavs’ Evan Mobley receives promising news following recent injury re-evaluation",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2dkcm1fdHVvcHhrM0cya2tXWU9ycjhmVVpoUk1NR0E5bkJNVnBjVnN3SHNhU01OM3V2cm1wbGd2M3BPNFRjS3otUV80VXlwV1pjcjBySWFHZmZ2VWwwNllpcGVhbXF5dUQyVUFLdXR1VzJyXzR1MTZ6NWVKTTRkbFk3ODNzQTNjdkNKcFVvMEpLU0xvelZLVUJDWmdXNmYwR0YzdHZ4YmVmX2VFeFItVTZweXZfQUo3N0lkNXMzYw?oc=5",
+   "date": "2026-11-30T21:07:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Cavs' Evan Mobley (Toe) Expected To Return In 1-2 Weeks",
    "link": "https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html",
@@ -284,15 +284,15 @@
   },
   {
    "src": "Cavaliers on SI",
-   "title": "3 Takeaways from Cavs Stunning Matinee Loss Against Heat",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJQbGwyX3NUaXBGRmF0MVBXMlRReDlqcHZDczAybl9aSUtaMVZhVGhvYWU4Qk11RThDZkFEei1jVm5jV3gtNmhMWmRINXcwVlc1ZVFqV3NTd1VXSVVnSE8wOU1qSzdvQXRfdHQtcDBVQ0tjNmJnZ2p4WGhoT0JyR0VJRWVSOE9KX3RQdUJoVldXZWVJb1E2MnpFX1AyYTdhal83ZEYxb09hOTA?oc=5",
-   "date": "2026-11-29T23:36:10.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
    "title": "Norchad Omier Showcases Versatile Game in Charge’s Narrow Loss to Iowa",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckc2YkxlN2NmTWVwN3VYRjF6TUU4aEEyRTk2cjVVUTNzb1phZk1kV0t2dVJZYTlERE9IYXFsUUZRRVo1WDhMaHJLX3N3ekxUZ0dRY2xOZGVBdWNVZlJEbERITzY5U1l5VEZobXhzdXd5S2ZzYXByLVUxQS1JYzMwdldUT0FsajlZVVp1azJWdVd0em9Ray1FWVFFSUROQm96TjRfdzhUR1JIclBFUjE4Y0VjOXQyQ3lVU3EyTkNR?oc=5",
    "date": "2026-11-29T20:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "3 Takeaways from Cavs Stunning Matinee Loss Against Heat",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJQbGwyX3NUaXBGRmF0MVBXMlRReDlqcHZDczAybl9aSUtaMVZhVGhvYWU4Qk11RThDZkFEei1jVm5jV3gtNmhMWmRINXcwVlc1ZVFqV3NTd1VXSVVnSE8wOU1qSzdvQXRfdHQtcDBVQ0tjNmJnZ2p4WGhoT0JyR0VJRWVSOE9KX3RQdUJoVldXZWVJb1E2MnpFX1AyYTdhal83ZEYxb09hOTA?oc=5",
+   "date": "2026-11-29T08:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
