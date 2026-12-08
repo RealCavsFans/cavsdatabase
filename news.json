@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Cavs Injury Update: Evan Mobley nearing return after participating in practice",
+   "link": "https://www.fearthesword.com/cavs-injury-report/55245/cavs-injury-update-evan-mobley-nearing-return-after-participating-in-practice",
+   "date": "2026-12-08T20:08:02.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "Can Mario Hezonja’s Post Scoring Give Cavaliers a Dependable Bench Option?",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeloySFJ4M2FVN1R4UzRPRERRNVU2aWozNlZXSVluS0dsc0tyZ3drUHRkNWdsWnNGaXlVbWVkMEtPZjJFVUtFNlJoNnBXQkNFRU43cGFocXA3QnRlRjd3anh6ZXJHa1U1bjdTNXM5dWl4ODYxNHY1R3A3SDRwTm5fWW8zZjY3YWlTNDJSVk1TakpabnpVR1kzejZmdi1TZ2pySjRlM3lrUDFhYUVyWElzYk1KakNQb0J0MVhCNnB0MjZsdw?oc=5",
@@ -133,12 +139,6 @@
    "date": "2026-12-06T10:05:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Why was Mario Hezonja removed from the Cavs’ rotation? Will he get another chance? Hey, Chris!",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbU12TTFPOXplM3U0RmZzZGlpZlN6eUd6VFNjQ3F2NXN5YXpqXzlSSUEteUQzeWxBeU1PQ1pEMjRaVnBBbmZ4WWtDc2VnelQyaG5PQWItMlVHY2V0Z3NLRDFyYTNqU2E0aW9TSFpzbmo5UzVGbUVkaG9hVHJkS1NOdjRjQ1ZLZ3czLV80RUtUWnhuRzMwN210YkphTGpoSmhGSkNXS1haWnNiX0NIMk95ZUlYRXlhMmpaTC1nTHhMT296SlpYZmZxWg?oc=5",
-   "date": "2026-12-06T10:00:00.000Z"
-  },
-  {
    "src": "Fear The Sword",
    "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/55161/cavs-vs-magic-preview-how-to-watch-odds-and-injury-report",
@@ -179,12 +179,6 @@
    "title": "How a player-led film session helped the Cavs to a streak-snapping and morale-boosting win over the Bulls",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmo3RS1HTEFxSWFPTFZjV2hqTzNqcHVBbFhkREVRS2ZyNmprTXExS3EtY0ZzME1wcVJfaFlrSlJsUnlwSlZ5WDFvSGZfYy1mZTBPNmVxdU9vZ3FrMjU2TDMwOEJwVElEaW91QlYtaUNxSHJ3YUFITkJ6UUgzbkYySk56WEV5OEJBeHYxdzlYbXNQWTZxekp4ZW5ldjZrN2FyVmxSV1pKQkt2V3E0cVVDa29YMDJHdUpZRG1BbjA0NnpFbGpRMkYxampxSk1CcUxSLUliV3hB?oc=5",
    "date": "2026-12-04T08:09:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Player Grades: Cavs vs. Bulls – Cleveland picks up much-needed win",
-   "link": "https://www.fearthesword.com/cavs-analysis/55139/player-grades-cavs-vs-bulls-cleveland-picks-up-much-needed-win",
-   "date": "2026-12-04T04:03:55.000Z"
   },
   {
    "src": "cleveland.com",
@@ -289,6 +283,12 @@
    "date": "2026-11-30T12:59:45.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Underwhelming Cavs reach uncharted territory in Kenny Atkinson era",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnhIdFpNZXFab2lzN0RWNDBtdFd3dllRamp4aVhmejQ4amhRMU50NXJwcjYtZzRFZUlGem9iRnNOM1FLYUUwN1lyVnVWelRtdEF3ZmtDUjN6dHpEV3BZVXBiR0xwd3FsQTFIMGdrNXZDeWVDSmdEa19RRGRsejA5Mjhwd0hPM210MTNSMm01bFZNVF90OXBRSmNmYUNjOFh2ZUlSelhYczVfLWNhakFz?oc=5",
+   "date": "2026-11-30T10:00:00.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "3 Takeaways from Cavs Stunning Matinee Loss Against Heat",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJQbGwyX3NUaXBGRmF0MVBXMlRReDlqcHZDczAybl9aSUtaMVZhVGhvYWU4Qk11RThDZkFEei1jVm5jV3gtNmhMWmRINXcwVlc1ZVFqV3NTd1VXSVVnSE8wOU1qSzdvQXRfdHQtcDBVQ0tjNmJnZ2p4WGhoT0JyR0VJRWVSOE9KX3RQdUJoVldXZWVJb1E2MnpFX1AyYTdhal83ZEYxb09hOTA?oc=5",
@@ -340,6 +340,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "Locked On Cavs - Hit",
+   "title": "Does Donovan Mitchell Have Beef with the Media? #nba #cavs",
+   "link": "https://www.youtube.com/watch?v=bzAxoqTsDuk",
+   "date": "2026-12-08T20:05:26.000Z",
+   "id": "bzAxoqTsDuk"
+  },
   {
    "src": "Locked On Cavs",
    "title": "Trade calls might be Cleveland’s fastest fix.",
@@ -500,13 +507,6 @@
    "link": "https://www.youtube.com/watch?v=0zEX1_KPvYE",
    "date": "2026-12-05T02:05:17.000Z",
    "id": "0zEX1_KPvYE"
-  },
-  {
-   "src": "Locked On Cavs - Hit",
-   "title": "The Cavs’ Top 5 Offense is Lying to You…👀 #nba #cavs",
-   "link": "https://www.youtube.com/watch?v=xTate6fnuZ0",
-   "date": "2026-12-05T00:05:12.000Z",
-   "id": "xTate6fnuZ0"
   },
   {
    "src": "The Chase Down Podcast",
