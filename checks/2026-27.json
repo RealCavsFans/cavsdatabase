@@ -1,11 +1,11 @@
 {
  "season": "2026-27",
- "checked": "2026-12-09T05:21:22.902Z",
+ "checked": "2026-12-09T10:51:19.839Z",
  "tally": {
-  "games": 341,
+  "games": 342,
   "clean": 338,
   "nba": 0,
-  "ours": 3,
+  "ours": 4,
   "poss": 1,
   "espn": 0
  },
@@ -51,6 +51,14 @@
     "R. Fleming (PHX): pm 6/5 (NBA/ours)",
     "K. Peat (PHX): pm 6/5 (NBA/ours)",
     "D. Reath (PHX): pm 6/5 (NBA/ours)"
+   ]
+  },
+  "0022601230": {
+   "d": "20261208",
+   "m": "SAS@MEM",
+   "ours": [
+    "Z. Edey (MEM): pm -7/-8 (NBA/ours)",
+    "I. Stewart (MEM): pm -2/-1 (NBA/ours)"
    ]
   }
  }
