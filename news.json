@@ -19,6 +19,12 @@
    "date": "2026-12-08T20:08:02.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Cavs’ Evan Mobley nears return, eyes two specific areas to make impact",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXBobFYwcEZpcklSblNoQXQ2UGV1T0E3UTZlX0E1dkN3UDJGYVBaZWRPcEpmZW5DSTBfa05Iemd6ci1UdGhtUkZ2QWNwT0tzLU0zZjUtcFZ4S01KS3BPcy05OFNIRS1TYmdQOXdXMUxvMWs4VUtMbFhpTkZORDY3b3o0RlhYTFRLTGF2R01IUTlGSUJXSEZzTGZVLWVxeE5Xa3o1aDZMMGJHRk1VY0phaXZR?oc=5",
+   "date": "2026-12-08T19:30:00.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "Can Mario Hezonja’s Post Scoring Give Cavaliers a Dependable Bench Option?",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeloySFJ4M2FVN1R4UzRPRERRNVU2aWozNlZXSVluS0dsc0tyZ3drUHRkNWdsWnNGaXlVbWVkMEtPZjJFVUtFNlJoNnBXQkNFRU43cGFocXA3QnRlRjd3anh6ZXJHa1U1bjdTNXM5dWl4ODYxNHY1R3A3SDRwTm5fWW8zZjY3YWlTNDJSVk1TakpabnpVR1kzejZmdi1TZ2pySjRlM3lrUDFhYUVyWElzYk1KakNQb0J0MVhCNnB0MjZsdw?oc=5",
@@ -224,12 +230,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "History may not repeat, but it sure rhymes: The Brooklyn warning signs are following Kenny Atkinson in Cleveland",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHB4RUk1V093MjJfNFM4MWloZ2xLclc0VnRhUkZQNF9OOWI4T0NKeFBoLVBQNWZsYUpST1dwdURxdkozSVM2WG1nZlVWZXZRNzFpUDdZUVJPOTRrblRWVXlLNTBYdXVKLXZzYnZWc0lQaEJ5RlRBVmtfOFhTdks2azdVRElMemFyX3RfZk1sR0RVRVhYdWlWWUhWajMzanVzQU9NTXZRNmV6QXRKdUZIU3d3VHV2LU5iYWJPbjhYajI5aWxKSDVBN0hVSDJ0d0ZfNGZKeDctUmdqZlN6MV9wVW45Uzh2LVFINmc?oc=5",
-   "date": "2026-12-03T11:30:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Was the Cavs’ Eastern Conference finals run fool’s gold all along?",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1h6ejN4Y1RoTGhsQml1ZXF5UGhEbkp3aUIwTU9CN1N3VDdMa0ZKY2ZKTTBUWnJCc296Ym9yRm96b2hHZTRQOUluMGhqbWZudWd3OW1rM2ZUaldDNnh5bFJtOG9vRnF3amZDYVljMlFGb043dE8zNkRZYnlRYkswTTBkSDZaOGMwQ25DM0g1MVNjOGpjbDk4YjFYdXhKY2hFMk1lbllXdDhaZDg?oc=5",
    "date": "2026-12-03T10:30:00.000Z"
@@ -353,6 +353,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "Locked On Cavs - Hit",
+   "title": "Why the Cleveland Cavaliers Can't Just \"Blow It Up\"",
+   "link": "https://www.youtube.com/watch?v=EdD_DTW0XFo",
+   "date": "2026-12-09T12:15:08.000Z",
+   "id": "EdD_DTW0XFo"
+  },
   {
    "src": "Locked On Cavs",
    "title": "UPDATE: Is Evan Mobley RETURNING For The Cleveland Cavaliers! | James Harden's WISE WORDS!",
@@ -492,13 +499,6 @@
    "link": "https://www.youtube.com/watch?v=j8Hi6aGpYX4",
    "date": "2026-12-07T14:05:37.000Z",
    "id": "j8Hi6aGpYX4"
-  },
-  {
-   "src": "Locked On Cavs - Hit",
-   "title": "The Cleveland Cavaliers Continue to Waste Donovan Mitchell...",
-   "link": "https://www.youtube.com/watch?v=3sYaknrzg7g",
-   "date": "2026-12-07T12:15:14.000Z",
-   "id": "3sYaknrzg7g"
   },
   {
    "src": "Locked On Cavs",
