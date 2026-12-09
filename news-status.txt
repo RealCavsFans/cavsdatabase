@@ -1,4 +1,4 @@
-2026-12-09T17:01:48.906Z
+2026-12-09T17:31:48.661Z
 NBA highlights: 3 new (YouTube API)
 Hoops Rumors: 10 from https://www.hoopsrumors.com/cleveland-cavaliers/feed
 Cavaliers on SI: 15 from https://news.google.com/rss/search?q=site%3Asi.com%2Fnba%2Fcavaliers&hl=en-US&gl=US&ceid=US:en
@@ -10,7 +10,7 @@ Wine and Gold Talk: 7 from https://feeds.megaphone.fm/wineandgoldtalk
 The Block The Shot The Stop: 0 from https://www.spreaker.com/show/6772702/episodes/feed
 Locked On Cavs: 10 (YouTube API)
 Locked On Cavs - Hit: 10 (YouTube API)
-The Chase Down Podcast: 3 (YouTube API)
+The Chase Down Podcast: 2 (YouTube API)
 It's Cavalier Podcast: 10 (YouTube API)
 The Block, The Shot, The Stop: 0 (YouTube API)
 Fear The Fro: 0 from https://feeds.transistor.fm/fear-the-fro-with-bob-schmidt-a-cavs-podcast
