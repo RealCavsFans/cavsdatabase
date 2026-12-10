@@ -366,6 +366,13 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Should the Cavs Trade Jarrett Allen?",
+   "link": "https://www.youtube.com/watch?v=_YIii2sCj4g",
+   "date": "2026-12-09T23:47:11.000Z",
+   "id": "_YIii2sCj4g"
+  },
+  {
    "src": "Locked On Cavs - Hit",
    "title": "Who Survives the Blast if the Cavs Went Nuclear? #nba #cavs",
    "link": "https://www.youtube.com/watch?v=NFzaD4FZTCc",
@@ -639,13 +646,6 @@
    "id": "tJVBjBwiL_w"
   },
   {
-   "src": "It's Cavalier Podcast",
-   "title": "Meleek Thomas continues to impress #cavs #clevelandcavaliers #cavaliers",
-   "link": "https://www.youtube.com/watch?v=q1RdTpKlz8U",
-   "date": "2026-12-02T18:38:29.000Z",
-   "id": "q1RdTpKlz8U"
-  },
-  {
    "src": "Ultimate Cleveland Sports Show",
    "title": "FILM BREAKDOWN: The Cleveland Cavaliers have major defensive issues",
    "link": "https://www.youtube.com/watch?v=0djqfrmW1nc",
@@ -695,13 +695,6 @@
    "link": "https://www.youtube.com/watch?v=N2wlTLvjpUk",
    "date": "2026-12-02T02:36:42.000Z",
    "id": "N2wlTLvjpUk"
-  },
-  {
-   "src": "NBA",
-   "title": "HEAT at CAVALIERS | FULL GAME HIGHLIGHTS | November 29, 2026",
-   "link": "https://www.youtube.com/watch?v=7zlyFX_dCow",
-   "date": "2026-11-29T23:37:26.000Z",
-   "id": "7zlyFX_dCow"
   }
  ]
 }
