@@ -1,13 +1,13 @@
 {
  "season": "2026-27",
- "checked": "2026-12-11T03:55:12.935Z",
+ "checked": "2026-12-11T04:41:36.130Z",
  "tally": {
   "games": 350,
-  "clean": 346,
+  "clean": 345,
   "nba": 0,
   "ours": 4,
   "poss": 1,
-  "espn": 0
+  "espn": 1
  },
  "how": "nba = the NBA box score does not add up on its own; ours = our play-by-play build differs from the NBA box score; poss = possession count off from the NBA markers; espn = the NBA and ESPN box scores disagree (Cavs games)",
  "games": {
@@ -51,6 +51,13 @@
     "R. Fleming (PHX): pm 6/5 (NBA/ours)",
     "K. Peat (PHX): pm 6/5 (NBA/ours)",
     "D. Reath (PHX): pm 6/5 (NBA/ours)"
+   ]
+  },
+  "0022601220": {
+   "d": "20261210",
+   "m": "CLE@MIA",
+   "espn": [
+    "S. Merrill: 3PT 0-3/0-2 (NBA/ESPN)"
    ]
   },
   "0022601230": {
