@@ -294,7 +294,8 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
   if (x.hl || x.recap) s.push(B(`${x.hl && !x.hl.id ? li(a(x.hl.link, '&#9654;&nbsp; Full game highlights'), { meta: x.hl.nba ? 'NBA.com' : 'NBA · YouTube' }) : ''}${x.recap ? li(a(x.recap.link, esc(x.recap.title)), { meta: 'RealCavsFans recap' }) : ''}`));
   /* Dec 4 (Luka): espresso shot in the house style (sans text, wine kicker, dotted rules, name in wine), not a cream serif card */
   /* Dec 11 (Luka): no top rule right under the recap line, which already ends in one (two rules stacked) */
-  if (x.shot) s.push(B(`<div style="${x.recap ? '' : `border-top:1px dotted ${P.dot};`}border-bottom:1px dotted ${P.dot};padding:${x.recap ? '4px 0 9px' : '9px 0'};margin-top:${x.recap ? 0 : 6}px;font:14px/1.5 ${F.sans};color:${P.ink}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.wine};font-weight:700;text-decoration:none">${esc(nm)}</a>`) : t; })()}</div>`));
+  /* Dec 11 (Luka): a small one-line note, like the injury line, not a callout block */
+  if (x.shot) s.push(B(`<div style="padding:${x.recap ? '2px' : '8px'} 0 4px;font:12.5px/1.55 ${F.sans};color:${P.fg2}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.wine};font-weight:700;text-decoration:none">${esc(nm)}</a>`) : t; })()}</div>`));
   if (x.nx) {
     const n = x.nx;
     s.push(K(n.tonight ? 'Tonight' : 'Up next', ['Preview', `${SITE}/games/${n.slug}`]), B(`<div style="font:800 26px/1 ${F.cond};color:${P.ink}"><span style="color:${P.wine}">CLE</span> ${n.home ? 'vs' : 'at'} ${n.o}</div><div style="font:12.5px ${F.sans};color:${P.muted};margin:4px 0 4px">${esc(short(n.date))} · ${esc(n.tip)} PM ET${n.tv ? ' · ' + esc(n.tv) : ''} · ${esc(n.radio)}</div>`));
@@ -316,7 +317,8 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
     const prow = (n, st, note) => { const v = (k, q) => `<td style="padding:0 12px 0 0;white-space:nowrap"><b style="font:700 13.5px ${F.mono};color:${P.ink}">${q == null ? '–' : q}</b> <span style="font:700 9.5px ${F.sans};letter-spacing:1px;color:${P.muted}">${k}</span></td>`;
       return `<div style="padding-top:7px"><div style="font:700 14px ${F.sans};color:${P.ink}">${esc(n)} <span style="font:700 10px ${F.sans};letter-spacing:1px;text-transform:uppercase;color:${P.muted}">${tag(n)}</span></div>${note ? `<div style="font:12.5px ${F.sans};color:${P.muted};margin-top:2px">${note}</div>` : `<div style="margin-top:4px">${T(`<tr>${v('PTS', st[0])}${v('REB', st[1])}${v('AST', st[2])}${v('STL', st[3])}${v('BLK', st[4])}${v('TS%', st[5])}<td width="100%"></td></tr>`, 'style="width:auto"')}</div>`}</div>`; };
     const pl = c.lines.map(([nm, p, r, a2, mi, stl, blk, fga, fta]) => prow(nm, [p, r, a2, stl, blk, fga != null && fta != null && fga + fta > 0 ? (100 * p / (2 * (fga + fta))).toFixed(1).replace(/\.0$/, '') + '%' : null])).join('');
-    const asg = c.assign.filter(n => !c.lines.some(l => l[0] === n)).map(n => c.kind === 'res' ? prow(n, null, 'Did not play') : prow(n, null, 'With the Charge')).join('');
+    /* Dec 11 (Luka): no assignment line before a game or for a player who didn't play; only players who played, with their stat line */
+    const asg = '';
     const rows = c.kind === 'res'
       ? li(`${c.box ? `<a href="${esc(c.box)}" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:1px solid #F2B231">${esc(c.res)}</a>` : `<b>${esc(c.res)}</b>`} <span style="color:${P.muted}">(${esc(c.rec)})</span>${pl}${asg}`, o(c.d)) + (c.nx ? li(nx(c.nx), o(c.nx.d)) : '')
       : li(nx(c) + asg, o(c.d));
@@ -405,6 +407,9 @@ const lastSent = Object.values(sent).map(x => x.at).filter(Boolean).sort().pop()
 const sinceTs = process.env.NL_SINCE ? Date.parse(process.env.NL_SINCE) : lastSent ? Date.parse(lastSent) : Date.parse(since + 'T12:00:00Z');   // NL_SINCE: dry runs only, to rebuild an issue as it looked when sent
 // milestone watch / records: career and Cavs totals (through last season) plus this season's box scores
 let MS = null; try { MS = JSON.parse(await readFile(new URL('data/milestones.json', root), 'utf8')); } catch {}
+/* Dec 11 (Luka): a milestone watch runs once (the first issue it qualifies), then the milestone itself runs once when it happens; never the same watch every issue */
+let msKey = '';
+const usedMs = new Set(Object.values(sent).map(v => v.ms).filter(Boolean));
 function milestone() {
   if (!MS || preseason) return '';
   const regs = new Set(D.SCHEDULE.map(x => x[0]));
@@ -425,18 +430,19 @@ function milestone() {
       // career round numbers
       const st = steps[k](c1); if (st && played && Math.floor(c1 / st) > Math.floor(c0 / st)) hits.push([3, `${n} reached ${fmt(Math.floor(c1 / st) * st)} career ${W[k]} last night.`]);
       const st2 = steps[k](c1 + near[k]), nx = st2 ? (Math.floor(c1 / st2) + 1) * st2 : Infinity;
-      if (isFinite(nx) && nx - c1 <= near[k] && nx > c1) watch.push([nx - c1, `Milestone watch: ${n} is ${fmt(nx - c1)} ${nx - c1 === 1 ? W[k].replace(/s$/, '') : W[k]} from ${fmt(nx)} for his career.`]);
+      if (isFinite(nx) && nx - c1 <= near[k] && nx > c1) if (!usedMs.has(`w|${n}|${k}|${nx}`)) watch.push([nx - c1, `w|${n}|${k}|${nx}`, `Milestone watch: ${n} is ${fmt(nx - c1)} ${nx - c1 === 1 ? W[k].replace(/s$/, '') : W[k]} from ${fmt(nx)} for his career.`]);
       // Cavs all-time lists (top 10)
       const L = MS.franchise[k]; if (!L) continue;
       const v1 = b.cavs[k] + a1[k], v0 = b.cavs[k] + a0[k];
       const others = L.filter(([m]) => m !== n);
       const rk = v => 1 + others.filter(([, x]) => x > v).length;
       if (played && rk(v1) < rk(v0) && rk(v1) <= 10) { const passed = others.filter(([, x]) => x <= v1 && x > v0).reverse().map(([m]) => m); const lst = passed.length > 1 ? passed.slice(0, -1).join(', ') + ' and ' + passed[passed.length - 1] : passed[0]; hits.push([2, `${n} passed ${lst} for ${ordn(rk(v1))} on the Cavs' all-time ${LIST[k]} list.`]); }
-      else { const ahead = others.filter(([, x]) => x > v1).pop(); if (ahead && rk(v1) <= 11 && ahead[1] - v1 + 1 <= near[k]) watch.push([ahead[1] - v1 + 1, `Milestone watch: ${n} is ${fmt(ahead[1] - v1 + 1)} ${W[k]} from passing ${ahead[0]} for ${ordn(rk(v1) - 1)} on the Cavs' all-time ${LIST[k]} list.`]); }
+      else { const ahead = others.filter(([, x]) => x > v1).pop(); if (ahead && rk(v1) <= 11 && ahead[1] - v1 + 1 <= near[k]) if (!usedMs.has(`w|${n}|${k}|${ahead[0]}`)) watch.push([ahead[1] - v1 + 1, `w|${n}|${k}|${ahead[0]}`, `Milestone watch: ${n} is ${fmt(ahead[1] - v1 + 1)} ${W[k]} from passing ${ahead[0]} for ${ordn(rk(v1) - 1)} on the Cavs' all-time ${LIST[k]} list.`]); }
     }
   }
-  if (hits.length) return hits.sort((x, y) => y[0] - x[0])[0][1];
-  return watch.length ? watch.sort((x, y) => x[0] - y[0])[0][1] : '';
+  if (hits.length) { const h = hits.sort((x, y) => y[0] - x[0])[0]; msKey = 'h|' + h[1]; return h[1]; }
+  if (!watch.length) return '';
+  const w = watch.sort((x, y) => x[0] - y[0])[0]; msKey = w[1]; return w[2];
 }
 /* Nov 15 (Luka): every other issue, a history question from the box scores of a game near this date (data/trivia-hist.json, every era) */
 let triviaH = []; try { triviaH = JSON.parse(await readFile(new URL('data/trivia-hist.json', root), 'utf8')); } catch {}
@@ -542,4 +548,4 @@ if (REAL) {
   await bd('/emails/' + email.id + '/send-draft', 'POST', {});
   console.log('test copy sent to the newsletter owner');
 }
-if (MODE === 'auto' || MODE === 'now') { sent[g[0]] = { id: email.id, live: LIVE, at: new Date().toISOString(), otd: otdKey, tq: tq ? tq.q : undefined }; await writeFile(sentFile, JSON.stringify(sent, null, 1) + '\n'); }
+if (MODE === 'auto' || MODE === 'now') { sent[g[0]] = { id: email.id, live: LIVE, at: new Date().toISOString(), otd: otdKey, tq: tq ? tq.q : undefined, ms: msKey || undefined }; await writeFile(sentFile, JSON.stringify(sent, null, 1) + '\n'); }
