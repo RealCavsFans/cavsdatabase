@@ -2,6 +2,18 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Heat embarrass the Cavs 139-89",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55280/heat-embarrass-the-cavs-139-89",
+   "date": "2026-12-11T03:20:37.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Heat – Harden scores 20 in an embarrassing team showing",
+   "link": "https://www.fearthesword.com/cavs-analysis/55272/player-grades-cavs-vs-heat-harden-scores-20-in-an-embarrassing-team-showing",
+   "date": "2026-12-11T03:16:32.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs at Heat game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55259/cavs-at-heat-game-thread",
    "date": "2026-12-11T00:30:00.000Z"
@@ -137,18 +149,6 @@
    "title": "Player Grades: Cavs vs Magic – Donovan Mitchell scores 31 in tough loss",
    "link": "https://www.fearthesword.com/cavs-analysis/55182/player-grades-cavs-vs-magic-donovan-mitchell-scores-31-in-tough-loss",
    "date": "2026-12-07T01:53:12.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs are in free fall; lose 118-105 to Magic",
-   "link": "https://www.fearthesword.com/cavs-scores-results/55181/cavs-are-in-free-fall-lose-118-105-to-magic",
-   "date": "2026-12-07T01:40:32.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Kenny Atkinson wants Cavs to have more player-led film sessions: ‘It’s a great tool’",
-   "link": "https://www.fearthesword.com/cavs-features-profiles/55171/cavs-kenny-atkinson-cleveland-cavaliers-defense-james-harden-donovan-mitchell-orlando-magic-chicago-bulls",
-   "date": "2026-12-06T23:07:31.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -347,18 +347,25 @@
  ],
  "videos": [
   {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Get DESTROYED By the Miami Heat. Time to Begin Rebuild?",
-   "link": "https://www.youtube.com/watch?v=T8QIGTRAxp8",
-   "date": "2026-12-11T03:00:50.000Z",
-   "id": "T8QIGTRAxp8"
-  },
-  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Heat",
    "link": "https://www.youtube.com/watch?v=74HbU1e4wyM",
-   "date": "2026-12-11T02:54:41.000Z",
+   "date": "2026-12-11T03:30:28.000Z",
    "id": "74HbU1e4wyM"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers Get DESTROYED By the Miami Heat. Time to Begin Rebuild?",
+   "link": "https://www.youtube.com/watch?v=T8QIGTRAxp8",
+   "date": "2026-12-11T03:22:28.000Z",
+   "id": "T8QIGTRAxp8"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "Cleveland Cavaliers EMBARRASSED By Miami Heat! #clevelandcavaliers #nba",
+   "link": "https://www.youtube.com/watch?v=EthHLgyucIQ",
+   "date": "2026-12-11T03:15:37.000Z",
+   "id": "EthHLgyucIQ"
   },
   {
    "src": "Locked On Cavs",
@@ -571,13 +578,6 @@
    "id": "zh8nCC4C2FM"
   },
   {
-   "src": "Locked On Cavs",
-   "title": "REACTION: Cleveland Cavaliers COLLAPSE Against Orlando Magic! | Scary Struggles CONTINUE for Cavs!",
-   "link": "https://www.youtube.com/watch?v=SIdkJcNqt1k",
-   "date": "2026-12-07T05:30:08.000Z",
-   "id": "SIdkJcNqt1k"
-  },
-  {
    "src": "It's Cavalier Podcast",
    "title": "Should Cavs Fans Be WORRIED About Jaylon Tyson?",
    "link": "https://www.youtube.com/watch?v=n8T0bvv8fAk",
@@ -642,6 +642,13 @@
   }
  ],
  "highlights": [
+  {
+   "src": "NBA",
+   "title": "CAVALIERS at HEAT | FULL GAME HIGHLIGHTS | December 10, 2026",
+   "link": "https://www.youtube.com/watch?v=w-ahUKaLZW0",
+   "date": "2026-12-11T03:08:14.000Z",
+   "id": "w-ahUKaLZW0"
+  },
   {
    "src": "NBA",
    "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
