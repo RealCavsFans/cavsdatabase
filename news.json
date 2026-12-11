@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "The Athletic",
+   "title": "Kenny Atkinson suggests 'everything' is on the table after Cavaliers' 50-point loss to Heat",
+   "link": "https://www.nytimes.com/athletic/7854422/2026/12/11/cavaliers-lose-by-50-heat-kenny-atkinson/",
+   "date": "2026-12-11T05:25:14.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Injury Notes: Mobley, Markkanen, Wemby, Harper, Anunoby, More",
    "link": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html",
@@ -23,6 +29,12 @@
    "title": "Player Grades: Cavs vs Heat – Harden scores 20 in an embarrassing team showing",
    "link": "https://www.fearthesword.com/cavs-analysis/55272/player-grades-cavs-vs-heat-harden-scores-20-in-an-embarrassing-team-showing",
    "date": "2026-12-11T03:16:32.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "Free-falling Cavs hit rock bottom, suffer worst loss of season, 139-89, in Evan Mobley’s return",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNel9rRTJkUWhLYjRHRTV4aWpObWUwaEdJNE5ma1R6bVhYUWp1RThocDd4eEhEOVZkWGJXTy1IYnNvYjZ3MXJtc1FhQ3VfYVpVSi1QdUpfQjgwdXZ4MXRWa3FHMUNxOGsyV3BMVV9wdnZtNUFkODFpWWhJX3VaUnhQZmxmWTBuZ3BZakF3c0VWY2EyU2ZHY3hSaGxJYWl4SllfVktRa3R5MHlCTFFKVzVPaEpRdi1xb2p4bkQ4RFdxVDNFc05zSWFsS2pzV0I5eHhG?oc=5",
+   "date": "2026-12-11T02:59:00.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -241,12 +253,6 @@
    "date": "2026-12-03T11:30:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "When optimism becomes a problem: The Cavs have outgrown a ‘process’ mentality",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2h1VlAtMzVrQmFVTmdHN0RfcTYtV3l6eUdlbUFnQUNRTWYxR0FsNHpmSkZSd1JYZlprUGpCemdHbXhfTTF2TmJqTG4yRFVpMUFtNWFsem42SjlyaG53QW5MMEV2c1RKMXlPUE9yN3VHeXFrRVpDSThkNWdhNlM4Y3RudEZzZWlkMjQxeWE3TzJwTmF6SzBmY3FRYjAzVmFRdEZIODNySUxZNy01SVhaNXMzOG1UV1dtb1E?oc=5",
-   "date": "2026-12-03T11:00:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Cavs, Watson, Hezonja, Cunningham, Hawkins",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-slide-watson-hezonja-cunningham-hawkins.html",
@@ -299,12 +305,6 @@
    "title": "3 Changes Kenny Atkinson Must Make to Get the Cavaliers Back on Track",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjM2VG93QzVOS0h6TThXdVJzYnN2VzROb0pub1JuaEFIZEdVOVFWR1lIQ1d6N3Nzc3hMLXphZDlwSWFMRXkxM3M3WnRPanFUbi0wVWlwaW9MQ2wzNEoyYWV4M2pWWXZ2OU1zZVc0a00wMWxlOGNQWlltZHNoU1I5VGRhTTVaWFVjQVRuYWYtWVdsUnpGUXhNenM2QWp6ckVlZ19hQjlXcDZLdEtsbWFMbURuMXh5UElIWXI3Sg?oc=5",
    "date": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "src": "Hoops Rumors",
-   "title": "Central Notes: Collins, Pacers, Hield, Cavs",
-   "link": "https://www.hoopsrumors.com/2026/11/central-notes-collins-pacers-hield-cavs.html",
-   "date": "2026-12-01T05:05:09.000Z"
   }
  ],
  "podcasts": [
@@ -356,7 +356,7 @@
    "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers EMBARRASSED By Miami Heat! | Is this PATHETIC Performance Rock Bottom?",
    "link": "https://www.youtube.com/watch?v=xgLWf1JNnj8",
-   "date": "2026-12-11T05:01:34.000Z",
+   "date": "2026-12-11T05:03:59.000Z",
    "id": "xgLWf1JNnj8"
   },
   {
