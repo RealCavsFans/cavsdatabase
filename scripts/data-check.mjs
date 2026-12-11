@@ -29,9 +29,9 @@ const FRESH = [
   ['League feed (ranks, team lines)', 'pdata/league.json', 30, j => j.updated, true],
   ['League rates (usage, rates, counted possessions)', 'pdata/league-rates.json', 30, j => j.updated, true],
   ['Game archive (season stats, player season lines)', `live-archive/${SEASON}/season.json`, 30, j => j.updated, true],
-  ['Shot contest (NBA tracking, nightly from Luka\'s computer)', 'pdata/defender.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
-  ['Play types, hustle and tracking (NBA.com, nightly from Luka\'s computer)', 'pdata/tracking.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
-  ['Matchups (NBA tracking, nightly from Luka\'s computer)', 'pdata/matchups.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
+  ['Shot contest (NBA tracking, nightly)', 'pdata/defender.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
+  ['Play types, hustle and tracking (NBA.com, nightly)', 'pdata/tracking.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
+  ['Matchups (NBA tracking, nightly)', 'pdata/matchups.json', 54, j => j.updated + 'T23:59:00-05:00', true, true],
   ['Comparable seasons', 'pdata/comps.json', 8 * 24, j => j.updated + 'T23:59:00-05:00', true],
   ['Career stats (Basketball Reference, weekly)', 'pdata/careers.json', 8 * 24 + 12, j => j.updated, false],
   ['Player careers (play-by-play, nightly)', 'pdata/careers-pbp.json', 50, j => j.updated, false],
@@ -49,7 +49,7 @@ for (const [lab, f, max, ts, seasonal, afterGame] of FRESH) {
 /* Nov 22 audit: NBA.com possessions (nightly from Luka's computer) only commits when a game is added, so check coverage:
    every archived game more than two days old has NBA.com's count */
 { const P = J('data/poss-nba.json'); if (inSeason && P && P.games) { const late = ARCH.filter(g => !P.games[g.id] && age(g.et + 'T23:59:00-05:00') > 54).map(g => g.et);
-  late.length ? issues.push(`NBA.com possessions (nightly from Luka's computer): no count for ${late.length} game${late.length > 1 ? 's' : ''} (${late.slice(-3).join(', ')})`) : ok.push(`NBA.com possessions ${Object.keys(P.games).length} games`); } }
+  late.length ? issues.push(`NBA.com possessions (nightly): no count for ${late.length} game${late.length > 1 ? 's' : ''} (${late.slice(-3).join(', ')})`) : ok.push(`NBA.com possessions ${Object.keys(P.games).length} games`); } }
 
 /* 2. in step with the game archive */
 const ix = J(`live-archive/${SEASON}/index.json`) || [];
