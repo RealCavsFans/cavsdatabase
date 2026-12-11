@@ -63,7 +63,7 @@ window.__TRK = null; window.__TRKerr = null;
   // Nov 25 (Luka): every Cavs player's numbers are his Cavs games only (a player traded to or from the Cavs counts just his time here): the numbers come from the Cavs-only rows (TeamID filter);
   // his ranks stay among the whole league's qualified players
   {
-    const QC = Q.replace('TeamID=0', 'TeamID=1610612739'), cs = { hu: rows((await get('https://stats.nba.com/stats/leaguehustlestatsplayer?' + QC))[0]) };
+    const QC = Q.replace('&TeamID=0&', '&TeamID=1610612739&'), cs = { hu: rows((await get('https://stats.nba.com/stats/leaguehustlestatsplayer?' + QC))[0]) };
     for (const [k, m] of Object.entries(M)) cs[k] = rows((await get('https://stats.nba.com/stats/leaguedashptstats?' + QC + '&PlayerOrTeam=Player&PtMeasureType=' + m))[0]);
     for (const [id, x] of Object.entries(cle)) { let seen = false;
       for (const k of Object.keys(C)) { const r = (cs[k] || []).find(z => String(z.PLAYER_ID) === String(id)); if (!r) { delete x[k]; continue } seen = true; x[k] = C[k].map(c => rd(c, r[c])); x.gp = r.GP ?? r.G ?? x.gp; x.min = Math.round(r.MIN || 0) }
