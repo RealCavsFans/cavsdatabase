@@ -148,6 +148,26 @@
    "d": "2026-12-06",
    "o": "ORL",
    "notes": []
+  },
+  "0022601220": {
+   "d": "2026-12-10",
+   "o": "MIA",
+   "notes": [
+    {
+     "n": "−50",
+     "l": "loss margin",
+     "t": "Worst loss since a 55-point loss against LAL, Jan 11, 2011",
+     "h": "history/2010-11",
+     "a": "against LAL, Jan 11, 2011"
+    },
+    {
+     "n": "139",
+     "l": "points allowed",
+     "t": "Most since allowing 140 against MIA, Nov 10, 2025",
+     "h": "history/2025-26",
+     "a": "against MIA, Nov 10, 2025"
+    }
+   ]
   }
  }
 }
