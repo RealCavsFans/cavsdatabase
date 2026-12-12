@@ -60,6 +60,24 @@ window.__TRK = null; window.__TRKerr = null;
     const v = Qd.filter(([, x]) => x[g]).map(([id, x]) => [id, x[g][i] / x.gp]).sort((a, b) => b[1] - a[1]);
     v.forEach(([id], j) => { if (cle[id]) cle[id].rk[key] = j + 1 });
   }
+  // Dec 12 (Luka): percentiles for every hustle and tracking column the site shows, among the same qualified players (0-99, higher = more;
+  // TOV% flipped so higher = fewer). Per-play rates only count players with at least 1 of those plays a game (FT% needs 0.5 FTA a game).
+  {
+    const q = (a, b) => b ? a / b : null, pg = (g, i) => x => x[g] ? x[g][i] / x.gp : null;
+    const PCF = { hu: { con: pg('hu', 0), c3: pg('hu', 1), dfl: pg('hu', 2), chg: pg('hu', 3), scr: pg('hu', 4), sap: pg('hu', 5), lb: pg('hu', 6), box: pg('hu', 7), dbx: pg('hu', 8) },
+      to: { tch: pg('to', 0), fct: pg('to', 1), top: pg('to', 2), elb: pg('to', 3), pst: pg('to', 4), pnt: pg('to', 5), pts: pg('to', 6), spt: x => x.to ? x.to[7] : null, dpt: x => x.to ? x.to[8] : null,
+        ppt: x => x.to ? q(x.to[6], x.to[0]) : null, pel: x => x.el && x.el[0] / x.gp >= 1 ? q(x.el[4], x.el[0]) : null, ppo: x => x.po && x.po[0] / x.gp >= 1 ? q(x.po[4], x.po[0]) : null, ppn: x => x.pn && x.pn[0] / x.gp >= 1 ? q(x.pn[4], x.pn[0]) : null } };
+    for (const g of ['dr', 'el', 'po', 'pn']) { const A = x => x[g], ok = x => A(x) && A(x)[0] / x.gp >= 1, sh = i => x => ok(x) ? q(A(x)[i], A(x)[0]) : null, n = i => x => A(x) ? A(x)[i] / x.gp : null;
+      PCF[g] = { cnt: n(0), fgm: n(1), fga: n(2), fg: x => ok(x) ? q(A(x)[1], A(x)[2]) : null, ftm: n(9), fta: n(3), ft: x => A(x) && A(x)[3] / x.gp >= 0.5 ? q(A(x)[9], A(x)[3]) : null, pts: n(4), ppt: sh(4), pas: n(5), pap: sh(5), ast: n(6), asp: sh(6), tov: n(7), tvp: sh(7), pf: n(8), pfp: sh(8) } }
+    const LOW = { tvp: 1 };
+    for (const [g, F] of Object.entries(PCF)) for (const [k, f] of Object.entries(F)) {
+      const pool = Qd.map(([id, x]) => [id, f(x)]).filter(([, v]) => v != null && isFinite(v));
+      if (pool.length < 20) continue;
+      for (const [id, x] of Object.entries(cle)) { const v = f(x); if (v == null || !isFinite(v)) continue;
+        const arr = pool.filter(([j]) => String(j) !== String(id)).map(([, w]) => w), b = arr.filter(w => LOW[k] ? w > v : w < v).length;
+        ((x.pc = x.pc || {})[g] = x.pc[g] || {})[k] = Math.max(0, Math.min(99, Math.round(b / (arr.length + 1) * 100))) }
+    }
+  }
   // Nov 25 (Luka): every Cavs player's numbers are his Cavs games only (a player traded to or from the Cavs counts just his time here): the numbers come from the Cavs-only rows (TeamID filter);
   // his ranks stay among the whole league's qualified players
   {
