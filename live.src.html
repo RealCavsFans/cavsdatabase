@@ -64,7 +64,7 @@ button{font-family:inherit}
 .tm{display:flex;align-items:center;gap:10px;min-width:0}
 .tm.h{flex-direction:row-reverse;text-align:right}
 .tm img{width:44px;height:44px;flex:none}
-.tm .nm{font:800 1.125rem var(--cond);letter-spacing:.03em;text-transform:uppercase;line-height:1.1}
+.tm .nm{font:800 1.125rem var(--cond);letter-spacing:.03em;text-transform:uppercase;line-height:1.1}@media (max-width:520px){.tm .nm.lg{font-size:.875rem;letter-spacing:0}}
 .tm .rc{font:500 0.75rem var(--mono);color:var(--muted)}
 .tm .sc{font:700 2.5rem var(--mono);letter-spacing:-.02em;margin-left:auto;font-variant-numeric:tabular-nums}
 .tm.h .sc{margin-left:0;margin-right:auto}
@@ -1240,7 +1240,7 @@ function rerender(){if(S.season){renderNav(S.R);renderView();return}S.R=derive()
 const scoreOf=(t,R)=>(S.replay||S.state!=='pre')?(t.ha==='home'?R.hs:R.as):t.score;
 function renderSB(D,R){
   const sb=$('sb');sb.innerHTML='';const fin=S.state==='post',per=R.lp?R.lp.per:0;sb.classList.toggle('fin',fin);
-  const tmEl=(t,h)=>{const o=t===D.home?D.away:D.home;const d=el('div','tm'+(h?' h':'')+(fin&&scoreOf(t,R)<scoreOf(o,R)?' lose':''));const th=el('div','th');const img=el('img');img.src=t.logo;img.onerror=()=>{img.onerror=null;if(t.logo2)img.src=t.logo2};img.alt='';img.width=44;img.height=44;const nm=el('div');nm.append(el('div','nm',t.abbr),el('div','rc',t.rec));th.append(img,nm);d.append(th,el('div','sc',S.state==='pre'?'':String(scoreOf(t,R))));return d};
+  const tmEl=(t,h)=>{const o=t===D.home?D.away:D.home;const d=el('div','tm'+(h?' h':'')+(fin&&scoreOf(t,R)<scoreOf(o,R)?' lose':''));const th=el('div','th');const img=el('img');img.src=t.logo;img.onerror=()=>{img.onerror=null;if(t.logo2)img.src=t.logo2};img.alt='';img.width=44;img.height=44;const nm=el('div');nm.append(el('div','nm'+((t.name||'').length>9&&t.abbr!=='CLE'?' lg':''),/* Dec 12 (Luka): team name, not the code */t.abbr==='CLE'?'Cavs':(t.name||t.abbr)),el('div','rc',t.rec));th.append(img,nm);d.append(th,el('div','sc',S.state==='pre'?'':String(scoreOf(t,R))));return d};
   const mid=el('div','mid');
   if(S.state==='pre')mid.append(el('div','st','Tip-off'),el('div','ck',new Date(D.date).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})));
   else if(fin)mid.append(el('div','st','Final'+(per>4?'/'+pname(per):'')));
@@ -1358,7 +1358,7 @@ let PIN=null;function pinAnchor(v,A){if(PIN)PIN.stop();if(!window.ResizeObserver
   document.querySelectorAll('#view img,#sb img').forEach(im=>{if(!im.complete)im.addEventListener('load',()=>requestAnimationFrame(fix),{once:true})})}
 function renderView(){try{lgSync()}catch(e){}
   capAnchor();const v=$('view'),D=S.data,R=S.R;{const same=S.__anc&&S.__anc.k===vKey();document.documentElement.classList.toggle('rfx',!!same);if(same)v.style.minHeight=S.__anc.h+'px'}v.innerHTML='';v.classList.toggle('gm',!S.season&&S.tab!=='lineups');v.classList.toggle('gmp',S.tab==='players');/* keep green/red for lineups and for +/- in the box score *//* game view: no green/red on stats for now (Luka, Oct 28) */
-  if(S.state==='pre'&&!R.plays.length){const c=el('div','card');c.append(el('h2',null,/* Dec 11 (Luka): full team city name */(t=>t.abbr==='CLE'?'Cavs':(t.loc||t.abbr))(D.away)+' at '+(t=>t.abbr==='CLE'?'Cavs':(t.loc||t.abbr))(D.home)),el('p',null,'Tip-off '+new Date(D.date).toLocaleString([],{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+(D.venue?' · '+D.venue:'')+(D.bc.length?' · '+D.bc.join(', '):'')+'.'),el('p','note pre-n','Team and player stats, lineups, shots, four factors and rotations fill in once the game starts. The page refreshes every 15 seconds during the game.'));v.appendChild(c);
+  if(S.state==='pre'&&!R.plays.length){const c=el('div','card');c.append(el('h2',null,/* Dec 11 (Luka): full team city name */(D.away.loc||D.away.abbr)+' at '+(D.home.loc||D.home.abbr)/* Dec 12 (Luka): city names, Cleveland included */),el('p',null,'Tip-off '+new Date(D.date).toLocaleString([],{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+(D.venue?' · '+D.venue:'')+(D.bc.length?' · '+D.bc.join(', '):'')+'.'),el('p','note pre-n','Team and player stats, lineups, shots, four factors and rotations fill in once the game starts. The page refreshes every 15 seconds during the game.'));v.appendChild(c);
     const opp=D.other;const holder=el('div');holder.appendChild(el('p','note','Loading the scouting report…'));v.appendChild(holder);scoutData(opp.id).then(X=>{if(S.data!==D)return;holder.innerHTML='';holder.appendChild(scoutCard(D,X,opp))});return}
   ({season:vSeason,share:vShare,ast:vAst,team:vTeam,players:vPlayers,lineups:vLuHub,shots:vShots,flow:vFlow,ff:vFF,plays:vPlays})[S.tab](v,D,R);
   /* Nov 14 (Luka): season pages reorganized. Season = results and trends; Team = how they play (Against the league and How fast they play
