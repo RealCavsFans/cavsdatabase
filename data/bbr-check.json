@@ -232,7 +232,16 @@
    "at": "2026-12-08T08:46:04.800Z",
    "second": true,
    "players": 25
+  },
+  "0022601220": {
+   "v": 2,
+   "et": "2026-12-10",
+   "opp": "MIA",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612100MIA.html",
+   "at": "2026-12-12T01:52:20.274Z",
+   "players": 25
   }
  },
- "checked": "2026-12-08T08:46:04.800Z"
+ "checked": "2026-12-12T01:52:20.274Z"
 }
