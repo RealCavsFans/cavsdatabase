@@ -59,7 +59,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
 /* Dec 4 (Luka): the newsletter body has no Outlook conditional comments; outside our own template Buttondown printed one as text */
 { const fs3 = await import('fs'); const t = fs3.readFileSync('scripts/newsletter.mjs', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   /<!--\[if|<!\[endif\]/.test(t) ? bad('newsletter: Outlook conditional comment in the email body') : ok('newsletter: no conditional comments'); }
-/* Nov 13 (Luka): wording rules: these are never hyphenated. Nov 22 house style check: every source page, the newsletter and
+/* Nov 13 (Luka): wording rules: these are never hyphenated (Dec 11: time zone too). Nov 22 house style check: every source page, the newsletter and
    share-image scripts, not just the two main pages. Also: no pink (named pinks, or a new light wine tint not already
    approved), no ASCII "->" arrows in what readers see, and no "61.0%"-style zero decimals typed into page text. */
 { const fs2 = await import('fs'), { execSync } = await import('child_process');
@@ -69,7 +69,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
   const hsl = h => { const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn; if (!d) return [0, 0, l]; let H = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; H *= 60; if (H < 0) H += 360; return [H, d / (1 - Math.abs(2 * l - 1)), l]; };
   const probs = [];
   for (const f of files) { let t = ''; try { t = fs2.readFileSync(f, 'utf8'); } catch { continue; } const c = noComments(t);
-    const hy = c.match(/\b(hard-cap\w*|most-used|trade-eligible|regular-season)\b/gi); if (hy) probs.push(`${f}: ${[...new Set(hy)].join(', ')} should not be hyphenated`);
+    const hy = c.match(/\b(hard-cap\w*|most-used|trade-eligible|regular-season|time-zones?)\b/gi); if (hy) probs.push(`${f}: ${[...new Set(hy)].join(', ')} should not be hyphenated`);
     const pk = c.match(/(?:[:,(]\s*|['\"])(?:hot|deep|light)?pink\b(?![|\w])/gi); if (pk) probs.push(`${f}: pink color (${[...new Set(pk)].join(', ')})`);
     const nt = [...new Set([...c.matchAll(/#([0-9a-f]{6})\b/gi)].map(m => m[1].toLowerCase()).filter(h => { const [H, s, l] = hsl(h); return (H >= 290 || H <= 8) && s > .35 && l > .62 && !OKTINT.has(h); }))];
     if (nt.length) probs.push(`${f}: new pink-looking color${nt.length > 1 ? 's' : ''} #${nt.join(', #')} (wine tints read pink; use gray or an approved tint)`);
