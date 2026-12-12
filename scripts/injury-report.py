@@ -97,6 +97,15 @@ def parse(pdf_bytes):
         same = [a for a in anchors if a['page'] == r['page']]
         if not same: continue
         a = min(same, key=lambda a: (abs(a['top'] - r['top']), a['top'] < r['top']))   # tie goes to the following row
+        # Dec 11: a wrapped second line sits halfway between its own row and the next one ("Stress" / "Reaction"
+        # went to the next player's G League line). On a near tie, when the following row already has its own text
+        # in those columns, the line finishes the row above.
+        if a['top'] > r['top']:
+            prev = [p for p in same if p['top'] < r['top']]
+            if prev:
+                p = max(prev, key=lambda p: p['top'])
+                if abs(abs(p['top'] - r['top']) - abs(a['top'] - r['top'])) < 1.5 and all(a['cell'][k] for k in range(7) if r['cell'][k]):
+                    a = p
         for k in range(7):
             if r['cell'][k]: a['parts'][k].append((r['top'], r['cell'][k]))
     out, cur = [], {}
