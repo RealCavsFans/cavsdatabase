@@ -1,0 +1,35 @@
+{
+ "game": "0022601220",
+ "checked": "2026-12-11T04:41:09.913Z",
+ "box": {
+  "checked": "2026-12-11T04:41:09.472Z",
+  "mode": "recent",
+  "games": [
+   {
+    "game": "2026-12-10 @ MIA",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-12-06 vs ORL",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-12-03 @ CHI",
+    "issues": [],
+    "notes": []
+   }
+  ]
+ },
+ "season": {
+  "checked": "2026-12-11T04:41:09.663Z",
+  "season": "2026-27",
+  "games": 24,
+  "issues": [
+   "2026-12-10 MIA: saved game is stale for Sam Merrill (tpa); the NBA changed it after we saved",
+   "Cavs tpa: site 954, league feed 953",
+   "Sam Merrill tpa: site 87, league feed 86"
+  ]
+ }
+}
