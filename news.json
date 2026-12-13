@@ -259,12 +259,6 @@
    "date": "2026-12-07T03:03:00.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "Thomas Bryant’s Path To a Steadier Cavaliers Role Starts Inside the Arc",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenRqSlByRU8yaXZFazVPdWprc1lTU2FUTXZkb0JVcXh5cFpyRVJpYVd3VkhrZEYxN3RqclNYNFNUUkhmbDhXb3liaFhmODlOUHV2dmRfOFBaX2pmSkdkVXdjdVVYcDJhVmhtYkdEanp0ZEt0ZHBIeEQxMTBhMklKNm1xNC1CZXFjdnRaQkNGLUN5eDlFMjBVUDJGT1RyWWRLS3I1RmZMWFNDeFNSQ281XzlZZkZ2ZmJqbnhEUjVCaw?oc=5",
-   "date": "2026-12-06T20:30:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Cavs, Hezonja, Sellers, Jenkins, Pistons",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
@@ -304,6 +298,12 @@
    "src": "Cavaliers on SI",
    "title": "The Cavaliers May Have Found a Rotation Formula They Need to Stick With",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEl3TFg5Z20zSGJnYTkxWV9WeFRvUzNNWTFUai13RGZMeDNld0owWTBiUC12Sy1pQXVFN0JVc2NkanBGaXNZS3c2V2otLXEyQm9FNllxa09Lenk2dVBteE1TbEZqdHNwMWk5SDA1YXFrdC1kS3dVZUtKY3Rza193bldNRVlmM0R1Q0xCb3dLVDB4ckVkazVEckhlZzJkX2xWcElPSVFIdEFzZFVKanBWZ0FXMjdXYzdBajBqRExyQQ?oc=5",
+   "date": "2026-12-05T08:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cavaliers' Next Four Games Will Test Whether Win Over Bulls Was a Turning Point",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWJZLXlhYlBQcndLVWlFcW1RTmpna0ZoT3ZGOGoyWnBRUTdpai1JVTBBaDVZeDdRTlpmZDVpaGVCOWw0ZlpoaHdJLTF0RTRwdURfSU1KQ01NdG5LRXZLc3V2UDhqbnFOWWMxRzZ1R0Qzc3ZlUjB0WFhSYmphTjhQSFYtcmMzakhuZ3I0V3ZCR3QzM21VajV6WXpzUzJzNTdFVmNubVp3U2dBc2dDaFo4TjU4OXU5cXRlckNjTlI1a2Y0dnFTeXo1WA?oc=5",
    "date": "2026-12-05T08:00:00.000Z"
   }
  ],
@@ -361,6 +361,13 @@
  "videos": [
   {
    "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cavaliers Surrender Another Game DESPITE Donovan Mitchell and Evan Mobley Efforts",
+   "link": "https://www.youtube.com/watch?v=FWV1TO-6tNk",
+   "date": "2026-12-13T18:25:02.000Z",
+   "id": "FWV1TO-6tNk"
+  },
+  {
+   "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers Make BIG Changes And STILL LOSE To Golden State Warriors! | DISASTER!",
    "link": "https://www.youtube.com/watch?v=8OB3gXPvY_U",
    "date": "2026-12-13T12:15:06.000Z",
@@ -379,13 +386,6 @@
    "link": "https://www.youtube.com/watch?v=bAetr0jlStM",
    "date": "2026-12-13T04:10:30.000Z",
    "id": "bAetr0jlStM"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: Cavaliers Surrender Another Game DESPITE Donovan Mitchell and Evan Mobley Efforts",
-   "link": "https://www.youtube.com/watch?v=FWV1TO-6tNk",
-   "date": "2026-12-13T03:57:47.000Z",
-   "id": "FWV1TO-6tNk"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -470,13 +470,6 @@
    "link": "https://www.youtube.com/watch?v=orN-ZlEf6eQ",
    "date": "2026-12-11T12:15:27.000Z",
    "id": "orN-ZlEf6eQ"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Evan Mobley’s Return Is CLOSE! Can He Turn the Cavs Around? 🔴 LIVE",
-   "link": "https://www.youtube.com/watch?v=l16K4aFE2KI",
-   "date": "2026-12-11T07:34:12.000Z",
-   "id": "l16K4aFE2KI"
   },
   {
    "src": "Locked On Cavs",
@@ -624,6 +617,13 @@
    "link": "https://www.youtube.com/watch?v=El8tSlNbd4c",
    "date": "2026-12-08T15:21:06.000Z",
    "id": "El8tSlNbd4c"
+  },
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Are the Cleveland Cavaliers COOKED?",
+   "link": "https://www.youtube.com/watch?v=IUaCaE9Xf8Q",
+   "date": "2026-12-07T20:01:27.000Z",
+   "id": "IUaCaE9Xf8Q"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
