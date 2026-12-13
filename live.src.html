@@ -3386,10 +3386,20 @@ const MOCK_STATLINE={label:'Player card',pick:'player',async draw(x,D,R,id){cons
         const s=Math.min(pw/50,(PH-50)/29.5),CW2=50*s,X0=X+(pw-CW2)/2,Y0=PY+36,Xf=v=>X0+v*s,Yf=v=>Y0+(v+1.5)*s,c3=Math.sqrt(23.75**2-22**2),Hc=29.5*s;
         x.save();x.beginPath();x.rect(X0,Y0,CW2,Hc);x.clip();x.fillStyle='#f7f8f9';x.fillRect(X0,Y0,CW2,Hc);x.strokeStyle='rgba(134,0,56,.28)';x.lineWidth=2;x.strokeRect(Xf(17),Y0,16*s,15.25*s);x.beginPath();x.arc(Xf(25),Yf(13.75),6*s,0,Math.PI);x.stroke();
         x.beginPath();x.moveTo(Xf(3),Y0);x.lineTo(Xf(3),Yf(c3));x.arc(Xf(25),Yf(0),23.75*s,Math.atan2(c3,-22),Math.atan2(c3,22),true);x.lineTo(Xf(47),Y0);x.stroke();x.beginPath();x.arc(Xf(25),Yf(0),.75*s,0,7);x.stroke();
+        /* Dec 12 (Luka): season cards shade the five zones (FG% vs the NBA, the site's padded scale) instead of every shot */if(S.season){const Z=[0,1,2,3,4].map(i=>[0,0]);shp.forEach(q=>{if(q.zi==null||!Z[q.zi])return;Z[q.zi][1]++;if(q.m)Z[q.zi][0]++});
+          const av=i=>LG[ZN[i][0]][0],PZ=i=>i>=3?263:100,mix=(h,t)=>{const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,f=v=>Math.round(255+(v-255)*t);return `rgb(${f(r)},${f(g)},${f(b)})`};
+          const colZ=i=>{const[m,a]=Z[i];if(a<zMin())return '#eceef1';const t=Math.max(-1,Math.min(1,(m-a*av(i))/(a+PZ(i))/.15));if(Math.abs(t)<.2)return '#eceef1';return t>0?mix(ZR,.45+t*.5):mix(ZG,.45-t*.5)};
+          const arc3=()=>{x.beginPath();x.moveTo(Xf(3),Y0);x.lineTo(Xf(3),Yf(c3));x.arc(Xf(25),Yf(0),23.75*s,Math.atan2(c3,-22),Math.atan2(c3,22),true);x.lineTo(Xf(47),Y0);x.closePath()};
+          x.fillStyle=colZ(4);x.fillRect(X0,Y0,CW2,Hc);x.fillStyle=colZ(3);x.fillRect(X0,Y0,3*s,Yf(c3)-Y0);x.fillRect(Xf(47),Y0,3*s,Yf(c3)-Y0);
+          x.save();arc3();x.clip();x.fillStyle=colZ(2);x.fillRect(X0,Y0,CW2,Hc);x.fillStyle=colZ(1);x.beginPath();x.arc(Xf(25),Yf(0),14*s,0,7);x.fill();x.fillStyle=colZ(0);x.beginPath();x.arc(Xf(25),Yf(0),4*s,0,7);x.fill();x.restore();
+          x.strokeStyle='#fff';x.lineWidth=3;arc3();x.stroke();x.strokeStyle='#c9cdd3';x.lineWidth=1.5;arc3();x.stroke();x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.arc(Xf(25),Yf(0),14*s,0,7);x.stroke();x.beginPath();x.arc(Xf(25),Yf(0),4*s,0,7);x.stroke();x.beginPath();x.moveTo(Xf(3),Y0);x.lineTo(Xf(3),Yf(c3));x.moveTo(Xf(47),Y0);x.lineTo(Xf(47),Yf(c3));x.stroke();
+          const lab=(i,cx,cy,sz)=>{const[m,a]=Z[i];if(!a)return;const t=a>=zMin()?Math.abs((m-a*av(i))/(a+PZ(i)))>=.075:false;x.fillStyle=t?'#fff':MK.ink;x.font=`700 ${sz}px "Geist Mono"`;const p1=(m/a*100).toFixed(1).replace(/\.0$/,'')+'%';x.fillText(p1,cx-x.measureText(p1).width/2,cy)};
+          lab(0,Xf(25),Yf(2.6),15);lab(1,Xf(25),Yf(10),17);lab(2,Xf(25),Yf(18),17);lab(4,Xf(25),Yf(26.5),17);x.save();x.font='700 14px "Geist Mono"';{const[m,a]=Z[3];if(a){const p1=(m/a*100).toFixed(1).replace(/\.0$/,'')+'%';x.translate(Xf(1.5),Yf(c3/2));x.rotate(-Math.PI/2);x.fillStyle='#101419';CanvasRenderingContext2D.prototype.fillText.call(x,p1,-x.measureText(p1).width/2,5)/* the auto-contrast wrapper read the rotated text as sitting on dark */}}x.restore();
+          x.restore();x.strokeStyle='#dfe2e6';x.lineWidth=2;x.strokeRect(X0,Y0,CW2,Hc)}else{
         const r0=S.season?4.5:7,pt=q=>[Xf(Math.max(.5,Math.min(49.5,q.x))),Yf(Math.max(-1.2,q.y))];
         shp.filter(q=>!q.m&&q.hasXY!==false&&q.x!=null).forEach(q=>{const [a,b2]=pt(q);x.strokeStyle='#8b929b';x.lineWidth=S.season?2:3;x.beginPath();x.moveTo(a-r0,b2-r0);x.lineTo(a+r0,b2+r0);x.moveTo(a+r0,b2-r0);x.lineTo(a-r0,b2+r0);x.stroke()});
         shp.filter(q=>q.m&&q.hasXY!==false&&q.x!=null).forEach(q=>{const [a,b2]=pt(q);x.fillStyle=q.three?'#d9960f':MK.wine;x.beginPath();x.arc(a,b2,r0+1,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke()});
-        x.restore();x.strokeStyle='#dfe2e6';x.lineWidth=2;x.strokeRect(X0,Y0,CW2,Hc)}
+        x.restore();x.strokeStyle='#dfe2e6';x.lineWidth=2;x.strokeRect(X0,Y0,CW2,Hc)}}
       {const X=c.X+pw+24;mkLbl(x,S.season?'POINTS BY QUARTER':'POINTS BY QUARTER',X,PY+22,24);const qs=S.season?[1,2,3,4]:[...new Set(R.plays.map(p=>p.per))].sort((a2,b2)=>a2-b2),ptsQ=q=>S.season?SSx.runs.reduce((s2,r)=>s2+((r.PQ&&r.PQ[id]&&r.PQ[id][q])||0),0)/n:R.plays.filter(p=>p.per===q&&p.sc&&p.val>0&&p.ids&&p.ids[0]===id).reduce((s2,p)=>s2+p.val,0);
         const vals=qs.map(ptsQ),mx=Math.max(1,...vals),gap=14,bw=(pw-(qs.length-1)*gap)/qs.length,base=PY+PH-40,top=PY+76;x.fillStyle='#dfe2e6';x.fillRect(X,base,pw,2);
         qs.forEach((q,i)=>{const v=vals[i],z=shp.filter(s2=>s2.per===q),zm=z.filter(s2=>s2.m).length,BX=X+i*(bw+gap),hh=(base-top)*v/mx,best=v===mx&&v>0;x.fillStyle=best?MK.wine:'#9aa0a8';x.fillRect(BX,base-hh,bw,hh);
@@ -4204,13 +4214,13 @@ const B_LU2={label:'Lineup card',pick:'lineup',async draw(x,D,R,k){const F=D.foc
     cell(0,0,'PTS',String(B.pts));cell(1,0,'2P',B.p2[0]+'–'+B.p2[1],pc(B.p2));cell(2,0,'3P',B.p3[0]+'–'+B.p3[1],pc(B.p3));cell(3,0,'FT',B.ft[0]+'–'+B.ft[1],pc(B.ft));B.row2.forEach(([lb,v],i)=>cell(i,1,lb,String(v)));
     const zy=Y3+244;BT(x,X0+24,zy-6,PW-48,2,MK.line);BTxt(x,cap,X0+24,zy+20,18,MK.mut);
     ['At the rim','Midrange','3-pointers'].forEach((nm,i)=>{const y=zy+46+i*28,[m,a]=zs[i],[am,aa]=avg[i],f=a?m/a:null,fv=aa?am/aa:null,bt2=f!=null&&fv!=null&&f!==fv?((f>fv)===hiZ):null;
-      x.font='600 17px Archivo';x.fillStyle=MK.ink;x.fillText(nm,X0+24,y);const bx0=X0+128,bw=150;BT(x,bx0,y-12,bw,10,'#e3e6ea');if(f!=null)BT(x,bx0,y-12,bw*f,10,col);if(fv!=null)BT(x,bx0+bw*fv-1,y-16,2,18,MK.ink);
-      x.font='600 15px Archivo';x.fillStyle=MK.mut;const av='avg '+(fv==null?'–':(fv*100).toFixed(1).replace(/\.0$/,'')+'%');x.fillText(av,X0+PW-84-x.measureText(av).width,y);
-      BR(x,f==null?'–':(f*100).toFixed(1).replace(/\.0$/,'')+'%',X0+PW-24,y+2,'800 26px "Saira Condensed"',bt2==null?MK.ink:bt2?LBT:LWS)})};
+      x.font='600 17px Archivo';x.fillStyle=MK.ink;x.fillText(nm,X0+24,y);const bx0=X0+128,bw=PW-128-24-150;BT(x,bx0,y-12,bw,10,'#e3e6ea');if(f!=null)BT(x,bx0,y-12,bw*f,10,col);if(fv!=null)BT(x,bx0+bw*fv-1,y-16,2,18,MK.ink);
+      /* Dec 12 (Luka): FG% then how far above or below the team average, in its own column (no 'avg' number) */BR(x,f==null?'–':(f*100).toFixed(1).replace(/\.0$/,'')+'%',X0+PW-86,y+2,'800 26px "Saira Condensed"',MK.ink);
+      const dv=f!=null&&fv!=null?Math.round((f-fv)*1000)/10:null;BR(x,dv==null?'':(dv>0?'+':dv<0?'−':'±')+Math.abs(dv).toFixed(1),X0+PW-24,y+2,'800 22px "Saira Condensed"',bt2==null||dv===0?MK.mut:bt2?LBT:LWS)})};
   const own=q=>q.t===F&&KS.has(q.on),opp=q=>q.t!==F&&KS.has(q.od);
   side(c.X,MK.wine,'OFFENSE',A.ortg,'ORTG',tone(A.ortg,Z.ortg,true),bx('o',true),'WHERE THEY SHOT',zones(own),MK.wine,zones(q=>q.t===F),true);
   side(c.X+PW+16,MK.gold,'DEFENSE',A.drtg,'DRTG',tone(A.drtg,Z.drtg,false),bx('d',false),'SHOTS ALLOWED',zones(opp),'#5b6470',zones(q=>q.t!==F),false);
-  mkCtx(x,c,'Wine = better than the rest of '+(S.season?'the season':'the game')+' · tick = team average')}};
+  mkCtx(x,c,'Wine = better than the rest of '+(S.season?'the season':'the game')+' · tick and +/− = vs the team average')}};
 
 /* BOX SCORE (season kept, game merged): every stat from the old card, last names, one row per player */
 const B_BOX2={label:'Box score card',async draw(x,D,R){const F=D.focus,T=R.T[F.id],season=!!S.season;
