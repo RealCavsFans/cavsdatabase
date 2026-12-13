@@ -6253,37 +6253,7 @@
   "status": "final",
   "score": "106-116",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Erik Aellig",
-    "4"
-   ],
-   [
-    "Referee",
-    "Jacob Lear",
-    "53"
-   ],
-   [
-    "Umpire",
-    "Fatri Abazi",
-    "6"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    31,
-    26,
-    24,
-    25
-   ],
-   "opp": [
-    23,
-    28,
-    32,
-    33
-   ]
-  },
+  "top": "Donovan Mitchell: 38 pts, 4 reb, 4 ast",
   "out": [
    "Nae'Qwan Tomlin",
    "Craig Porter Jr."
@@ -6460,7 +6430,38 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 38 pts, 4 reb, 4 ast"
+  "qs": {
+   "cle": [
+    31,
+    26,
+    24,
+    25
+   ],
+   "opp": [
+    23,
+    28,
+    32,
+    33
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Erik Aellig",
+    "4"
+   ],
+   [
+    "Referee",
+    "Jacob Lear",
+    "53"
+   ],
+   [
+    "Umpire",
+    "Fatri Abazi",
+    "6"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-15": {
   "url": "https://www.nba.com/game/sas-vs-cle-0022600366/box-score",

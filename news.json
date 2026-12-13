@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Cavs lose third straight despite starting lineup change vs Warriors",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55386/cavs-lose-third-straight-despite-starting-lineup-change-vs-warriors",
+   "date": "2026-12-13T03:31:31.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Cavaliers Start Meleek Thomas Over Peyton Watson Saturday",
    "link": "https://www.hoopsrumors.com/2026/12/cavaliers-start-meleek-thomas-over-peyton-watson-saturday.html",
@@ -155,12 +161,6 @@
    "title": "Cavs at Heat: preview, odds, injury report, TV",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOekYwUW04cXN3NEdUUmpLN1pUTWZlNnEtMk51WGlxMnNsQkF0MnNUWGotMEtuUlBIdDhwUFRwYXQ0LUdkc2NhbUJ0MHNLTDVBWllmbTlVNzRGTWNKbkV2di1JSFRIVHE5dUVJZVZod3Z5SnVEdWxWZXExVHlwWWlNbWdOZGVpTmM0dXA3aTh4dw?oc=5",
    "date": "2026-12-10T10:00:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Multiple stars on injury report for Cavs vs. Heat",
-   "link": "https://www.fearthesword.com/cavs-injury-report/55255/multiple-stars-on-injury-report-for-cavs-vs-heat",
-   "date": "2026-12-10T02:35:13.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -354,18 +354,18 @@
  ],
  "videos": [
   {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Blow YET ANOTHER Double-Digit Lead vs the Warriors",
-   "link": "https://www.youtube.com/watch?v=FWV1TO-6tNk",
-   "date": "2026-12-13T03:57:47.000Z",
-   "id": "FWV1TO-6tNk"
-  },
-  {
    "src": "It's Cavalier Podcast",
    "title": "The Cavs Keep Finding New Ways to Lose…",
    "link": "https://www.youtube.com/watch?v=bAetr0jlStM",
-   "date": "2026-12-13T03:34:23.000Z",
+   "date": "2026-12-13T04:10:30.000Z",
    "id": "bAetr0jlStM"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cavaliers Surrender Another Game DESPITE Donovan Mitchell and Evan Mobley Efforts",
+   "link": "https://www.youtube.com/watch?v=FWV1TO-6tNk",
+   "date": "2026-12-13T03:57:47.000Z",
+   "id": "FWV1TO-6tNk"
   },
   {
    "src": "It's Cavalier Podcast",
