@@ -1,12 +1,6 @@
 {
  "articles": [
   {
-   "src": "Cavaliers on SI",
-   "title": "How Donovan Mitchell Was Let Down by His Cavaliers Teammates in Loss to Warriors",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcWcxd3o1WmpiNmFMQUFsaW1mYVAxbzdzRXVyaWt4aGNjd093LVdCbGdOYm9xanpsNkFrUjg3Nkd2Q0t3eDFUdHRjZUl2UXVMal9rdnRtd3RCVFlOYVUteTVQaGFUdGNRb2g2UGJ1dmVZckFER0RaNmI1cVc3THRtM0RDRzBwV1pwbWFaZjF4UG5xQ19Ra0JGalJWZ1IwUmJDTTFPMXdmakY2U2Q5ZHFROVpWUEYtSVFCa1JSSnI3UGx3a09Md3dBMUktSQ?oc=5",
-   "date": "2026-12-13T18:30:00.000Z"
-  },
-  {
    "src": "The Inside Shot",
    "title": "Game Night Observations: Spinning the Wheel",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RbU1OM19SZlZRSC1TZ2NnT3J5R0VkUnR1N29lRHEyYzFoSmRpak13NDVzSE5US09fVW5VSERGYlM2UzZ2b3Q3dmYyZVp0eHYtQktPeF9JVFVvNmhqdThlZHZMSjRjSnAtaFBHU0lpTnBIYVNaaE1qNQ?oc=5",
@@ -59,6 +53,12 @@
    "title": "Matthew Dellavedova Bobblehead Night Adds Extra Weight to Warriors' Cleveland Return",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdzNGUkNhQzR3QzJpN1E1d1BNTzVMTjNCdm5SSExHbFpfbWhjOV85TGRuOVhGTi1wX1R2QTRGYTB0b05pLUtsc2c5UHBnN1VSeldJOHpnYmsta1AwOXFENGNTWHo3YXpPenp1VHJwSXY1dkVSRzEwLUJwbHh6aEIzd21OZEdkZ084Y0g2Z2FQUXc4bmZLbzNXbWtMOEh2bm9HR01VS05MdkNFRm8zVEJGTE9NX1lBSkV0elA2QV9STXRXUGZxWkJUb0JZSnFxNW8?oc=5",
    "date": "2026-12-12T17:00:02.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "7-Time NBA All-Star Reveals He Nearly Joined Cavaliers Back in 2016",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnBCTWdvSnd5eXgxWmN6Qnc1Tmt0endsd1NkTHFkOHY3amNMWnlEcVNzaDlmREczMkJYeXN5eHpabEdaNy1GVG5hZDJmVTdmQ2I0OFpJNFJaeXd5LXlfbmhHQjYybzFuV2FudEZ2VWpleHZRWjhkeXowdEthb3hGNERFYmpNUkd2dDRpNjFZLWRfb3BBWDJ1al9uZlc1U1RMV3E1RUxKcjk3eVFPeU9kZHVwbC1hMkRDUGc?oc=5",
+   "date": "2026-12-12T14:34:48.000Z"
   },
   {
    "src": "cleveland.com",
@@ -119,12 +119,6 @@
    "title": "Game Night Observations: Cleveland Cavaliers Have Reached DEFCON 1",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zZlc2MjN0YkVhTFZMemw2ZmJFQTA4bjVyQ3pId1lNamxuaTc3YkRrZEh1UGtWTjBtdmtPRGhoUk1lcS1BWXdlOUdCMmpHUVJpdExRT0hYUzd1cDdEUG5pYWYxSFBNM2tQYUdjZTFJSWpJN1lVQzlaVUs1RGl6S28?oc=5",
    "date": "2026-12-11T12:28:29.000Z"
-  },
-  {
-   "src": "cleveland.com",
-   "title": "Do the Cavs need another backcourt breakup? Wine and Gold Talk podcast",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdmxtTWxzNi1weDhJVU9RZDk4Rl9ENnAyMzJUYXJ0bmtxbEtYbllOSldaOHNueGNqaU1VVE10cW5vUjROQzFZSGtEdlNid0plMkdiNzJvbFZBOUJXVE9McTBFLVNYMWxUdGdDZjNWQ3Z6MGJNUGFhcUZ2YXUzY2hYRUhuQWNnd3NrZVRUc3JDVEx3bFN2cHB0Y0JULUh1VGNOdWdOU2JmQmdES2JyQUtfMUtQaw?oc=5",
-   "date": "2026-12-11T08:59:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -227,6 +221,12 @@
    "title": "Injury Notes: JJJ, Markkanen, Knueppel, Mobley, Sixers, Mavs",
    "link": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
    "date": "2026-12-08T21:52:56.000Z"
+  },
+  {
+   "src": "cleveland.com",
+   "title": "The Cavs need Evan Mobley back — but he won’t solve everything",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGxHUUhKR2g0czlHVHdDWjc5VmlQUllzYTExLWRrY09vaHRTM1MzanlZQlV5THpYb1JUQnI1Rkg3UHQ3TnMzb3A3aHlBb1o2YVBmU3NLRkhDV1d0OThQalNfOF9kOUF1d2t6bmRmTG10TW12OUI3UDAtRHFOZ0NCT2NlZUxjeldINzNVZkNraE12UzBDeU5NYmxmNEo2d0FfRmRoZjRB?oc=5",
+   "date": "2026-12-08T20:01:00.000Z"
   },
   {
    "src": "cleveland.com",
