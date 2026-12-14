@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "cleveland.com",
+   "title": "Should the Cavs ‘blow it up?’ What would that even look like? -- Chris Fedor",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblUxTW5rc0hVNmRFR1EydVdRNnc2UnZVZXpnMmJNejN2UXg5TkVhZktlR1pVb2pVQUJJT0ZsYnVOUHhJWkNzUWhGSVRHMnk0MnZuaWFsZjlrVHFTTE56bTQxdUZzZm9YX0puMThuWG5RNlAySlAzeVkxYU9BbHMyLXhwb3o1eTVzMFVwTk1DWDg4RnA3bFRuVmlUT2lhV0cycUlRVmUyRllhVUw0X1RFZU5HZw?oc=5",
+   "date": "2026-12-14T15:08:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
    "title": "The Cavs have spent years building a culture players want to join. Now, one player could ‘drain’ the life out of Cleveland",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNDdycjM1WEh4RGFFaWwtcFpWX2MzMERKVHg4cXFHOTRCVk1KTmhHb2Y2c183ZWxzTkhWUDdIaXZwdkpZYXNBOXlud3F6Q1JWTGhBZXJSRll1Y3VuejlKZ2dvcUdQYV8zUkZTTEhoNTBibkE4Tks4RlM0UDJLRHVrb2dUMU9EWGNfMEthTzJEX1ZneTNFeFpFUTV3ZlhVRDdRSjFzZGw0OEFKal9Id0FTaV9ucDd1cUtIU0Vobzl0OHNfaERScDFCcVRkZElMelpDaXJUSUNQckJtVGcwRzdjOHVHWkVuMXBua3dHY2lsYkVSS2ln?oc=5",
    "date": "2026-12-14T13:15:00.000Z"
@@ -277,12 +283,6 @@
    "date": "2026-12-07T10:10:00.000Z"
   },
   {
-   "src": "cleveland.com",
-   "title": "Cavs’ familiar problems return in 118-105 loss to Orlando Magic",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTDRBNTFnakdVRElnOW80VmhJdUlpT0FBUmxVRXdFV2NWOGhra1U3ckVjZkFuQjhNVl8wNGpWZWNhT2RoWDgtWjdPNk1EUzROQVp1Q3lIV1pvSHhaMUdKc21kbnpoSnhFZWNJSF9WbWJ6UVRhWW50X2RCTFVRc3BkZkdseHNDdVd4TVRsbndScXhhTzFab05HbzdmNGdlNkJJdkRNZjcxZ0FGQQ?oc=5",
-   "date": "2026-12-07T03:03:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Cavs, Hezonja, Sellers, Jenkins, Pistons",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
@@ -352,6 +352,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Have the Cleveland Cavaliers officially hit ROCK BOTTOM after losing to the Golden State Warriors?",
+   "link": "https://www.youtube.com/watch?v=ByNWneNdjdc",
+   "date": "2026-12-14T16:28:51.000Z",
+   "id": "ByNWneNdjdc"
+  },
   {
    "src": "Locked On Cavs - Hit",
    "title": "NBA Insider Reporting of Cavs Trades without Mitchell or Harden is Delusional!#cavs #nba",
