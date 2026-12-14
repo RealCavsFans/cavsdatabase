@@ -1,11 +1,11 @@
 {
  "season": "2026-27",
- "checked": "2026-12-13T20:05:16.210Z",
+ "checked": "2026-12-14T02:12:59.910Z",
  "tally": {
-  "games": 363,
-  "clean": 355,
+  "games": 367,
+  "clean": 358,
   "nba": 0,
-  "ours": 6,
+  "ours": 7,
   "poss": 2,
   "espn": 1
  },
@@ -56,6 +56,14 @@
    "poss": [
     "PHX: 89 possessions vs NBA's 95",
     "MIN: 90 possessions vs NBA's 98"
+   ]
+  },
+  "0022600351": {
+   "d": "20261213",
+   "m": "DET@IND",
+   "ours": [
+    "A. Thompson (DET): pm -16/-15 (NBA/ours)",
+    "R. Holland II (DET): pm -9/-10 (NBA/ours)"
    ]
   },
   "0022601205": {
