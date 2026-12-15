@@ -1,13 +1,13 @@
 {
  "season": "2026-27",
- "checked": "2026-12-14T22:58:33.818Z",
+ "checked": "2026-12-15T05:21:19.563Z",
  "tally": {
-  "games": 369,
-  "clean": 360,
+  "games": 379,
+  "clean": 371,
   "nba": 0,
   "ours": 7,
   "poss": 2,
-  "espn": 1
+  "espn": 0
  },
  "how": "nba = the NBA box score does not add up on its own; ours = our play-by-play build differs from the NBA box score; poss = possession count off from the NBA markers; espn = the NBA and ESPN box scores disagree (Cavs games)",
  "games": {
@@ -31,16 +31,6 @@
     "J. Smith Jr. (HOU): pm 15/14 (NBA/ours)",
     "A. Sengun (HOU): pm 17/16 (NBA/ours)",
     "S. Adams (HOU): pm -5/-4 (NBA/ours)"
-   ]
-  },
-  "0022600344": {
-   "d": "20261212",
-   "m": "GSW@CLE",
-   "espn": [
-    "S. Merrill: FG 2-8/2-7, 3PT 0-5/0-4 (NBA/ESPN)",
-    "P. Watson: FG 3-7/3-8, 3PT 0-4/0-5 (NBA/ESPN)",
-    "C. Bassey: reb 8/7 (NBA/ESPN)",
-    "D. Melton: reb 2/3 (NBA/ESPN)"
    ]
   },
   "0022600345": {
