@@ -6465,7 +6465,24 @@
  },
  "2026-12-15": {
   "url": "https://www.nba.com/game/sas-vs-cle-0022600366/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Sean Wright",
+    "4"
+   ],
+   [
+    "Referee",
+    "Jacyn Goble",
+    "68"
+   ],
+   [
+    "Umpire",
+    "Tyler Ricks",
+    "95"
+   ]
+  ]
  },
  "2026-12-16": {
   "url": "https://www.nba.com/game/cle-vs-orl-0022600372/box-score",
