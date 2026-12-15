@@ -44,7 +44,7 @@ addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(!r||!r.st
 /* Nov 4: wine text is unreadable on the dark page; Nov 23 (Luka): it goes to a brighter red (not pink), like light mode's wine; gold stays for links and small details */@media (prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.sbc-ab.c,.sbc-ls tr.cle td.w,.sbc-b button,.gp2-nav,.gp2-cur .c){color:#D6335A!important}}:root[data-theme=dark] :is(.sbc-ab.c,.sbc-ls tr.cle td.w,.sbc-b button,.gp2-nav,.gp2-cur .c){color:#D6335A!important}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 0.9375rem/1.45 var(--sans)}/* Dec 13 (Luka): the strip above the header (iPhone status bar, pull-down) shows wine, not the dark page */html{background:linear-gradient(#860038 50%,var(--bg) 50%)}body::before{content:'';position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:#860038;z-index:60;pointer-events:none}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 0.9375rem/1.45 var(--sans)}/* Dec 15 (Luka): Safari colors the strip above the page from the page's base color: make that wine (the body keeps the dark page), and a wine band sits above the header for pull-down */html{background-color:#860038}body{min-height:100vh}header.sh{position:relative}header.sh::before{content:'';position:absolute;left:0;right:0;bottom:100%;height:200px;background:#860038;pointer-events:none}
 a{color:var(--wt)}
 button{font-family:inherit}
 .top{background:var(--ink);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -907,7 +907,7 @@ html.rfx #view *,html.rfx #view *::before,html.rfx #view *::after,html.rfx #sb *
 
 .pp-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-4px 0 10px}.pp-row .pp-pos{margin:0;max-width:none;width:auto;flex:none}.pp-row .pp-pos button{white-space:nowrap;padding-left:16px;padding-right:16px}.pp-hint{font:500 .75rem var(--sans);color:var(--muted)}
 
-.scnba{display:block;font:500 .5625rem var(--mono);color:var(--muted);margin-top:2px}td.ptgd{color:var(--pmp);font-weight:700}td.ptbd{color:var(--pmn);font-weight:700}td.ptgd .scnba,td.ptbd .scnba{color:var(--muted);font-weight:500}
+.scnba{display:block;font:500 .5625rem var(--mono);color:var(--muted);margin-top:2px}html body td .scnba{font-size:.5rem!important;letter-spacing:0}/* Dec 15 (Luka): NBA averages smaller (a later rule kept them big) */td.ptgd{color:var(--pmp);font-weight:700}td.ptbd{color:var(--pmn);font-weight:700}td.ptgd .scnba,td.ptbd .scnba{color:var(--muted);font-weight:500}
 
 .tsm-r .v .l2{text-align:right}
 
@@ -2868,7 +2868,7 @@ function scoutCard(D,X,team){
   /* lineups */
   c.appendChild(el('h3',null,'Their most used lineups'+sTag));
   const lu=Object.values(SEA?SEA.L5:X.L5).filter(l=>l.sec>=120).map(l=>{let po=poss(l.o),pd=poss(l.d);return {names:l.names.join(', '),sec:l.sec,g:l.g,pm:l.pf-l.pa,net:po>=1&&pd>=1?l.pf/po*100-l.pa/pd*100:null}});
-  c.appendChild(dtable('sc_l',[{h:'Lineup',k:'names'},{h:'GAMES',k:'g'},{h:'MIN',k:'sec',f:r=>fmtMin(r.sec)},{h:'+/-',k:'pm',f:r=>sgn(r.pm),cls:r=>pmCls(r.pm)},{h:'NET RTG',k:'net',f:r=>r.net==null?'–':sgd(r.net),cls:r=>r.net==null?'':pmCls(r.net)}],lu.slice(0,10),{def:'sec',minW:520}));
+  c.appendChild(dtable('sc_l',[{h:'Lineup',k:'names'},{h:'GAMES',k:'g'},{h:'MIN',k:'sec',f:r=>fmtMin(r.sec)},{h:'+/-',k:'pm',f:r=>sgn(r.pm),cls:r=>pmCls(r.pm)},{h:'NET RTG',k:'net',f:r=>r.net==null?'–':sgd(r.net),cls:r=>r.net==null?'':pmCls(r.net)}],lu.sort((a,b)=>b.sec-a.sec).slice(0,5)/* Dec 15 (Luka): the top 5 by minutes */,{def:'sec',minW:520}));
   /* where they shoot */
   c.appendChild(el('h3',null,'Where they shoot'));
   /* toggles: their shots or what they allow; last 5 games or the season (Oct 31) */
