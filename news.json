@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Cavaliers on SI",
+   "title": "Kenny Atkinson Hints That Cavaliers Rotation is Wide Open",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2xXT0R5QUZTXzhfdGJVS3lSeU1UTHdFRnZFN0VCUVVDRjZCWGYwQjRfY19XQ0Z4QzhmOERwYm50TDlMZHJpOThLdEZFZC1kdHVEUUZzX3ZMQ3ZZRVBDaWxZUUtNVDZqV2VMOTd1VVRQUVNoLW9zQlFHXy1RU2hmZ1YxQWI0TFBONnFWNThySFI3YUNOQk4zd0F6TWs1NFVOanI3Z0VTZHpvSjk4?oc=5",
+   "date": "2026-12-14T21:30:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Former NBA Coach of the Year reportedly ‘interested’ in Cavs job",
    "link": "https://www.fearthesword.com/cavs-news/55427/former-nba-coach-of-the-year-reportedly-interested-in-cavs-job",
@@ -11,6 +17,12 @@
    "title": "Cavs reportedly blame James Harden for negative vibe shift: ‘This era ended in February’",
    "link": "https://www.fearthesword.com/cavs-news/55424/cavs-reportedly-blame-james-harden-for-negative-vibe-shift-this-era-ended-in-february",
    "date": "2026-12-14T19:05:39.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "This Cavaliers Bench Player’s Hustle Offers a Bright Spot in Loss to Warriors",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWZjU1RWeW1pT1Q2U2RPenpTRnpkcFFDRndtNEc2enBLWEFJRzJKOGEyZFN2eWZZbF9MM200NDhLbEY1ak9TU0cyaExKQ1ZTZzAyeWhtZHhjc19wVDRCTFRJOE43MkVHQTFzNndmTkJiYXFxQ0p0NzV3aGk4SjZVTnhibk1FX2FmRnAxaFZKMUd6a1NCeWFrT05lYWxTdjVfcV9RUVd4aUFrZllfZHNYZE03Q19iZmZpNklsZ0R4TmE2SjdNTFVv?oc=5",
+   "date": "2026-12-14T19:00:01.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -299,21 +311,16 @@
    "title": "3 Numbers That Tell Story of First Meeting of Season Between Cavs and Magic",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWS04dUVYUm9IX09DdVdnNFMtQ05RODQ0RG1Ha2xKSHhzT0FMZXFaaXJIUUtLa1VTVm14ZV9oMTMtMlJXRE1CblFoX2xpYWpXVFEtRWRoQ00zT09BOTN0TW9oR204MWx0NW54RGRidlBlMGgweXk3bTNiUE9KR2dGQktPY2Y5N2tBel9HU1RDTW82Ul9vbG5sX3pOYlBueERwdkF3MkxoYnlDdUQxSGRhUlUwM25RX0pkN01HRno0QUxaMjJL?oc=5",
    "date": "2026-12-06T14:21:29.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Ranking Cleveland’s Biggest Midseason Questions From Most to Least Urgent",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdU83THZlWUhRNFEyUFBQbkRqTTdnZnZlSEM3WGl6ZzZPb2d2LXVibjd1cjV3T0VOMWFWdmVwYlhPQTFVSHhxYV85b09CaW5fc2E4M3dlamstU0JTVU1xNEZJdnlsRjFNb3h4YjF5cTZOdC1mU2FwaVVnMVY1MVFYZGRlZVNrMklhbGNkZXdqZmlLcWwxUFhTbE9EbVNHV1BfOEVCWjN0eXM1YWlaM3djM1ZZRC1aZklDaUJsNkdld0laQQ?oc=5",
-   "date": "2026-12-05T08:00:00.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "The Cavaliers May Have Found a Rotation Formula They Need to Stick With",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEl3TFg5Z20zSGJnYTkxWV9WeFRvUzNNWTFUai13RGZMeDNld0owWTBiUC12Sy1pQXVFN0JVc2NkanBGaXNZS3c2V2otLXEyQm9FNllxa09Lenk2dVBteE1TbEZqdHNwMWk5SDA1YXFrdC1kS3dVZUtKY3Rza193bldNRVlmM0R1Q0xCb3dLVDB4ckVkazVEckhlZzJkX2xWcElPSVFIdEFzZFVKanBWZ0FXMjdXYzdBajBqRExyQQ?oc=5",
-   "date": "2026-12-05T08:00:00.000Z"
   }
  ],
  "podcasts": [
+  {
+   "src": "Wine and Gold Talk",
+   "title": "Have the Cavs fallen victim to the James Harden experience, and are they stuck with him?",
+   "link": "https://pdst.fm/e/traffic.megaphone.fm/ADLM6809303621.mp3",
+   "date": "2026-12-15T09:00:00.000Z",
+   "dur": "40 min"
+  },
   {
    "src": "Fear The Fro",
    "title": "Harden: The Hit Piece",
