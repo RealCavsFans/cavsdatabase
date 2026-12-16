@@ -252,7 +252,16 @@
    "at": "2026-12-14T08:46:04.516Z",
    "second": true,
    "players": 21
+  },
+  "0022600366": {
+   "v": 2,
+   "et": "2026-12-15",
+   "opp": "SA",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612150CLE.html",
+   "at": "2026-12-16T19:06:30.730Z",
+   "players": 20
   }
  },
- "checked": "2026-12-14T08:46:04.516Z"
+ "checked": "2026-12-16T19:06:30.730Z"
 }
