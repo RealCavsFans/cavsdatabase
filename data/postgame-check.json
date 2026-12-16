@@ -1,10 +1,15 @@
 {
- "game": "0022600344",
- "checked": "2026-12-13T06:11:03.565Z",
+ "game": "0022600366",
+ "checked": "2026-12-16T05:41:09.336Z",
  "box": {
-  "checked": "2026-12-13T06:11:03.325Z",
+  "checked": "2026-12-16T05:41:08.994Z",
   "mode": "recent",
   "games": [
+   {
+    "game": "2026-12-15 vs SA",
+    "issues": [],
+    "notes": []
+   },
    {
     "game": "2026-12-12 vs GS",
     "issues": [],
@@ -14,18 +19,13 @@
     "game": "2026-12-10 @ MIA",
     "issues": [],
     "notes": []
-   },
-   {
-    "game": "2026-12-06 vs ORL",
-    "issues": [],
-    "notes": []
    }
   ]
  },
  "season": {
-  "checked": "2026-12-13T06:11:03.448Z",
+  "checked": "2026-12-16T05:41:09.179Z",
   "season": "2026-27",
-  "games": 25,
+  "games": 26,
   "issues": []
  }
 }
