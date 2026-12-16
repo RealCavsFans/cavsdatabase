@@ -385,10 +385,24 @@
  ],
  "videos": [
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Wemby Overwhelms in 4th, Spurs Beat Cavs",
+   "link": "https://www.youtube.com/watch?v=RnlTe9rMboY",
+   "date": "2026-12-16T04:01:41.000Z",
+   "id": "RnlTe9rMboY"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers Drop Game to Spurs But Show Reasons for HOPE",
+   "link": "https://www.youtube.com/watch?v=MLlXz_v3ZqI",
+   "date": "2026-12-16T03:57:20.000Z",
+   "id": "MLlXz_v3ZqI"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Spurs",
    "link": "https://www.youtube.com/watch?v=7gqOgTii36o",
-   "date": "2026-12-16T03:13:16.000Z",
+   "date": "2026-12-16T03:55:04.000Z",
    "id": "7gqOgTii36o"
   },
   {
@@ -397,13 +411,6 @@
    "link": "https://www.youtube.com/watch?v=o6YuLkO1khI",
    "date": "2026-12-15T23:05:19.000Z",
    "id": "o6YuLkO1khI"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Face Off with Wemby and the San Antonio Spurs",
-   "link": "https://www.youtube.com/watch?v=MLlXz_v3ZqI",
-   "date": "2026-12-15T23:00:19.000Z",
-   "id": "MLlXz_v3ZqI"
   },
   {
    "src": "It's Cavalier Podcast",
