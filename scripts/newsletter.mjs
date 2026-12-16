@@ -289,13 +289,14 @@ function renderSports(x) {
   s.push(K(x.preseason ? 'Last game · preseason' : 'Last game' + (x.hasRec ? ` · ${x.w}–${x.l}` : ''), ['Box score', esc(x.boxLink)]));
   s.push(B(`${coffeeBox(x, P, cell)}${x.qs ? lineScore(x, P) : ''}
 ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine};padding-bottom:2px">THE POUR</div>${x.notes.map(([l, t, sm]) => li(esc(t).split(' · ').map(z => z.length < 34 ? `<span style="white-space:nowrap">${z}</span>` : z).join(' · ') + (sm ? `<div style="font:11px ${F.sans};color:${P.muted};padding-top:2px">${esc(sm)}</div>` : ''), { left: esc(l.toUpperCase()), lw: 88, sm: 1 })).join('')}</div>` : x.tn ? `<div style="font:14px/1.5 ${F.serif};color:${P.fg2};margin-top:10px">${esc(x.tn)} led the Cavs with ${esc(x.tl || '')}.</div>` : ''}${x.sotn ? `<div style="font:12.5px/1.5 ${F.sans};color:${P.fg2};margin-top:6px"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">STAT OF THE NIGHT</b>&nbsp; ${x.sotn[1]} ${esc(x.sotn[2])} from <a href="${SITE}/players/${pslug(x.sotn[0])}" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:2px solid #F2B231">${esc(x.sotn[0].split(' ').slice(-1)[0])}</a>, ${esc(x.sotn[3])} above his average</div>` : ''}`));
+  if (x.shot) s.push(B(`<div style="padding:10px 0 2px;font:12.5px/1.55 ${F.sans};color:${P.fg2}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.wine};font-weight:700;text-decoration:none">${esc(nm)}</a>`) : t; })()}</div>`));
   /* email can't play video (Gmail and Outlook strip players), so this is built to look like one: the video's own frame plus a player bar; a tap opens it on YouTube */
   if (x.hl && x.hl.id) s.push(`<tr><td style="padding:12px 14px 0"><a href="${esc(x.hl.link)}" style="text-decoration:none"><img src="https://i.ytimg.com/vi/${esc(x.hl.id)}/hq720.jpg" width="572" alt="Play the full game highlights" style="display:block;width:100%;height:auto;border:0">${T(`<tr><td bgcolor="#101419" style="background:#101419;padding:10px 12px;font:800 13px ${F.sans};letter-spacing:.5px;color:#FFFFFF"><span style="display:inline-block;background:#C8102E;color:#FFFFFF;padding:3px 9px;margin-right:8px">&#9654;</span>PLAY HIGHLIGHTS</td><td bgcolor="#101419" align="right" style="background:#101419;padding:10px 12px;font:12px ${F.sans};color:#B9B2A8;white-space:nowrap">${x.hl.src === 'Cavs' ? 'Cavs' : 'NBA'} on YouTube</td></tr>`)}</a></td></tr>`);
   if (x.hl || x.recap) s.push(B(`${x.hl && !x.hl.id ? li(a(x.hl.link, '&#9654;&nbsp; Full game highlights'), { meta: x.hl.nba ? 'NBA.com' : 'NBA · YouTube' }) : ''}${x.recap ? li(a(x.recap.link, esc(x.recap.title)), { meta: 'RealCavsFans recap' }) : ''}`));
   /* Dec 4 (Luka): espresso shot in the house style (sans text, wine kicker, dotted rules, name in wine), not a cream serif card */
   /* Dec 11 (Luka): no top rule right under the recap line, which already ends in one (two rules stacked) */
   /* Dec 11 (Luka): a small one-line note, like the injury line, not a callout block */
-  if (x.shot) s.push(B(`<div style="padding:${x.recap ? '2px' : '8px'} 0 4px;font:12.5px/1.55 ${F.sans};color:${P.fg2}"><b style="font:800 10px ${F.sans};letter-spacing:1.4px;color:${P.wine}">ESPRESSO SHOT</b>&nbsp; ${(() => { let t = esc(x.shot); const nm = (x.names || []).find(n => t.includes(esc(n))); return nm ? t.replace(esc(nm), `<a href="${SITE}/players/${pslug(nm)}#ch-his" style="color:${P.wine};font-weight:700;text-decoration:none">${esc(nm)}</a>`) : t; })()}</div>`));
+  /* Dec 16 (Luka): the espresso shot now sits under The Pour (after swing stats), above the highlights video */
   if (x.nx) {
     const n = x.nx;
     s.push(K(n.tonight ? 'Tonight' : 'Up next', ['Preview', `${SITE}/games/${n.slug}`]), B(`<div style="font:800 26px/1 ${F.cond};color:${P.ink}"><span style="color:${P.wine}">CLE</span> ${n.home ? 'vs' : 'at'} ${n.o}</div><div style="font:12.5px ${F.sans};color:${P.muted};margin:4px 0 4px">${esc(short(n.date))} · ${esc(n.tip)} PM ET${n.tv ? ' · ' + esc(n.tv) : ''} · ${esc(n.radio)}</div>`));
@@ -421,7 +422,7 @@ function milestone() {
   const near = { PTS: 100, REB: 30, AST: 30, GP: 1 };
   const fmt = n => n.toLocaleString('en-US');
   const ordn = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
-  const hits = [], watch = [];
+  const hits = [], watch = [], cavR = {};
   for (const [n, b] of Object.entries(MS.players)) {
     const Z = { GP: 0, PTS: 0, REB: 0, AST: 0 }, a1 = now[n] || Z, a0 = was[n] || Z;
     const played = (now[n]?.GP || 0) > (was[n]?.GP || 0);
@@ -431,15 +432,19 @@ function milestone() {
       const st = steps[k](c1); if (st && played && Math.floor(c1 / st) > Math.floor(c0 / st)) hits.push([3, `${n} reached ${fmt(Math.floor(c1 / st) * st)} career ${W[k]} last night.`]);
       const st2 = steps[k](c1 + near[k]), nx = st2 ? (Math.floor(c1 / st2) + 1) * st2 : Infinity;
       if (isFinite(nx) && nx - c1 <= near[k] && nx > c1) if (!usedMs.has(`w|${n}|${k}|${nx}`)) watch.push([nx - c1, `w|${n}|${k}|${nx}`, `Milestone watch: ${n} is ${fmt(nx - c1)} ${nx - c1 === 1 ? W[k].replace(/s$/, '') : W[k]} from ${fmt(nx)} for his career.`]);
+      /* Dec 16 (Luka): Cavs round numbers too (Allen's 6,000 points and 4,000 rebounds on Nov 29 never ran) */
+      const v1 = b.cavs[k] + a1[k], v0 = b.cavs[k] + a0[k];
+      { const cst = { PTS: v => v >= 5000 ? 1000 : 0, REB: v => v >= 3000 ? 1000 : 0, AST: v => v >= 1000 ? 500 : 0, GP: v => v >= 300 ? 100 : 0 }[k](v1);
+        if (cst && played && Math.floor(v1 / cst) > Math.floor(v0 / cst)) (cavR[n] = cavR[n] || []).push(`${fmt(Math.floor(v1 / cst) * cst)} ${k === 'GP' ? 'games' : W[k]}`); }
       // Cavs all-time lists (top 10)
       const L = MS.franchise[k]; if (!L) continue;
-      const v1 = b.cavs[k] + a1[k], v0 = b.cavs[k] + a0[k];
       const others = L.filter(([m]) => m !== n);
       const rk = v => 1 + others.filter(([, x]) => x > v).length;
       if (played && rk(v1) < rk(v0) && rk(v1) <= 10) { const passed = others.filter(([, x]) => x <= v1 && x > v0).reverse().map(([m]) => m); const lst = passed.length > 1 ? passed.slice(0, -1).join(', ') + ' and ' + passed[passed.length - 1] : passed[0]; hits.push([2, `${n} passed ${lst} for ${ordn(rk(v1))} on the Cavs' all-time ${LIST[k]} list.`]); }
       else { const ahead = others.filter(([, x]) => x > v1).pop(); if (ahead && rk(v1) <= 11 && ahead[1] - v1 + 1 <= near[k]) if (!usedMs.has(`w|${n}|${k}|${ahead[0]}`)) watch.push([ahead[1] - v1 + 1, `w|${n}|${k}|${ahead[0]}`, `Milestone watch: ${n} is ${fmt(ahead[1] - v1 + 1)} ${W[k]} from passing ${ahead[0]} for ${ordn(rk(v1) - 1)} on the Cavs' all-time ${LIST[k]} list.`]); }
     }
   }
+  for (const [n, L] of Object.entries(cavR)) hits.push([L.length > 1 ? 2.5 : 1.5, `${n} reached ${L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0]} with the Cavs last night.`]);
   if (hits.length) { const h = hits.sort((x, y) => y[0] - x[0])[0]; msKey = 'h|' + h[1]; return h[1]; }
   if (!watch.length) return '';
   const w = watch.sort((x, y) => x[0] - y[0])[0]; msKey = w[1]; return w[2];
@@ -504,7 +509,7 @@ const darkify = h => {
 const html = darkify(build(D, g, score, b.top || '', ourBox, { issueDay: today, boxRows: arcRows && arcRows.length ? arcRows : b.box, rcf, news, trivia: tq, since, sinceTs, qs: b.qs, milestone: milestone(), sotn, usedOtd: Object.values(sent).map(v => v.otd).filter(Boolean).slice(-60), test: !(LIVE && MODE !== 'test'), preseason }));
 const [cs, os] = score.split('-').map(Number);
 const topBit = (() => { const t = arcRows && arcRows.length ? arcRows.slice().sort((x, y) => y[2] - x[2])[0] : null; if (t) return t[0].split(' ').filter(w => !/^(Jr\.?|Sr\.?|II|III|IV)$/.test(w)).slice(-1)[0] + ' ' + t[2]; return b.top ? b.top.split(':')[0].split(' ').slice(-1)[0] + ' ' + (b.top.match(/(\d+) pts/) || [])[1] : ''; })();
-const msBit = (() => { const m = (milestone() || '').match(/^(?!Milestone watch)(\S+ )?(\S+) (reached [\d,]+ career \w+|passed .+? for \d+\w+ on the Cavs' all-time \w+)/); return m ? `${m[2]} ${m[3].replace(/^reached/, 'hits').replace(/ on the Cavs' all-time (\w+)/, ' in Cavs $1').replace(/^passed .+? for/, 'moves to')}` : ''; })();
+const msBit = (() => { const m = (milestone() || '').match(/^(?!Milestone watch)(\S+ )?(\S+) (reached [\d,]+ career \w+|reached [\d,]+ \w+(?: and [\d,]+ \w+)? with the Cavs|passed .+? for \d+\w+ on the Cavs' all-time \w+)/); return m ? `${m[2]} ${m[3].replace(/^reached/, 'hits').replace(/ with the Cavs$/, ' as a Cav').replace(/ on the Cavs' all-time (\w+)/, ' in Cavs $1').replace(/^passed .+? for/, 'moves to')}` : ''; })();
 /* subject is just the score so it fits on one line in phone mail apps; the top scorer is already in the preview text (Oct 30) */
 /* winner first, then the Cavs' record after the game, e.g. "Hawks 114, Cavs 111 (3–3)" (Oct 30) */
 const recS = (() => { const r = (D.SEASON.results || '').replace(/[^WL]/g, ''); if (!r.length || preseason) return ''; const w = (r.match(/W/g) || []).length; return ` (${w}\u2013${r.length - w})`; })();
