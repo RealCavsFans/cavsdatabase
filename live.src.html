@@ -4835,13 +4835,13 @@ function vShots(v,D,R){
   const ps=el('select');ps.setAttribute('aria-label','Player');const o0=el('option',null,'Whole team');o0.value='all';ps.appendChild(o0);
   const cnt={};R.shots.filter(s=>s.t===t.id&&s.id&&D.P[s.id]).forEach(s=>cnt[s.id]=(cnt[s.id]||0)+1);
   Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).forEach(id=>{const o=el('option',null,D.P[id].name+' · '+cnt[id]+' FGA');o.value=id;if(S.f.shPl===id)o.selected=true;ps.appendChild(o)});
-  /* Nov 5 (Luka): opponents' shots can be filtered by which Cav was on the floor */if(t.id!==D.focus.id){const oc={};R.shots.filter(s=>s.t===t.id&&s.od).forEach(s=>s.od.split(',').forEach(id=>{if(id)oc[id]=(oc[id]||0)+1}));const ids=Object.keys(oc).filter(id=>D.P[id]).sort((a,b)=>oc[b]-oc[a]);
-    if(ids.length){const og=document.createElement('optgroup');og.label=(D.focus.abbr==='CLE'?'Cavs':D.focus.abbr)+' on the floor';ids.forEach(id=>{const o=el('option',null,D.P[id].name+' on · '+oc[id]+' FGA');o.value='on:'+id;if(S.f.shPl==='on:'+id)o.selected=true;og.appendChild(o)});ps.appendChild(og)}}
+  /* Nov 5 (Luka): opponents' shots can be filtered by which Cav was on the floor. Dec 15 (Luka): on AND off, and for the Cavs' own shots too (live games know who was on for every shot) */{const fk=t.id===D.focus.id?'on':'od';const TS=R.shots.filter(s=>s.t===t.id),hasF=TS.some(s=>s[fk]);if(hasF){const oc={};TS.filter(s=>s[fk]).forEach(s=>s[fk].split(',').forEach(id=>{if(id)oc[id]=(oc[id]||0)+1}));const ids=Object.keys(oc).filter(id=>D.P[id]).sort((a,b)=>oc[b]-oc[a]);const cv=D.focus.abbr==='CLE'?'Cavs':D.focus.abbr;
+    if(ids.length){[['on',cv+' on the floor',' on'],['off',cv+' off the floor',' off']].forEach(([k,lab,suf])=>{const og=document.createElement('optgroup');og.label=lab;ids.forEach(id=>{const n=k==='on'?oc[id]:TS.filter(s=>s[fk]&&!s[fk].split(',').includes(id)).length;if(!n)return;const o=el('option',null,D.P[id].name+suf+' · '+n+' FGA');o.value=k+':'+id;if(S.f.shPl===k+':'+id)o.selected=true;og.appendChild(o)});if(og.children.length)ps.appendChild(og)})}}}
   ps.onchange=()=>{S.f.shPl=ps.value;renderView()};fl.appendChild(ps);
   const ts=el('select');ts.setAttribute('aria-label','Shot type');const t0=el('option',null,'All shot types');t0.value='all';ts.appendChild(t0);PT.forEach(([k,l],i)=>{const o=el('option',null,l);o.value=String(i);if(S.f.shType===String(i))o.selected=true;ts.appendChild(o)});ts.onchange=()=>{S.f.shType=ts.value;renderView()};fl.appendChild(ts);
   [['bars','Zones'],['zones','Court'],['dots','Every shot']].forEach(([k,l])=>{const b=el('button',null,l);b.type='button';b.setAttribute('aria-pressed',S.f.shView===k);b.onclick=()=>{S.f.shView=k;renderView()};fl.appendChild(b)});
   fl.classList.add('shfl');c.appendChild(fl);
-  const onPl=String(S.f.shPl).startsWith('on:')?S.f.shPl.slice(3):null;const all=R.shots.filter(s=>s.t===t.id&&(S.f.shPl==='all'||(onPl?(s.od||'').split(',').includes(onPl):s.id===S.f.shPl)));
+  const onPl=String(S.f.shPl).startsWith('on:')?S.f.shPl.slice(3):String(S.f.shPl).startsWith('off:')?S.f.shPl.slice(4):null,isOff=String(S.f.shPl).startsWith('off:'),fk=t.id===D.focus.id?'on':'od';const all=R.shots.filter(s=>s.t===t.id&&(S.f.shPl==='all'||(onPl?(s[fk]?s[fk].split(',').includes(onPl)!==isOff:false):s.id===S.f.shPl)));
   const sh=all.filter(s=>S.f.shType==='all'||String(s.pt)===S.f.shType);
   /* baseline: the player's own season zones, else his team's (this season once it starts; replays use 2025–26) */
   const CB=curBase(),SL=seasonLab(CB),minF=CB===BASE?150:30;
@@ -4852,7 +4852,7 @@ function vShots(v,D,R){
   const xy=sh.filter(q=>q.hasXY);
   const Z=ZN.map(()=>[0,0]);xy.forEach(q=>{Z[q.zi][1]++;if(q.m)Z[q.zi][0]++});withCorners(Z,xy);
   const g=el('div','grid2'+(S.f.shView==='dots'?' dots':''));const left=el('div','zchart');
-  const who=S.f.shPl==='all'?t.abbr:onPl?t.abbr+' with '+(D.P[onPl]?D.P[onPl].last||D.P[onPl].name:'')+' on':D.P[S.f.shPl].name;const typeLab=S.f.shType==='all'?'':' · '+PT[+S.f.shType][1].toLowerCase();
+  const who=S.f.shPl==='all'?t.abbr:onPl?t.abbr+' with '+(D.P[onPl]?D.P[onPl].last||D.P[onPl].name:'')+(isOff?' off':' on'):D.P[S.f.shPl].name;const typeLab=S.f.shType==='all'?'':' · '+PT[+S.f.shType][1].toLowerCase();
   if(S.f.shView==='bars'){left.appendChild(zoneBars(D,R,t,sh,BZ,baseLab));/* Nov 14 (Luka): the share image always shows the court */{const zc=t.id!==D.focus.id?ZOPP:t.c;left.__court=zoneCourt(Z,xy.length,who+' shooting by zone',BZ,zc)+zLegend(zc,baseLab,'')}}
   else if(S.f.shView==='zones'){const zc=t.id!==D.focus.id?ZOPP:t.c;left.innerHTML=zoneCourt(Z,xy.length,who+' shooting by zone',BZ,zc);left.insertAdjacentHTML('beforeend',zLegend(zc,baseLab,'Numbers: makes-attempts and FG%.'))}
   else{left.innerHTML=dotCourt(xy,t.c);left.insertAdjacentHTML('beforeend',`<div class="leg"><span><i style="background:${t.c};border-radius:50%"></i>Made</span><span>✕ Missed</span><span>${sh.filter(q=>q.m).length}-${sh.length} FG${esc(typeLab)}</span></div>`)}
