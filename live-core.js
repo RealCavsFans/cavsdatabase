@@ -110,7 +110,7 @@ function deriveCore(D,plays,F){
       curPer=p.per;last=pstart(p.per);tid.forEach(t=>{on[t]=new Set(startFive[p.per][t]||[]);on[t].forEach(id=>{B[id].played=true;join(id,last)});src[t]='';ps[t]={t:last,how:'init',pts:0,first:null,inF:false,on:'',od:''}});newSeg()}
     clutchNow=p.per>=4&&(p.per>4||p.t>=2580)&&Math.abs(mgNow)<=5;gtC[pi]=isGT(p.per,p.t,mgNow);gtNow=GTM!=null?pi>=GTM:gtC[pi];if(F==='nogt'){const lt=Math.max(...tid.map(x=>ps[x]&&ps[x].how!=='init'?ps[x].t:-1));scNow=p.per<=3&&lt>=pstart(p.per)+plen(p.per)-2}else scNow=false;
     addTime(p.t);
-    const inF=inFx(p.per);/* each player's own box score inside his 2-man and 5-man units (pb) */const pbA=(id,k,v,ONx)=>{if(!inF||!id||!D.P[id])return;const t=teamOf(id);if(!T[t])return;lu(t,(ONx||on)[t],o=>{if(o.ids.length!==2&&o.ids.length!==5)return;const q=(o.pb=o.pb||{})[id]=(o.pb[id]||{});q[k]=(q[k]||0)+v})};const ty=p.type,a=p.ids[0],b=p.ids[1];
+    const inF=inFx(p.per);/* each player's own box score inside his 2-man and 5-man units (pb) */const pbA=(id,k,v,ONx)=>{if(!inF||!id||!D.P[id])return;const t=teamOf(id);if(!T[t])return;lu(t,(ONx||on)[t],o=>{if(o.ids.length!==2&&o.ids.length!==5)return;const q=(o.pb=o.pb||{})[id]=(o.pb[id]||{});q[k]=(q[k]||0)+v});/* Dec 15 (Luka): and the opponents' own numbers while each unit was on (po) */lu(opp(t),(ONx||on)[opp(t)],o=>{if(o.ids.length!==2&&o.ids.length!==5)return;const q=(o.po=o.po||{})[id]=(o.po[id]||{});q[k]=(q[k]||0)+v})};const ty=p.type,a=p.ids[0],b=p.ids[1];
     if(D.wp[p.id]!=null)wpS.push([p.t,D.wp[p.id],p]);
     if(/Timeout/.test(ty)&&!/Official/.test(ty)&&T[p.team])to[p.team]++;
     if(ty==='Challenge'&&T[p.team])ch[p.team].used++;if(/Challenge \((Overturned|Successful)/i.test(ty)&&T[p.team])ch[p.team].won++;
