@@ -1,16 +1,10 @@
 {
  "articles": [
   {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Spurs game thread",
-   "link": "https://www.fearthesword.com/cavs-game-previews/55419/cavs-vs-spurs-game-thread",
-   "date": "2026-12-16T01:00:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Two additional Cavaliers are now eligible to be traded",
-   "link": "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson",
-   "date": "2026-12-16T00:19:41.000Z"
+   "src": "Hoops Rumors",
+   "title": "Siegel's Latest: Jones, Missi, Nets, Kyrie, Strus, Lopez, Lakers",
+   "link": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
+   "date": "2026-12-16T02:12:19.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -59,12 +53,6 @@
    "title": "Cavs reportedly blame James Harden for negative vibe shift: ‘This era ended in February’",
    "link": "https://www.fearthesword.com/cavs-news/55424/cavs-reportedly-blame-james-harden-for-negative-vibe-shift-this-era-ended-in-february",
    "date": "2026-12-14T19:05:39.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "This Cavaliers Bench Player’s Hustle Offers a Bright Spot in Loss to Warriors",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWZjU1RWeW1pT1Q2U2RPenpTRnpkcFFDRndtNEc2enBLWEFJRzJKOGEyZFN2eWZZbF9MM200NDhLbEY1ak9TU0cyaExKQ1ZTZzAyeWhtZHhjc19wVDRCTFRJOE43MkVHQTFzNndmTkJiYXFxQ0p0NzV3aGk4SjZVTnhibk1FX2FmRnAxaFZKMUd6a1NCeWFrT05lYWxTdjVfcV9RUVd4aUFrZllfZHNYZE03Q19iZmZpNklsZ0R4TmE2SjdNTFVv?oc=5",
-   "date": "2026-12-14T19:00:01.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -181,6 +169,12 @@
    "date": "2026-12-12T01:00:00.000Z"
   },
   {
+   "src": "Fear The Sword",
+   "title": "Flailing Cavs could see ‘major changes’ coming",
+   "link": "https://www.fearthesword.com/cavs-rumors/55371/flailing-cavs-could-see-major-changes-coming",
+   "date": "2026-12-11T22:14:16.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "Cavaliers' 50-Point Loss to Heat Shows Kenny Atkinson Might Not be the Problem",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXJ3dDZPaGRfMVZibFRXV0R4TTY3VXQzLUJ4akdKbHRJOUF3RUlPTmpMQmM1MjlaYUNtV2thczZxdEV1UHRacjhfZDhTNlpPdE90UXREaGtkUHREXzhfc2lCeHowR0Q1VndrLWJCeG5qUmRZNHhHN1pkMWkzdmRNTVhKSTVqc1lFNGdUTlNRWUhTbF94SWpXVjhHa2VtaklYNFNOZmF6M3A2YlpjOEhWSGJoeHRxZGRoUlBHUnQzMWxmSm9tbFBv?oc=5",
@@ -191,6 +185,12 @@
    "title": "Pelicans’ Reported Interest In Jarrett Allen Presents Cavaliers With Complicated Choice",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUE5QW5Ca0JjYXFaaGZhSkFzSzBreDVmUE5sTjRVdGJIa0tHY252cE1VSnZXbGwycC01anVnT0FfS0c0Y0VIc2x4SzRKVm1pa1hZeHpRWVBLSXZTUXlPWTFGZWtidjBqZ3pZZ3hTSVlKZnFMdXplRWw5S0dlNi1BY2xPOUhQNXpyZFl3eGF1ZldTZHpvZ2cxWUw4ZXVldFhQQWc1Z0o0R2c0VEY1c0lJMk9wR1ZCMjhIcTB5NjU5bWNpZWNWdjVaWWdSUWNxd3ZjT3FN?oc=5",
    "date": "2026-12-11T18:43:33.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "James Harden is fed up with Cavs lack of effort",
+   "link": "https://www.fearthesword.com/cavs-news/55325/cavs-james-harden-cleveland-cavaliers-miami-heat-kenny-atkinson",
+   "date": "2026-12-11T16:00:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -305,6 +305,12 @@
    "title": "Cleveland Cavaliers Stock Report: 3 Players Rising and 3 Falling",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE5zSndSOU5sOVZBNi0zQzg1MG9sQXhLQkJ2R2xleFNGR0RLelltNVhXQWdyMDAtdEFuZEM2d2dSY0ZsRE5rekFITzdmOEZZOEZGNkpPcC1jbDVZck45UDlKR2d1Q21FVVF5Yi1OZmJ5cVpBTFllalM0MHRIVjJ1UVVEYWNGOTh0WlRfb0ktcktRVFNIcXU4aEtFY25JMkZfWl9zV1hjNXh5a2tQZTE1LXdWMkw?oc=5",
    "date": "2026-12-07T15:00:03.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Cleveland Charge Land Former Mavericks Sharpshooter in Three-Team Trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDUyRGtRUGtHODhNNlcxeVp4VFkzbFYwUEszNXpvZjltNmdVa2QyVEg0VEdTbGxOT1BlbDhMbm5idzBZb0toeU5wV1V4Ynl0MzRBVzhhb2VhT19OSTNLZU81LV9JX3BtRGhSRFRzd3ZVcE1MZ2FfbDRQbUx2cXhiajRmcndYcFFnRGhfNld5ZWNmMkplOE9sMzJQVjY5OGFab3N0OHhHREt3aHNteWlBS1VqbENyZE85RlBvQTNlUQ?oc=5",
+   "date": "2026-12-07T08:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
