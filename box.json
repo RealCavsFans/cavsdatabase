@@ -6468,37 +6468,7 @@
   "status": "final",
   "score": "113-117",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Sean Wright",
-    "4"
-   ],
-   [
-    "Referee",
-    "Jacyn Goble",
-    "68"
-   ],
-   [
-    "Umpire",
-    "Tyler Ricks",
-    "95"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    34,
-    25,
-    28,
-    26
-   ],
-   "opp": [
-    34,
-    31,
-    24,
-    28
-   ]
-  },
+  "top": "Donovan Mitchell: 23 pts, 6 reb, 7 ast",
   "out": [
    "Nae'Qwan Tomlin"
   ],
@@ -6674,7 +6644,38 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 23 pts, 6 reb, 7 ast"
+  "qs": {
+   "cle": [
+    34,
+    25,
+    28,
+    26
+   ],
+   "opp": [
+    34,
+    31,
+    24,
+    28
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Sean Wright",
+    "4"
+   ],
+   [
+    "Referee",
+    "Jacyn Goble",
+    "68"
+   ],
+   [
+    "Umpire",
+    "Tyler Ricks",
+    "95"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-16": {
   "url": "https://www.nba.com/game/cle-vs-orl-0022600372/box-score",
