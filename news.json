@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Cavs at Magic game thread",
+   "link": "https://www.fearthesword.com/cavs-game-previews/55541/cavs-at-magic-game-thread",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Okorie, Boucek, Zubac, Wilson, Cavs Slump",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-okorie-boucek-zubac-wilson-cavs-slump.html",
@@ -89,12 +95,6 @@
    "title": "Cavs Rumors: Thomas, Watson, Thibodeau, Allen, More",
    "link": "https://www.hoopsrumors.com/2026/12/cavs-rumors-thomas-watson-thibodeau-allen-more.html",
    "date": "2026-12-15T19:09:50.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Spurs: Preview, how to watch, odds, and injury report",
-   "link": "https://www.fearthesword.com/cavs-injury-report/55430/cavs-vs-spurs-preview-how-to-watch-odds-and-injury-report",
-   "date": "2026-12-15T15:00:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -393,6 +393,13 @@
  "videos": [
   {
    "src": "It's Cavalier Podcast",
+   "title": "Mario Hezonja is getting the short end of the stick right now #cavs #cavaliers #clevelandcavaliers",
+   "link": "https://www.youtube.com/watch?v=DUCUtmZ5FTc",
+   "date": "2026-12-17T00:45:00.000Z",
+   "id": "DUCUtmZ5FTc"
+  },
+  {
+   "src": "It's Cavalier Podcast",
    "title": "Some Collin Sexton Highlights #cavs #clevelandcavaliers #cavs",
    "link": "https://www.youtube.com/watch?v=SVUxvNIwKu0",
    "date": "2026-12-16T23:03:59.000Z",
@@ -642,13 +649,6 @@
    "link": "https://www.youtube.com/watch?v=5IQUyK0kjjo",
    "date": "2026-12-13T04:40:37.000Z",
    "id": "5IQUyK0kjjo"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Cavs Keep Finding New Ways to Lose: Blow 13-Point Lead in 116-106 Defeat to Warriors",
-   "link": "https://www.youtube.com/watch?v=bAetr0jlStM",
-   "date": "2026-12-13T04:10:30.000Z",
-   "id": "bAetr0jlStM"
   },
   {
    "src": "Locked On Cavs",
