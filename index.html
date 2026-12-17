@@ -1749,7 +1749,7 @@ const SCHEDULE=[
 /* TV by game date (Sports Media Watch). Missing = not yet announced. */
 const TV={'2026-10-22':'ESPN','2026-10-29':'NBA TV'};
 /* One letter per game played, in schedule order: W or L. Optional score per date in SCORES. */
-const SEASON={results:'LWWWLWLLWLLWLWWLWLLLLWLLLLW',eastRank:'10th',centralRank:'3rd',cup:'2–2'};
+const SEASON={results:'LWWWLWLLWLLWLWWLWLLLLWLLLLW',eastRank:'10th',centralRank:'4th',cup:'2–2'};
 /* team stats for the schedule's game preview: abbr -> [W, L, points, points allowed, off rating, def rating, pace, 3P%] (Basketball Reference).
    TSTATS = this season (daily update); TSTATS_PREV = 2025-26 final, used until both teams have played 5 games. Nov 16 (Luka): its off rating, def rating and pace are our own count of every 2025-26 game's NBA play-by-play (the same count as this season and NBA.com), not Basketball Reference's estimate, which ran about 1–2 points high. */
 const TSTATS={"BOS":[19,8,112.6,103.2,115.9,106.3,96.7,37.2,9.6],"DET":[15,11,110.6,106.8,113.1,109.5,96.9,36.4,3.6],"PHI":[18,9,111.3,112.3,112.6,114.0,98.7,33.8,-1.4],"NYK":[15,12,109.5,106.5,114.1,111.3,95.5,36.4,2.8],"OKC":[14,12,113.2,110.3,114.7,111.9,98.6,35.4,2.8],"SAS":[23,5,116.8,106.5,117.7,107.1,98.6,34.1,10.6],"MIN":[20,8,116.0,107.7,115.4,107.2,100.2,38.9,8.2],"MIA":[17,9,118.5,116.3,117.1,115.2,100.7,35.7,2.0],"GSW":[14,12,113.2,113.6,114.0,114.7,98.4,36.6,-0.6],"LAL":[20,6,117.3,111.9,117.8,112.4,99.2,35.9,5.3],"ATL":[15,10,114.1,112.2,112.1,110.4,101.3,33.5,1.8],"ORL":[13,12,109.4,109.6,113.6,113.2,96.2,37.0,0.4],"MIL":[5,23,110.0,120.7,109.7,120.5,100.2,36.0,-10.7],"WAS":[9,18,109.1,115.9,109.9,117.1,98.4,34.1,-7.2],"CHA":[8,17,103.0,108.5,108.6,114.2,94.5,33.0,-5.7],"BKN":[9,17,111.2,116.7,113.2,118.8,97.4,37.1,-5.5],"CHI":[11,15,115.1,119.0,113.2,117.0,100.9,34.8,-3.8],"TOR":[10,16,111.9,111.7,115.1,114.6,97.0,34.1,0.5],"UTA":[7,21,110.0,116.4,108.6,115.2,100.5,35.1,-6.6],"MEM":[19,9,116.2,108.9,117.8,110.5,98.2,37.2,7.2],"IND":[11,15,113.9,113.8,113.4,113.0,100.5,35.1,0.4],"NOP":[8,20,114.3,119.8,111.7,117.0,100.5,34.0,-5.3],"DAL":[15,10,113.4,111.9,114.3,113.0,99.1,33.6,1.4],"HOU":[20,7,118.0,109.7,121.4,112.6,97.3,36.9,8.8],"PHX":[12,14,112.9,114.4,116.0,117.1,96.7,36.3,-1.1],"POR":[15,11,113.8,110.9,114.0,110.8,100.0,34.4,3.1],"SAC":[3,22,106.1,118.4,106.4,118.2,99.9,34.0,-11.8],"LAC":[5,20,108.4,115.0,108.7,115.6,98.8,37.0,-6.8],"CLE":[11,16,115.4,117.7,115.5,117.8,99.5,35.9,-2.2],"DEN":[14,10,115.5,115.9,115.8,116.2,98.9,34.7,-0.4]};
@@ -2036,7 +2036,7 @@ requestAnimationFrame(()=>{document.getElementById('fill').style.width=pct(TEAM_
  const h=document.querySelector('#apt thead th.cav');if(h)h.insertAdjacentHTML('beforeend','<span class="apt-cav">Cavs</span>')}
 
 /* injuries — status: Out | Doubtful | Questionable | Probable | Game-time decision */
-const INJ_UPDATED='Dec 15';
+const INJ_UPDATED='Dec 16';
 const INJURIES=[["Nae'Qwan Tomlin",'PF','Low back stress reaction','Out']];
 /* injury lists: Out first, then Doubtful, Questionable, Probable, game-time decisions */
 /* Nov 1: the league's own injury report for the next Cavs game (pdata/injury-report.json, read hourly on game days by
