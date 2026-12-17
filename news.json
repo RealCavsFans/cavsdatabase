@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Cavaliers snap losing streak with 130-112 win over Magic",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55558/cavaliers-snap-losing-streak-with-130-112-win-over-the-magic",
+   "date": "2026-12-17T02:40:37.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs at Magic game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55541/cavs-at-magic-game-thread",
    "date": "2026-12-17T00:00:00.000Z"
@@ -95,12 +101,6 @@
    "title": "Cavs vs. Spurs game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55419/cavs-vs-spurs-game-thread",
    "date": "2026-12-16T01:00:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Two additional Cavaliers are now eligible to be traded",
-   "link": "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson",
-   "date": "2026-12-16T00:19:41.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -392,10 +392,17 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers End Their Four-Game Losing Streak vs the Orlando Magic",
+   "link": "https://www.youtube.com/watch?v=GV3p8XRNZag",
+   "date": "2026-12-17T02:58:54.000Z",
+   "id": "GV3p8XRNZag"
+  },
+  {
    "src": "It's Cavalier Podcast",
-   "title": "REACTION: Cavs vs. Magic",
+   "title": "Cavs DOMINATE Magic! Is Cleveland Finally Turning a Corner? | LIVE Postgame Reaction",
    "link": "https://www.youtube.com/watch?v=H4o-nHTdgjk",
-   "date": "2026-12-17T01:52:54.000Z",
+   "date": "2026-12-17T02:33:57.000Z",
    "id": "H4o-nHTdgjk"
   },
   {
@@ -425,13 +432,6 @@
    "link": "https://www.youtube.com/watch?v=RnlTe9rMboY",
    "date": "2026-12-16T18:58:09.000Z",
    "id": "RnlTe9rMboY"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Head to Orlando to Face the Magic",
-   "link": "https://www.youtube.com/watch?v=GV3p8XRNZag",
-   "date": "2026-12-16T18:52:04.000Z",
-   "id": "GV3p8XRNZag"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -680,6 +680,20 @@
   }
  ],
  "highlights": [
+  {
+   "src": "Cavs",
+   "title": "Cavs at Magic | Game Highlights | 12.16.2026",
+   "link": "https://www.youtube.com/watch?v=lkqIex5ZZ0w",
+   "date": "2026-12-17T02:56:48.000Z",
+   "id": "lkqIex5ZZ0w"
+  },
+  {
+   "src": "NBA",
+   "title": "CAVALIERS at MAGIC | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "link": "https://www.youtube.com/watch?v=4UguZeBTmZ0",
+   "date": "2026-12-17T02:43:59.000Z",
+   "id": "4UguZeBTmZ0"
+  },
   {
    "src": "NBA",
    "title": "SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 2026",
