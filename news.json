@@ -393,6 +393,13 @@
  "videos": [
   {
    "src": "It's Cavalier Podcast",
+   "title": "REACTION: Cavs vs. Magic",
+   "link": "https://www.youtube.com/watch?v=H4o-nHTdgjk",
+   "date": "2026-12-17T01:52:54.000Z",
+   "id": "H4o-nHTdgjk"
+  },
+  {
+   "src": "It's Cavalier Podcast",
    "title": "Mario Hezonja is getting the short end of the stick right now #cavs #cavaliers #clevelandcavaliers",
    "link": "https://www.youtube.com/watch?v=DUCUtmZ5FTc",
    "date": "2026-12-17T00:45:00.000Z",
@@ -623,13 +630,6 @@
    "id": "L8-KZi0np3o"
   },
   {
-   "src": "It's Cavalier Podcast",
-   "title": "Max Strus LOVES Watching the Cavs Lose? His Comments Explained",
-   "link": "https://www.youtube.com/watch?v=i8XwnrV9G4Y",
-   "date": "2026-12-13T19:47:24.000Z",
-   "id": "i8XwnrV9G4Y"
-  },
-  {
    "src": "Locked On Cavs",
    "title": "CAVS POSTCAST: Cavaliers Surrender Another Game DESPITE Donovan Mitchell and Evan Mobley Efforts",
    "link": "https://www.youtube.com/watch?v=FWV1TO-6tNk",
@@ -707,13 +707,6 @@
    "link": "https://www.youtube.com/watch?v=w-ahUKaLZW0",
    "date": "2026-12-11T03:08:14.000Z",
    "id": "w-ahUKaLZW0"
-  },
-  {
-   "src": "NBA",
-   "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
-   "link": "https://www.youtube.com/watch?v=Ap_XjK9DX3A",
-   "date": "2026-12-07T01:59:03.000Z",
-   "id": "Ap_XjK9DX3A"
   }
  ]
 }
