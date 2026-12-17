@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs. Magic — Evan Mobley impresses in much-needed win",
+   "link": "https://www.fearthesword.com/cavs-analysis/55570/player-grades-cavs-vs-magic-evan-mobley-cleveland-cavaliers-james-harden-donovan-mitchell",
+   "date": "2026-12-17T03:19:43.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavaliers snap losing streak with 130-112 win over Magic",
    "link": "https://www.fearthesword.com/cavs-scores-results/55558/cavaliers-snap-losing-streak-with-130-112-win-over-the-magic",
    "date": "2026-12-17T02:40:37.000Z"
@@ -95,12 +101,6 @@
    "title": "Siegel's Latest: Jones, Missi, Nets, Kyrie, Strus, Lopez, Lakers",
    "link": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
    "date": "2026-12-16T02:12:19.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Spurs game thread",
-   "link": "https://www.fearthesword.com/cavs-game-previews/55419/cavs-vs-spurs-game-thread",
-   "date": "2026-12-16T01:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -392,18 +392,18 @@
  ],
  "videos": [
   {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers End Their Four-Game Losing Streak vs the Orlando Magic",
-   "link": "https://www.youtube.com/watch?v=GV3p8XRNZag",
-   "date": "2026-12-17T02:58:54.000Z",
-   "id": "GV3p8XRNZag"
-  },
-  {
    "src": "It's Cavalier Podcast",
    "title": "Cavs DOMINATE Magic! Is Cleveland Finally Turning a Corner? | LIVE Postgame Reaction",
    "link": "https://www.youtube.com/watch?v=H4o-nHTdgjk",
-   "date": "2026-12-17T02:33:57.000Z",
+   "date": "2026-12-17T03:13:29.000Z",
    "id": "H4o-nHTdgjk"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers DOMINATE Orlando Magic as Donovan Mitchell and Evan Mobley SHINE",
+   "link": "https://www.youtube.com/watch?v=GV3p8XRNZag",
+   "date": "2026-12-17T02:58:54.000Z",
+   "id": "GV3p8XRNZag"
   },
   {
    "src": "It's Cavalier Podcast",

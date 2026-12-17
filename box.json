@@ -6682,37 +6682,7 @@
   "status": "final",
   "score": "130-112",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Sean Wright",
-    "4"
-   ],
-   [
-    "Referee",
-    "Jacyn Goble",
-    "68"
-   ],
-   [
-    "Umpire",
-    "Tyler Ricks",
-    "95"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    32,
-    31,
-    39,
-    28
-   ],
-   "opp": [
-    20,
-    25,
-    28,
-    39
-   ]
-  },
+  "top": "James Harden: 26 pts, 4 reb, 7 ast",
   "out": [
    "Nae'Qwan Tomlin"
   ],
@@ -6939,7 +6909,38 @@
     "0"
    ]
   ],
-  "top": "James Harden: 26 pts, 4 reb, 7 ast"
+  "qs": {
+   "cle": [
+    32,
+    31,
+    39,
+    28
+   ],
+   "opp": [
+    20,
+    25,
+    28,
+    39
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Sean Wright",
+    "4"
+   ],
+   [
+    "Referee",
+    "Jacyn Goble",
+    "68"
+   ],
+   [
+    "Umpire",
+    "Tyler Ricks",
+    "95"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-18": {
   "url": "https://www.nba.com/game/cle-vs-det-0022600389/box-score",
