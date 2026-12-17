@@ -283,12 +283,6 @@
    "date": "2026-12-11T20:00:00.000Z"
   },
   {
-   "src": "Cavaliers on SI",
-   "title": "At Second Glance: 3 Numbers That Tell Story of Cavs' Nightmare Blowout Against Heat",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2NVQWxKNkxpNmk2R3Q4Y0dnbkpaVHNNd0VrS0tUR1RhTWZob1lKd2xmdXV3NDZxMEtkeW1HcHFTSFc5UFhmUlFIVVo5MWJ5bjNNWG1TOGtSYS1fdmM3ckZaSGN5eHlHc2oyV3NVUG5HMnp5NDYzbllZZVFWZ0cwVWxiUHRiakdZNE1PWFd2TFpaNmVwUE9YdVJ2cUtFc2N6UHl5OUZGM19Jc01FM05uRFY5dE1JNUFta0ZteHQxc3ZMRkpsd3A2VndoNGQ?oc=5",
-   "date": "2026-12-11T14:30:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Atkinson: 'Everything Is On The Table' As Cavs Seek Turnaround",
    "link": "https://www.hoopsrumors.com/2026/12/atkinson-everything-is-on-the-table-as-cavs-seek-turnaround.html",
@@ -323,6 +317,12 @@
    "title": "Injury Notes: JJJ, Markkanen, Knueppel, Mobley, Sixers, Mavs",
    "link": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
    "date": "2026-12-08T21:52:56.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Can Mario Hezonja’s Post Scoring Give Cavaliers a Dependable Bench Option?",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeloySFJ4M2FVN1R4UzRPRERRNVU2aWozNlZXSVluS0dsc0tyZ3drUHRkNWdsWnNGaXlVbWVkMEtPZjJFVUtFNlJoNnBXQkNFRU43cGFocXA3QnRlRjd3anh6ZXJHa1U1bjdTNXM5dWl4ODYxNHY1R3A3SDRwTm5fWW8zZjY3YWlTNDJSVk1TakpabnpVR1kzejZmdi1TZ2pySjRlM3lrUDFhYUVyWElzYk1KakNQb0J0MVhCNnB0MjZsdw?oc=5",
+   "date": "2026-12-08T08:00:00.000Z"
   },
   {
    "src": "Hoops Rumors",
@@ -390,6 +390,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "James Harden led the way vs Orlando. #cavs #cavaliers #clevelandcavaliers",
+   "link": "https://www.youtube.com/watch?v=iMTDK0FDmJo",
+   "date": "2026-12-17T15:05:48.000Z",
+   "id": "iMTDK0FDmJo"
+  },
   {
    "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers FINALLY Win! | Defense DESTROYS Orlando Magic! | Turning Point?",
@@ -592,13 +599,6 @@
    "link": "https://www.youtube.com/watch?v=xixTIf8MZSs",
    "date": "2026-12-14T20:05:22.000Z",
    "id": "xixTIf8MZSs"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Troubling James Harden Report Raises Bigger Questions About the Cavs",
-   "link": "https://www.youtube.com/watch?v=FUIBD6HVrKM",
-   "date": "2026-12-14T17:06:07.000Z",
-   "id": "FUIBD6HVrKM"
   },
   {
    "src": "Locked On Cavs - Hit",
