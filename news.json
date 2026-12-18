@@ -392,6 +392,13 @@
  ],
  "videos": [
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs End Skid, Beat Magic",
+   "link": "https://www.youtube.com/watch?v=Qb8X3RUd5Yo",
+   "date": "2026-12-18T19:00:14.000Z",
+   "id": "Qb8X3RUd5Yo"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "Is Donovan Mitchell Overpaid?",
    "link": "https://www.youtube.com/watch?v=rga-SrM-CkE",
@@ -418,13 +425,6 @@
    "link": "https://www.youtube.com/watch?v=YhhZs2yK4ak",
    "date": "2026-12-18T12:15:09.000Z",
    "id": "YhhZs2yK4ak"
-  },
-  {
-   "src": "The Chase Down Podcast",
-   "title": "Chase Down Podcast Live, presented by LECOM: Cavs End Skid, Beat Magic",
-   "link": "https://www.youtube.com/watch?v=Qb8X3RUd5Yo",
-   "date": "2026-12-18T03:19:41.000Z",
-   "id": "Qb8X3RUd5Yo"
   },
   {
    "src": "It's Cavalier Podcast",
