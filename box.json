@@ -6944,7 +6944,24 @@
  },
  "2026-12-18": {
   "url": "https://www.nba.com/game/cle-vs-det-0022600389/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Mitchell Ervin",
+    "27"
+   ],
+   [
+    "Referee",
+    "Kevin Cutler",
+    "34"
+   ],
+   [
+    "Umpire",
+    "Dannica Baroody",
+    "89"
+   ]
+  ]
  },
  "2026-12-20": {
   "url": "https://www.nba.com/game/uta-vs-cle-0022600403/box-score",
