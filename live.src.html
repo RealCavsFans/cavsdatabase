@@ -4505,8 +4505,8 @@ function pgCard(D,R,id){const p=D.P[id],b=R.B[id];if(!p||!b)return null;const t=
   const hd=el('div','pgc-h');const img=hsUrl(D,id);const av=el('div','pgc-av');if(img){const im=el('img');im.src=img;im.alt='';im.onerror=()=>{im.remove();av.textContent=initials(p.name)};av.appendChild(im)}else av.textContent=initials(p.name);
   const nmw=el('div');nmw.append(el('small',null,t.abbr+(p.starter?' · STARTER':' · OFF THE BENCH')),el('b',null,p.name));hd.append(av,nmw);
   const x=el('button','pgc-x','×');x.type='button';x.setAttribute('aria-label','Close');x.onclick=()=>{S.f.pgc=null;renderView()};hd.appendChild(x);w.appendChild(hd);
-  /* game line with previous / next game */
-  {const gl=el('div','pgc-g');const se=S.src||CUR_SEASON,L=(ARCH[se]||[]).slice().sort((a,b2)=>a.date<b2.date?-1:1),i=L.findIndex(g=>g.id===S.ev);
+  /* game line with previous / next game. Dec 18 (Luka): left off on the live game itself; it shows on replays and past games */
+  if(S.replay){const gl=el('div','pgc-g');const se=S.src||CUR_SEASON,L=(ARCH[se]||[]).slice().sort((a,b2)=>a.date<b2.date?-1:1),i=L.findIndex(g=>g.id===S.ev);
     const go=g=>{const v=se==='2025-26'?'r'+g.id:'a'+se+':'+g.id;choose(v,true).then(()=>{S.tab='players';S.f.plTeam=D.focus.id;S.f.pgc=id;renderNav(S.R);renderView()})};
     const arr=(lab,g,aria)=>{const a=el('button','pgc-ar',lab);a.type='button';a.setAttribute('aria-label',aria);if(g)a.onclick=()=>go(g);else a.disabled=true;return a};
     const dd=new Date(D.date);const fs=t.ha==='home'?R.hs:R.as,os=t.ha==='home'?R.as:R.hs;const fin=S.state==='post';const mid=el('div','pgc-gm');
