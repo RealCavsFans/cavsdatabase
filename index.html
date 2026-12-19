@@ -4736,7 +4736,7 @@ const socialLinks=n=>{const S=SOCIAL[n];if(!S)return null;const w=el('span','soc
 /* depth chart + card stacks (roster tabs). Order: placeholder until a source is chosen. */
 const DEPTH_ON=true;
 const DEPTH_PICK=/preview=(depth|stack)/.test(location.search)?'depth':null;
-const DEPTH=[['PG',['James Harden','Craig Porter Jr.'],null],['SG',['Donovan Mitchell','Jaylon Tyson','Tyrese Proctor'],null],['SF',['Sam Merrill','Meleek Thomas','Peyton Watson'],'Zack Austin'],['PF',['Evan Mobley','Mario Hezonja',"Nae'Qwan Tomlin"],'Norchad Omier'],['C',['Jarrett Allen','Thomas Bryant','Khalifa Diop'],'Ernest Udeh Jr.']];
+const DEPTH=[/* Dec 19 (Luka): Thomas backup PG, Watson up at SF, Omier 2nd and Hezonja 3rd at PF, Tomlin back to SF 3rd */['PG',['James Harden','Meleek Thomas','Craig Porter Jr.'],null],['SG',['Donovan Mitchell','Jaylon Tyson','Tyrese Proctor'],null],['SF',['Sam Merrill','Peyton Watson',"Nae'Qwan Tomlin"],'Zack Austin'],['PF',['Evan Mobley','Norchad Omier','Mario Hezonja'],null],['C',['Jarrett Allen','Thomas Bryant','Khalifa Diop'],'Ernest Udeh Jr.']];
 const DEPTH_TIERS=[/* Dec 18 (Luka): Merrill starts, Thomas to the bench, Proctor to depth */['Starters','The opening five',['James Harden','Donovan Mitchell','Sam Merrill','Evan Mobley','Jarrett Allen']],['Rotation','Nightly minutes off the bench',['Meleek Thomas','Peyton Watson','Jaylon Tyson']],['Depth','Spot minutes, matchups, injuries',['Tyrese Proctor','Mario Hezonja','Thomas Bryant',"Nae'Qwan Tomlin",'Craig Porter Jr.','Norchad Omier']],['Developmental','Young players and two-ways; time with the Charge',['Khalifa Diop','Zack Austin','Ernest Udeh Jr.']]];
 const DND_ON=true;
 function buildDepth(){
