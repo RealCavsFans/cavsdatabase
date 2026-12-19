@@ -6947,37 +6947,7 @@
   "status": "final",
   "score": "109-118",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Mitchell Ervin",
-    "27"
-   ],
-   [
-    "Referee",
-    "Kevin Cutler",
-    "34"
-   ],
-   [
-    "Umpire",
-    "Dannica Baroody",
-    "89"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    26,
-    27,
-    27,
-    29
-   ],
-   "opp": [
-    33,
-    27,
-    30,
-    28
-   ]
-  },
+  "top": "Donovan Mitchell: 26 pts, 3 reb, 3 ast",
   "out": [
    "Nae'Qwan Tomlin"
   ],
@@ -7136,7 +7106,37 @@
     "2"
    ]
   ],
-  "top": "Donovan Mitchell: 26 pts, 3 reb, 3 ast",
+  "qs": {
+   "cle": [
+    26,
+    27,
+    27,
+    29
+   ],
+   "opp": [
+    33,
+    27,
+    30,
+    28
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Mitchell Ervin",
+    "27"
+   ],
+   [
+    "Referee",
+    "Kevin Cutler",
+    "34"
+   ],
+   [
+    "Umpire",
+    "Dannica Baroody",
+    "89"
+   ]
+  ],
   "boxSrc": "NBA"
  },
  "2026-12-20": {
