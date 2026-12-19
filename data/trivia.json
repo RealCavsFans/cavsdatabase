@@ -345,7 +345,7 @@
    "Tanking in the last 10 games",
    "Trading a player within 60 days of signing",
    "Signing more than two max players",
-   "Trading first-round picks in back-to-back years"
+   "Trading first round picks in back-to-back years"
   ],
   "a": 3
  },
@@ -810,7 +810,7 @@
   "a": 3
  },
  {
-  "q": "The Cavs won a 2024 first-round Game 7 against which team?",
+  "q": "The Cavs won a 2024 first round Game 7 against which team?",
   "c": [
    "Miami",
    "New York",

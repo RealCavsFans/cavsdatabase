@@ -502,6 +502,13 @@
     "Bi-annual"
    ]
   },
+  "Exceptions": {
+   "t": "Tools that let a team add salary when it's over the cap: the mid-level, bi-annual and trade exceptions it still has open. The total adds up each one's full amount.",
+   "w": "Exceptions can't be combined, and a hard cap can limit how much of them the team can actually use.",
+   "a": [
+    "Open exceptions"
+   ]
+  },
   "Trade exception": {
    "t": "A credit from sending out more salary than taken back in a trade. Lets the team absorb a player later without matching salary, until it expires.",
    "a": [
@@ -520,7 +527,7 @@
    "t": "The Cavs control his NBA rights. He can keep playing elsewhere until they sign him."
   },
   "Firsts held": {
-   "t": "First-round picks the Cavs own in future drafts.",
+   "t": "First round picks the Cavs own in future drafts.",
    "a": [
     "Second held",
     "Seconds held"
