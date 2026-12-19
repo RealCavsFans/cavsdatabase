@@ -529,8 +529,13 @@
   "Firsts held": {
    "t": "First round picks the Cavs own in future drafts.",
    "a": [
-    "Second held",
-    "Seconds held"
+    "First held"
+   ]
+  },
+  "Seconds held": {
+   "t": "Second round picks the Cavs own in future drafts.",
+   "a": [
+    "Second held"
    ]
   },
   "Affiliate": {
