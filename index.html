@@ -4734,8 +4734,8 @@ const socialLinks=n=>{const S=SOCIAL[n];if(!S)return null;const w=el('span','soc
 /* depth chart + card stacks (roster tabs). Order: placeholder until a source is chosen. */
 const DEPTH_ON=true;
 const DEPTH_PICK=/preview=(depth|stack)/.test(location.search)?'depth':null;
-const DEPTH=[['PG',['James Harden','Craig Porter Jr.'],null],['SG',['Donovan Mitchell','Sam Merrill','Tyrese Proctor'],null],['SF',['Meleek Thomas','Peyton Watson','Jaylon Tyson'],'Zack Austin'],['PF',['Evan Mobley','Mario Hezonja',"Nae'Qwan Tomlin"],'Norchad Omier'],['C',['Jarrett Allen','Thomas Bryant','Khalifa Diop'],'Ernest Udeh Jr.']];
-const DEPTH_TIERS=[/* Dec 12 (Luka): Thomas starts, Watson to the bench */['Starters','The opening five',['James Harden','Donovan Mitchell','Meleek Thomas','Evan Mobley','Jarrett Allen']],['Rotation','Nightly minutes off the bench',['Peyton Watson','Sam Merrill','Jaylon Tyson','Tyrese Proctor']],['Depth','Spot minutes, matchups, injuries',['Mario Hezonja','Thomas Bryant',"Nae'Qwan Tomlin",'Craig Porter Jr.','Norchad Omier']],['Developmental','Young players and two-ways; time with the Charge',['Khalifa Diop','Zack Austin','Ernest Udeh Jr.']]];
+const DEPTH=[['PG',['James Harden','Craig Porter Jr.'],null],['SG',['Donovan Mitchell','Jaylon Tyson','Tyrese Proctor'],null],['SF',['Sam Merrill','Meleek Thomas','Peyton Watson'],'Zack Austin'],['PF',['Evan Mobley','Mario Hezonja',"Nae'Qwan Tomlin"],'Norchad Omier'],['C',['Jarrett Allen','Thomas Bryant','Khalifa Diop'],'Ernest Udeh Jr.']];
+const DEPTH_TIERS=[/* Dec 18 (Luka): Merrill starts, Thomas to the bench, Proctor to depth */['Starters','The opening five',['James Harden','Donovan Mitchell','Sam Merrill','Evan Mobley','Jarrett Allen']],['Rotation','Nightly minutes off the bench',['Meleek Thomas','Peyton Watson','Jaylon Tyson']],['Depth','Spot minutes, matchups, injuries',['Tyrese Proctor','Mario Hezonja','Thomas Bryant',"Nae'Qwan Tomlin",'Craig Porter Jr.','Norchad Omier']],['Developmental','Young players and two-ways; time with the Charge',['Khalifa Diop','Zack Austin','Ernest Udeh Jr.']]];
 const DND_ON=true;
 function buildDepth(){
   const P=n=>PLAYERS.find(p=>p[1]===n);const HSU=id=>nbaHS(id);
@@ -4748,7 +4748,7 @@ function buildDepth(){
   /* chart */
   let h='<div class="dsheet"><div class="ds-hdr"><b>Cavaliers Depth Chart</b>'+(DND_ON||/[?&]dnd=1/.test(location.search)?'<button type="button" class="ds-ed" id="ds-ed" aria-pressed="false" title="Drag players around to try your own depth chart">Shuffle it</button>':'')+'<span class="dsw" role="group" aria-label="Depth view"><button type="button" data-dv="chart" aria-pressed="true">Chart</button><button type="button" data-dv="pyr" aria-pressed="false">Pyramid</button></span></div>';
   h+='<div id="dv-chart"><div class="ds-grid"><div class="ch">Pos</div><div class="ch s1">Starter</div><div class="ch">2nd</div><div class="ch">3rd</div><div class="ch">Two-way</div>';
-  DEPTH.forEach(([pos,ns,tw])=>{h+='<div class="pz">'+pos+'</div>';ns.forEach((n,k)=>{const p=P(n);h+='<div class="'+(k?'c'+(k+1):'c1')+'">'+link(p,face(p,'av')+nm(p))+'</div>'});
+  DEPTH.forEach(([pos,ns,tw])=>{h+='<div class="pz">'+pos+'</div>';/* Dec 18 (Luka): a short row still fills all three spots, so the grid never shifts */[0,1,2].forEach(k=>{const n=ns[k],p=n&&P(n);h+='<div class="'+(k?'c'+(k+1):'c1')+'">'+(p?link(p,face(p,'av')+nm(p)):'<span class="dim">—</span>')+'</div>'});
     const t=tw&&P(tw);h+='<div class="tw'+(t?'':' none')+'">'+(t?link(t,face(t,'av sm')+nm(t)):'<span class="dim">—</span>')+'</div>'});
   h+='</div><div class="ds-foot">Tinted column = starting lineup · minutes per game'+(Object.keys(MPG).length?'':' (2025–26 until the season starts)')+' · names link to player profiles</div></div>';
   /* pyramid */
