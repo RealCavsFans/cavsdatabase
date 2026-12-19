@@ -2882,6 +2882,12 @@ function scoutCard(D,X,team){
       xs.forEach(x=>{const o=os==='o'?x.oOpp:x.dOpp,cv=cs==='o'?x.oCle:x.dCle,ol=os==='o'?x.ol:x.dl,cl=cs==='o'?x.ol:x.dl;const r=el('div','edg4-r');r.appendChild(el('span','edg4-l',x.lab));
         /* Nov 16 (Luka): softer: one quiet line per factor, two small rank pills */const pill=(who,cls,lab,v)=>{const s2=el('span','edg4-p '+cls);s2.title=who+' '+lab+': '+x.fm(v.v)+' ('+ord2(v.r)+' in the NBA)';s2.append(el('b',null,who),' '+ord2(v.r));return s2};
         const ps=el('span','edg4-ps');ps.append(pill(me,'opp',ol,o),pill('CLE','cle',cl,cv));r.append(ps);const dl=el('small','edg4-d',me+' '+ol+' '+x.fm(o.v)+' · Cavs '+cl+' '+x.fm(cv.v));r.appendChild(dl);d.appendChild(r)});gr.appendChild(d)});
+    /* Dec 18 (Luka): context for the four factors table below: each number's NBA rank (for what opponents did, 1st = the best defense) */
+    {const FR={efg:[(t,o)=>t.EfgPct,1,(t,o)=>o.EfgPct,0],tov:[(t,o)=>q(t.Turnovers,t.OffPoss),0,(t,o)=>q(o.Turnovers,t.DefPoss),1],orb:[(t,o)=>t.OffFGReboundPct,1,(t,o)=>1-t.DefFGReboundPct,0],ftr:[(t,o)=>q(t.FTA,fga(t)),1,(t,o)=>q(o.FTA,fga(o)),0]};
+     const put=()=>{const tb=[...c.querySelectorAll('table')].find(t=>/^Factor/i.test(((t.rows[0]&&t.rows[0].cells[0]||{}).textContent||'').trim()));if(!tb)return false;const hr=tb.rows[0].cells;if(hr[1])hr[1].firstChild?hr[1].firstChild.textContent=me+' offense':0;if(hr[2])hr[2].firstChild?hr[2].firstChild.textContent='Opponents vs '+me:0;
+       FF.forEach(([k],i)=>{const tr=tb.rows[i+1];if(!tr||!FR[k])return;const [of,oh,df,dh]=FR[k];[[1,rk(of,oh)(me)],[2,rk(df,dh)(me)]].forEach(([ci,v])=>{const td=tr.cells[ci];if(!td||!v||td.querySelector('.scrk'))return;const sm=el('small','scrk',' '+ord2(v.r));sm.style.cssText='color:var(--muted);font-size:.75em;margin-left:6px';td.appendChild(sm)})});
+       if(!c.querySelector('.scff-n')){const n=el('p','note scff-n','Small number = NBA rank. For opponents, 1st = the best defense (lowest eFG% and FT rate allowed, most turnovers forced, fewest offensive rebounds allowed).');tb.closest('.tw,.dt-wrap,div').after(n)}return true};
+     if(!put())setTimeout(put,400)}
     /* Nov 16 (Luka): no footnote */}).catch(()=>{})}
   /* who to watch */
   /* four factors: their offense, and what their opponents did against them (Oct 31) */
