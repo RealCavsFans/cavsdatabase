@@ -6964,7 +6964,7 @@ async function capSheetBold(ms,tb,yr){const T=x=>String(x&&x.textContent!=null?x
  const P=[],D=[];let tot=null,cnt='',pos='',band='';const TH=[];let inThr=false;
  [...tb.rows].slice(1).forEach(r=>{if(r.classList.contains('det'))return;const c0=r.cells[0];if(!c0)return;const c=r.cells[k];
   if(r.classList.contains('thr-h')){inThr=true;return}
-  if(r.classList.contains('thr')){const d=c&&c.querySelector('.dlt');TH.push({l:T(c0),v:c?(t=>{const n=parseFloat(t.replace(/[$,M]/g,''));return /M$/.test(t)?t:'$'+(n/1e6).toFixed(1)+'M'})(T(c.querySelector('.mf'))):'',d:d?T(d.querySelector('.mf'))+' '+(d.classList.contains('over')?'over':'under'):'',over:d&&d.classList.contains('over'),proj:!!(c&&c.querySelector('sup'))});return}
+  if(r.classList.contains('thr')){const d=c&&c.querySelector('.dlt');TH.push({l:T(c0),v:c?(t=>{const n=parseFloat(t.replace(/[$,MK]/g,''));/* Dec 18 (Luka): $45K stays $45K, never $0.0M */return /[MK]$/i.test(t)?t:n<1e6?'$'+Math.round(n/1e3)+'K':'$'+(n/1e6).toFixed(1)+'M'})(T(c.querySelector('.mf'))):'',d:d?T(d.querySelector('.mf'))+' '+(d.classList.contains('over')?'over':'under'):'',over:d&&d.classList.contains('over'),proj:!!(c&&c.querySelector('sup'))});return}
   if(r.classList.contains('pos')){const b=c&&c.querySelector('.band');pos=b?T(b):'';band=b?[...b.classList].find(x=>x!=='band'):'';return}
   if(/^team total/i.test(T(c0))){tot=c?T(c.querySelector('.mf')):'';cnt=c?T(c.querySelector('.cnt')):'';return}
   const v=val(c);if(!v||!/^\$/.test(v))return;
