@@ -60,13 +60,17 @@ const vid = (src, v) => ({ src, title: un(v.title), link: 'https://www.youtube.c
 const NBA_CHANNEL = 'UCWJ2lWNubArHWmf3FIHbfcQ';
 try {
   /* the NBA uploads dozens of videos a day, so read the last 150; the Cavs' own channel is the backup (preseason games often only appear there) */
-  const nba = (await youtube(NBA_CHANNEL, null, 3)).filter(v => v.id && /cavaliers/i.test(v.title) && /full game highlights/i.test(v.title) && !/shorts/i.test(v.title)).map(v => vid('NBA', v));
+  /* Dec 18 (Luka): highlights are kept all season so every game page can embed its video; the first run with the API key reads deep enough to fill in the season so far */
+  const deep = YT && !prev.hlDeep;
+  const nba = (await youtube(NBA_CHANNEL, null, deep ? 80 : 3)).filter(v => v.id && /cavaliers/i.test(v.title) && /full game highlights/i.test(v.title) && !/shorts/i.test(v.title)).map(v => vid('NBA', v));
   let cav = []; try { cav = (await youtube(await channelOf('@cavs'))).filter(v => v.id && /highlights/i.test(v.title) && !/shorts|#/i.test(v.title)).map(v => vid('Cavs', v)); } catch (e) { status.push('Cavs channel highlights: FAILED ' + e.message); }
   const got = [...nba, ...cav];
   const seen = new Set(got.map(x => x.id));
-  out.highlights = [...got, ...(prev.highlights || []).filter(x => !seen.has(x.id))].filter(x => Date.parse(x.date) > cutoff);
+  const seasonStart = Date.parse((new Date().getUTCMonth() >= 7 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1) + '-09-01T00:00:00Z');
+  out.highlights = [...got, ...(prev.highlights || []).filter(x => !seen.has(x.id))].filter(x => Date.parse(x.date) > Math.min(cutoff, seasonStart));
+  if (deep) out.hlDeep = true; else if (prev.hlDeep) out.hlDeep = true;
   console.log('NBA highlights:', got.length); status.push(`NBA highlights: ${got.length} new (${YT ? 'YouTube API' : 'YouTube RSS'})`);
-} catch (e) { status.push('NBA highlights: FAILED ' + e.message); console.log(`::warning::NBA highlights: ${e.message}, keeping last run`); out.highlights = prev.highlights || []; }
+} catch (e) { status.push('NBA highlights: FAILED ' + e.message); console.log(`::warning::NBA highlights: ${e.message}, keeping last run`); out.hlDeep = prev.hlDeep; out.highlights = prev.highlights || []; }
 for (const s of cfg.sources || []) {
   const bucket = s.type === 'podcast' ? 'podcasts' : s.type === 'video' ? 'videos' : 'articles';
   const old = (prev[bucket] || []).filter(x => x.src === s.name);
