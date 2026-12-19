@@ -1,0 +1,31 @@
+{
+ "game": "0022600389",
+ "checked": "2026-12-19T06:04:51.124Z",
+ "box": {
+  "checked": "2026-12-19T06:04:50.800Z",
+  "mode": "recent",
+  "games": [
+   {
+    "game": "2026-12-18 @ DET",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-12-16 @ ORL",
+    "issues": [],
+    "notes": []
+   },
+   {
+    "game": "2026-12-15 vs SA",
+    "issues": [],
+    "notes": []
+   }
+  ]
+ },
+ "season": {
+  "checked": "2026-12-19T06:04:50.970Z",
+  "season": "2026-27",
+  "games": 28,
+  "issues": []
+ }
+}
