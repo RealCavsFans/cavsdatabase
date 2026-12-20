@@ -7141,7 +7141,24 @@
  },
  "2026-12-20": {
   "url": "https://www.nba.com/game/uta-vs-cle-0022600403/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Ben Taylor",
+    "46"
+   ],
+   [
+    "Referee",
+    "Dedric Taylor",
+    "21"
+   ],
+   [
+    "Umpire",
+    "Jenna Reneau",
+    "93"
+   ]
+  ]
  },
  "2026-12-21": {
   "url": "https://www.nba.com/game/nyk-vs-cle-0022600411/box-score",
