@@ -121,6 +121,17 @@ def parse(pdf_bytes):
             if vals[k]: cur[f] = vals[k]
         out.append({'date': cur.get('date'), 'matchup': cur.get('matchup'), 'team': cur.get('team'),
                     'player': vals[4] or None, 'status': vals[5], 'reason': vals[6]})
+    # Dec 20: content check on top of the position rule above: every reason starts with a category ("Injury/Illness",
+    # "G League", "Rest", ...). Words in front of the category are the end of the row above's reason, wrapped onto
+    # the next line ("Reaction G League - Two-Way" was Tomlin's "Stress Reaction" plus Udeh's own reason).
+    CAT = re.compile(r'(Injury/Illness|G League|Rest\b|Not With Team|Personal Reasons|League Suspension|Health and Safety|Return to Competition|Concussion Protocol|Suspension|Coach.s Decision)', re.I)
+    for k in range(1, len(out)):
+        r, p = out[k], out[k - 1]
+        rs = r.get('reason') or ''
+        m = CAT.search(rs)
+        if m and m.start() > 0 and r.get('player') and p.get('player') and p.get('team') == r.get('team'):
+            p['reason'] = ((p.get('reason') or '') + ' ' + rs[:m.start()].strip()).strip()
+            r['reason'] = rs[m.start():]
     return title, out
 
 
