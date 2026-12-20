@@ -16,6 +16,8 @@ function grab(name) {
   let i = at + name.length + 8, d = 0, q = null; const st = i;
   for (; i < html.length; i++) { const c = html[i];
     if (q) { if (c === '\\') i++; else if (c === q) q = null; continue; }
+    if (c === '/' && html[i + 1] === '*') { const e = html.indexOf('*/', i + 2); i = e < 0 ? html.length : e + 1; continue; }   // Dec 20: skip comments (an apostrophe in one, "Iowa's", broke every card)
+    if (c === '/' && html[i + 1] === '/' && d > 0) { const e = html.indexOf('\n', i); i = e < 0 ? html.length : e - 1; continue; }
     if (c === '"' || c === "'" || c === '`') q = c; else if (c === '[' || c === '{') d++;
     else if (c === ']' || c === '}') { d--; if (d === 0) { i++; break; } }
     else if (d === 0 && (c === ';' || c === '\n')) break; }
