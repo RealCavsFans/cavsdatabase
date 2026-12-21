@@ -157,7 +157,7 @@ function prep(D, g, score, top, boxLink, opts) {
          season average before this game (makes above or below average, in points); the rest are head-to-head point gaps. */
       const cid = Dg.teams.find(t => t.abbr === 'CLE').id, oid = Dg.teams.find(t => t.abbr !== 'CLE').id, A = R.T[cid], O = R.T[oid], oab = e.opp, cand = [];
       const prior = ix.filter(z => z.et < g[0]).map(z => { try { const s2 = JSON.parse(readFileSync(new URL(`../live-archive/${se}/${z.id}.json`, import.meta.url), 'utf8')), D2 = C.prep(s2), R2 = C.deriveCore(D2, D2.plays, 'all'); return R2.T[D2.teams.find(t => t.abbr === 'CLE').id]; } catch { return null; } }).filter(Boolean);
-      const pct = (m, a2) => a2 ? (100 * m / a2).toFixed(1) : '0.0';
+      const pct = (m, a2) => a2 ? (100 * m / a2).toFixed(1).replace(/\.0$/, '') : '0';   // Dec 21: house style drops a zero decimal (36.0% → 36%)
       if (prior.length >= 2) { const sum = k => prior.reduce((v, t) => v + (t[k] || 0), 0);
         const fd = A.ftm - O.ftm, fx = A.fta && sum('fta') ? A.ftm - A.fta * sum('ftm') / sum('fta') : 0, off = Math.abs(100 * A.ftm / (A.fta || 1) - 100 * sum('ftm') / (sum('fta') || 1)) >= 5;
         // free throws as one line: the head-to-head makes, plus the Cavs' rate against their season when it's 5+ points off
