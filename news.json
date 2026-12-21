@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Jazz – Craig Porter steps up",
+   "link": "https://www.fearthesword.com/cavs-analysis/55691/player-grades-cavs-vs-jazz-craig-porter-steps-up",
+   "date": "2026-12-21T04:17:07.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs win in the clutch, beat Jazz 119-115",
    "link": "https://www.fearthesword.com/cavs-scores-results/55692/cavs-win-in-the-clutch-beat-jazz-119-115",
    "date": "2026-12-21T01:32:22.000Z"
@@ -181,12 +187,6 @@
    "date": "2026-12-17T04:15:00.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Player Grades: Cavs vs. Magic — Evan Mobley impresses in much-needed win",
-   "link": "https://www.fearthesword.com/cavs-analysis/55570/player-grades-cavs-vs-magic-evan-mobley-cleveland-cavaliers-james-harden-donovan-mitchell",
-   "date": "2026-12-17T03:19:43.000Z"
-  },
-  {
    "src": "cleveland.com",
    "title": "Cavaliers end 4-game skid with 130-112 rout of the Magic",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmM2MjJyMHpXbkRkZTlSeW5zcGZ6NUxXTmNaQ2t2MHZVNWlRRlVFUXg0aGlYalIwLXpHM04zbFBmV0M3bThvZXhfUWpHNlQ2MWJRSlZmaWlrel9lSFNCemVvMm1EUkhTMkVMU2lqazVRdWkwclExU0VDcVNDTV92MGRWdnhudk85bUV6LVoyRWwwdWx5QUVtRkd4a3VDYkF0QlE?oc=5",
@@ -317,12 +317,6 @@
    "title": "Kenny Atkinson suggests 'everything' is on the table after Cavaliers' 50-point loss to Heat",
    "link": "https://www.nytimes.com/athletic/7854422/2026/12/11/cavaliers-lose-by-50-heat-kenny-atkinson/",
    "date": "2026-12-11T05:25:14.000Z"
-  },
-  {
-   "src": "Hoops Rumors",
-   "title": "Injury Notes: Mobley, Markkanen, Wemby, Harper, Anunoby, More",
-   "link": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html",
-   "date": "2026-12-11T04:10:24.000Z"
   }
  ],
  "podcasts": [
@@ -391,6 +385,13 @@
   }
  ],
  "videos": [
+  {
+   "src": "It's Cavalier Podcast",
+   "title": "Donovan Mitchell got the job done against Utah #clevelandcavaliers #cavaliers #cavs",
+   "link": "https://www.youtube.com/watch?v=N3Gggl7CUCY",
+   "date": "2026-12-21T04:12:48.000Z",
+   "id": "N3Gggl7CUCY"
+  },
   {
    "src": "It's Cavalier Podcast",
    "title": "Cavs SURVIVE Jazz Thriller! Mitchell Delivers Late | Cavaliers vs Jazz LIVE Reaction",
@@ -530,13 +531,6 @@
    "link": "https://www.youtube.com/watch?v=DUCUtmZ5FTc",
    "date": "2026-12-17T00:45:00.000Z",
    "id": "DUCUtmZ5FTc"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Some Collin Sexton Highlights #cavs #clevelandcavaliers #cavs",
-   "link": "https://www.youtube.com/watch?v=SVUxvNIwKu0",
-   "date": "2026-12-16T23:03:59.000Z",
-   "id": "SVUxvNIwKu0"
   },
   {
    "src": "Locked On Cavs",
