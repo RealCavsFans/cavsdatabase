@@ -11,7 +11,9 @@ const OUT = new URL('data/bbr-check.json', root);
 const SEASON = CUR_SEASON;
 const UA = { 'user-agent': 'Mozilla/5.0 (compatible; cavsdatabase.com facts-only Cavs reference)' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const norm = n => n.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/[^a-z]/g, '');
+// Dec 21: the same player under two first names (Basketball Reference "Ron Holland", NBA "Ronald Holland II") — map the short form to one key
+const NICK = { ronald: 'ron' };
+const norm = n => n.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/^\s*(\w+)/, (m, f) => NICK[f] || f).replace(/[^a-z]/g, '');
 // ESPN / site abbreviations to Basketball Reference team codes (only the ones that differ)
 const BR = { BKN: 'BRK', CHA: 'CHO', PHX: 'PHO', WSH: 'WAS', GS: 'GSW', NO: 'NOP', NY: 'NYK', SA: 'SAS', UTAH: 'UTA' };
 const br = a => BR[a] || a;
