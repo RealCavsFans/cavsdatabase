@@ -20,7 +20,19 @@ const API = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba-develo
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 const isCharge = c => /charge/i.test(((c.team || {}).displayName || '') + ' ' + ((c.team || {}).name || '')) && /cleveland/i.test(((c.team || {}).displayName || '') + ' ' + ((c.team || {}).location || ''));
 let changed = 0;
+/* Dec 21 (Luka): games added after the schedule went in (the Winter Showcase) were never picked up. Look at the last 7 days on ESPN and add any Charge game we don't have */
+const etTime = iso => { const d = new Date(iso); return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit', hour12: true }).format(d).replace(/ ?PM$/, '').replace(/ ?AM$/, ' AM'); };
+for (let k = 0; k <= 7; k++) {
+  const day = new Date(Date.parse(today + 'T12:00:00Z') - k * 864e5).toISOString().slice(0, 10);
+  if (games.some(g => g[0] === day)) continue;
+  const sb = await get(`${API}/scoreboard?dates=${day.replace(/-/g, '')}`);
+  const ev = ((sb && sb.events) || []).find(e => ((e.competitions || [])[0] || {}).competitors?.some(isCharge)); if (!ev) continue;
+  const c = ev.competitions[0], me = c.competitors.find(isCharge), op = c.competitors.find(x => x !== me);
+  const row = [day, ((op.team || {}).displayName || '').replace(/^Cleveland /, ''), me.homeAway === 'home' ? 'H' : 'A', etTime(ev.date), '', ((c.venue || {}).fullName || '') + ((c.venue || {}).address && c.venue.address.city ? ', ' + c.venue.address.city : '')];
+  const at = games.findIndex(g => g[0] > day); games.splice(at < 0 ? games.length : at, 0, row); changed++; console.log('charge-espn: added', JSON.stringify(row));
+}
 for (const g of games) {
+  if (!g[3] && g[0] <= today) { const sb0 = await get(`${API}/scoreboard?dates=${g[0].replace(/-/g, '')}`); const ev0 = ((sb0 && sb0.events) || []).find(e => ((e.competitions || [])[0] || {}).competitors?.some(isCharge)); if (ev0) { g[3] = etTime(ev0.date); changed++; } }
   if (g[0] > today) continue;
   const recent = (Date.parse(today) - Date.parse(g[0])) / 864e5 <= 3;
   const need = !g[4] || !g[6] || !g[7] || (recent && !(g[7] || []).length) || (g[7] || []).some(l => l.length < 9 || l[8] == null) || process.env.FORCE;
