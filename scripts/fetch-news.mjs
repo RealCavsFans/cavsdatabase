@@ -63,7 +63,7 @@ try {
   /* Dec 18 (Luka): highlights are kept all season so every game page can embed its video; the first run with the API key reads deep enough to fill in the season so far */
   const deep = YT && !prev.hlDeep;
   const nba = (await youtube(NBA_CHANNEL, null, deep ? 80 : 3)).filter(v => v.id && /cavaliers/i.test(v.title) && /full game highlights/i.test(v.title) && !/shorts/i.test(v.title)).map(v => vid('NBA', v));
-  let cav = []; try { cav = (await youtube(await channelOf('@cavs'))).filter(v => v.id && /highlights/i.test(v.title) && !/shorts|#/i.test(v.title)).map(v => vid('Cavs', v)); } catch (e) { status.push('Cavs channel highlights: FAILED ' + e.message); }
+  let cav = []; try { cav = (await youtube(await channelOf('@cavs'))).filter(v => v.id && /game highlights/i.test(v.title) && !/shorts|#/i.test(v.title)).map(v => vid('Cavs', v))   // Dec 21: game highlights only, not one player's clip; } catch (e) { status.push('Cavs channel highlights: FAILED ' + e.message); }
   const got = [...nba, ...cav];
   const seen = new Set(got.map(x => x.id));
   const seasonStart = Date.parse((new Date().getUTCMonth() >= 7 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1) + '-09-01T00:00:00Z');

@@ -77,7 +77,8 @@ function prep(D, g, score, top, boxLink, opts) {
     return Date.parse(g[0] + 'T00:00:00Z') + ((h % 12) + 12 + off) * 36e5 + (m || 0) * 6e4; })();
   const recap = rcfItems.find(x => /recap/i.test(x.title) && x.date && Date.parse(x.date) > tipTs);
   const nickU = (NICK[g[1]] || '').toUpperCase();
-  const hl = (opts.news?.highlights || []).find(x => x.date.slice(0, 10) >= g[0] && Date.parse(x.date) - Date.parse(g[0] + 'T12:00:00Z') < 3 * 864e5 && x.title.toUpperCase().includes(nickU)) || (/nba\.com\/game\//.test(boxLink) ? { link: boxLink.replace(/\/box-score$/, ''), nba: true } : null);
+  /* Dec 21 (Luka): the NBA's full game highlights first, then the Cavs' game highlights; never one player's clip */const hlRank = x => /full game highlights/i.test(x.title) ? 0 : /game highlights/i.test(x.title) ? 1 : 9;
+  const hl = (opts.news?.highlights || []).filter(x => x.date.slice(0, 10) >= g[0] && Date.parse(x.date) - Date.parse(g[0] + 'T12:00:00Z') < 3 * 864e5 && x.title.toUpperCase().includes(nickU) && hlRank(x) < 9).sort((p, q) => hlRank(p) - hlRank(q))[0] || (/nba\.com\/game\//.test(boxLink) ? { link: boxLink.replace(/\/box-score$/, ''), nba: true } : null);
   const reads = [...rcfItems.filter(x => x !== recap && fresh(x)).map(x => ({ ...x, src: 'RealCavsFans' })), ...(opts.news?.articles || []).filter(fresh)].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
   const play = []; [...(opts.news?.videos || []).map(x => ({ ...x, kind: 'video' })), ...(opts.news?.podcasts || []).map(x => ({ ...x, kind: 'podcast' }))].filter(fresh).sort((a, b) => b.date.localeCompare(a.date)).forEach(x => { if (!play.some(p => p.src === x.src)) play.push(x); });
   const txText = x => x.k === 'trade' ? `Traded ${(x.sent || []).join(', ')} to ${(x.w || []).join('/')} for ${(x.got || []).join(', ')}` : (x.t || x.p || '');
