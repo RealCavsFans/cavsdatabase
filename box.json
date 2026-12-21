@@ -7144,37 +7144,7 @@
   "status": "final",
   "score": "119-115",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Ben Taylor",
-    "46"
-   ],
-   [
-    "Referee",
-    "Dedric Taylor",
-    "21"
-   ],
-   [
-    "Umpire",
-    "Jenna Reneau",
-    "93"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    25,
-    40,
-    23,
-    31
-   ],
-   "opp": [
-    33,
-    29,
-    28,
-    25
-   ]
-  },
+  "top": "Donovan Mitchell: 28 pts, 2 reb, 4 ast",
   "out": [
    "Nae'Qwan Tomlin"
   ],
@@ -7333,7 +7303,37 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 28 pts, 2 reb, 4 ast",
+  "qs": {
+   "cle": [
+    25,
+    40,
+    23,
+    31
+   ],
+   "opp": [
+    33,
+    29,
+    28,
+    25
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Ben Taylor",
+    "46"
+   ],
+   [
+    "Referee",
+    "Dedric Taylor",
+    "21"
+   ],
+   [
+    "Umpire",
+    "Jenna Reneau",
+    "93"
+   ]
+  ],
   "boxSrc": "NBA"
  },
  "2026-12-21": {
