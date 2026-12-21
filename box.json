@@ -7338,7 +7338,24 @@
  },
  "2026-12-21": {
   "url": "https://www.nba.com/game/nyk-vs-cle-0022600411/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Ben Taylor",
+    "46"
+   ],
+   [
+    "Referee",
+    "Dedric Taylor",
+    "21"
+   ],
+   [
+    "Umpire",
+    "Jenna Reneau",
+    "93"
+   ]
+  ]
  },
  "2026-12-23": {
   "url": "https://www.nba.com/game/cle-vs-was-0022600425/box-score",
