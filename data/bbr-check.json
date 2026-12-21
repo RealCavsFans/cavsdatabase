@@ -283,9 +283,17 @@
     "DET: Ronald Holland II is in our box score but not on Basketball Reference's"
    ],
    "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
-   "at": "2026-12-20T14:47:45.131Z",
+   "at": "2026-12-21T08:46:23.957Z",
    "players": 19
+  },
+  "0022600403": {
+   "v": 2,
+   "et": "2026-12-20",
+   "opp": "UTAH",
+   "status": "missing",
+   "url": "https://www.basketball-reference.com/boxscores/202612200CLE.html",
+   "at": "2026-12-21T08:46:27.722Z"
   }
  },
- "checked": "2026-12-20T14:47:45.133Z"
+ "checked": "2026-12-21T08:46:27.723Z"
 }
