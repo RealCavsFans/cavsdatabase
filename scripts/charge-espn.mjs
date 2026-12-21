@@ -57,7 +57,8 @@ for (const g of games) {
   if (JSON.stringify(g) !== before) { changed++; console.log('charge-espn:', g[0], g[1], res, lines.length ? JSON.stringify(lines) : '(no Cavs players listed)'); }
 }
 if (!changed) { console.log('charge-espn: nothing new'); process.exit(0); }
-const w = games.filter(g => /^W/.test(g[4] || '')).length, l = games.filter(g => /^L/.test(g[4] || '')).length;
+const REG = games.filter(g => g[0] > '2026-12-15');   // Dec 21 (Luka): CHARGE.record is the regular season; the Tip-Off Tournament (Nov 10–Dec 15) is counted on its own on the site
+const w = REG.filter(g => /^W/.test(g[4] || '')).length, l = REG.filter(g => /^L/.test(g[4] || '')).length;
 const q = s => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
 const ser = v => Array.isArray(v) ? '[' + v.map(ser).join(',') + ']' : typeof v === 'number' ? String(v) : q(v);
 const rows = []; for (let i = 0; i < games.length; i += 3) rows.push('  ' + games.slice(i, i + 3).map(ser).join(','));

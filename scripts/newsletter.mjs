@@ -173,9 +173,10 @@ function prep(D, g, score, top, boxLink, opts) {
   /* Nov 3: Charge corner, last night's Charge result, or the next Charge game within a week */
   let ch = null;
   if (D.CHARGE && process.env.NL_CH_EXAMPLE) D.CHARGE = { ...D.CHARGE, record: '1–0', games: [['2026-11-02', 'Motor City Cruise', 'H', '7:00', 'W 118–110', '', 'https://www.basketball-reference.com/gleague/boxscores/', [['Khalifa Diop', 16, 11, 2, 28], ['Ernest Udeh Jr.', 9, 8, 1, 22]]], ...(D.CHARGE.games || [])] };   // mockup only
-  if (D.CHARGE) { const G = D.CHARGE.games || [], last = G.filter(z => z[4] && z[0] <= issueDay && z[0] >= g[0]).pop(), next = G.find(z => z[0] >= issueDay && !z[4]);
-    if (last) ch = { kind: 'res', d: last[0], o: last[1], ha: last[2], res: last[4], rec: D.CHARGE.record, box: last[6] || '', lines: (last[7] || []).filter(r => !D.TW || D.TW.includes(r[0]) || (D.INJ_ASSIGN || []).some(a => a[0] === r[0])) }   /* Dec 2 (Luka): players on assignment too */   /* Nov 20 (Luka): only Cavs players (two-way, or on assignment) */, ch.nx = next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7 ? { d: next[0], o: next[1], ha: next[2], t: next[3] } : null;   // [7] = Cavs two-way and assignment players' lines [name, pts, reb, ast, min], kept by the daily update from the box score
-    else if (next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7) ch = { kind: 'next', d: next[0], o: next[1], ha: next[2], t: next[3], rec: D.CHARGE.record, first: !G.some(z => z[4]), venue: next[5] || (next[2] === 'H' ? D.CHARGE.venue : '') };
+  if (D.CHARGE) { /* Dec 21 (Luka): Tip-Off Tournament (through Dec 15) and regular season records apart */const TIPEND = '2026-12-15', wlOf = a => { const w = a.filter(z => /^W/.test(z[4] || '')).length, l = a.filter(z => /^L/.test(z[4] || '')).length; return [w, l] }, TW0 = wlOf((D.CHARGE.games || []).filter(z => z[0] <= TIPEND)), RW0 = wlOf((D.CHARGE.games || []).filter(z => z[0] > TIPEND)), recOf = d => d <= TIPEND ? 'Tip-Off ' + TW0.join('–') : RW0.join('–');
+    const G = D.CHARGE.games || [], last = G.filter(z => z[4] && z[0] <= issueDay && z[0] >= g[0]).pop(), next = G.find(z => z[0] >= issueDay && !z[4]);
+    if (last) ch = { kind: 'res', d: last[0], o: last[1], ha: last[2], res: last[4], rec: recOf(last[0]), box: last[6] || '', lines: (last[7] || []).filter(r => !D.TW || D.TW.includes(r[0]) || (D.INJ_ASSIGN || []).some(a => a[0] === r[0])) }   /* Dec 2 (Luka): players on assignment too */   /* Nov 20 (Luka): only Cavs players (two-way, or on assignment) */, ch.nx = next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7 ? { d: next[0], o: next[1], ha: next[2], t: next[3] } : null;   // [7] = Cavs two-way and assignment players' lines [name, pts, reb, ast, min], kept by the daily update from the box score
+    else if (next && (Date.parse(next[0]) - Date.parse(issueDay)) / 864e5 <= 7) ch = { kind: 'next', d: next[0], o: next[1], ha: next[2], t: next[3], rec: recOf(next[0]), first: !G.some(z => z[4]) ? 'Tip-Off Tournament opener' : next[0] > TIPEND && !G.some(z => z[0] > TIPEND && z[4]) ? 'Regular season opener' : '', tipRec: next[0] > TIPEND && !RW0[0] && !RW0[1] ? TW0.join('–') : '', venue: next[5] || (next[2] === 'H' ? D.CHARGE.venue : '') };
     if (ch) { ch.assign = (D.INJ_ASSIGN || []).map(r => r[0]); ch.tw = D.TWO || []; ch.lines = ch.lines || []; } }
   /* Nov 5 (Luka): drafted players' latest games, same as the home page's Prospect pipeline */
   const dp = (D.DRAFT_LAST || []).map(([n, d, team, opp, ha, res, url, st]) => ({ n, d, team, opp, ha, res, url, st }));
@@ -313,7 +314,7 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
   /* Charge corner: every line one size. A result shows when the Charge played since the last Cavs game, with their next game
      under it if it's within a week; with no new result, just the next game (within a week); neither, no section. */
   if (x.ch) { const c = x.ch, wd = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }).replace(',', ''), o = (d, extra) => ({ left: esc(wd(d)), lw: 88, sm: 1, ...extra });
-    const nx = n => `${n.first ? 'Season opener, ' : ''}${n.ha === 'H' ? 'vs' : 'at'} ${esc(n.o)} <span style="color:${P.muted}">· ${esc(n.t)} PM${n.venue ? ' · ' + esc(n.venue) : ''}</span>`;
+    const nx = n => `${n.first ? esc(n.first) + ', ' : ''}${n.ha === 'H' ? 'vs' : 'at'} ${esc(n.o)} <span style="color:${P.muted}">· ${esc(n.t)} PM${n.venue ? ' · ' + esc(n.venue) : ''}</span>`;
     /* Dec 2 (Luka): Charge players laid out exactly like the drafted players: name + tag, then PTS REB AST STL BLK TS% (G League TS% counts each free throw as a trip, like the home page). Anyone on assignment who didn't play is listed too */
     const tag = n => c.assign.includes(n) ? 'Assignment' : (c.tw || []).includes(n) ? 'Two-way' : '';
     const prow = (n, st, note) => { const v = (k, q) => `<td style="padding:0 12px 0 0;white-space:nowrap"><b style="font:700 13.5px ${F.mono};color:${P.ink}">${q == null ? '–' : q}</b> <span style="font:700 9.5px ${F.sans};letter-spacing:1px;color:${P.muted}">${k}</span></td>`;
@@ -323,7 +324,7 @@ ${x.notes && x.notes.length ? `<div style="margin-top:14px"><div style="font:800
     const asg = '';
     const rows = c.kind === 'res'
       ? li(`${c.box ? `<a href="${esc(c.box)}" style="color:${P.ink};font-weight:700;text-decoration:none;border-bottom:1px solid #F2B231">${esc(c.res)}</a>` : `<b>${esc(c.res)}</b>`} <span style="color:${P.muted}">(${esc(c.rec)})</span>${pl}${asg}`, o(c.d)) + (c.nx ? li(nx(c.nx), o(c.nx.d)) : '')
-      : li(nx(c) + asg, o(c.d));
+      : li(nx(c) + (c.tipRec ? ` <span style="color:${P.muted}">· Tip-Off Tournament ${esc(c.tipRec)}</span>` : '') + asg, o(c.d));
     x.chRows = rows; }
   /* Nov 5 (Luka): Prospect pipeline replaces Charge corner: the Charge plus the drafted players, like the home page */
   if (x.chRows || x.drafted.length) { const sub = (t, link) => `<tr><td style="padding:14px 0 2px;font:800 13px ${F.cond};letter-spacing:1px;text-transform:uppercase;color:${P.wine}">${t}${link ? ` <a href="${link[1]}" style="float:right;font:700 12.5px ${F.sans};letter-spacing:0;text-transform:none;color:${P.wine};text-decoration:none">${link[0]} &rarr;</a>` : ''}</td></tr>`;
