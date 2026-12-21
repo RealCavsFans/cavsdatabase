@@ -1,112 +1,7 @@
 {
- "checked": "2026-12-21T11:01:34.007Z",
- "total": 997,
- "broken": [
-  [
-   "https://www.news5cleveland.com/sports/basketball/cavaliers/cavs-beat-nets-clinch-central-division-and-homecourt-advantage-in-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1977-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1978-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1985-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1988-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1989-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1990-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1992-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1993-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1994-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1995-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1996-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/1998-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2006-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2007-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2008-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2009-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2010-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2015-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2016-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2017-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2018-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2023-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2024-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2025-nba-eastern-conference-first",
-   404
-  ],
-  [
-   "https://www.basketball-reference.com/playoffs/2026-nba-eastern-conference-first",
-   404
-  ]
- ],
+ "checked": "2026-12-21T20:27:33.695Z",
+ "total": 998,
+ "broken": [],
  "unsure": [
   [
    "https://basketball.realgm.com/nba/teams/Cleveland-Cavaliers/5/Transaction_History/2018",
@@ -114,6 +9,10 @@
   ],
   [
    "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Ugboaja_Ejike_cle.jpg",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Gudaitis_Arturas_21.jpg",
    403
   ],
   [
@@ -125,7 +24,11 @@
    403
   ],
   [
-   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Gudaitis_Arturas_21.jpg",
+   "https://basketball.realgm.com/player/Ismael-Kamagate/Summary/132958",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/player/wd/Summary/120",
    403
   ],
   [
@@ -141,14 +44,6 @@
    403
   ],
   [
-   "https://basketball.realgm.com/player/Ismael-Kamagate/Summary/132958",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/wd/Summary/120",
-   403
-  ],
-  [
    "https://basketball.realgm.com/player/wd/Summary/1639",
    403
   ],
@@ -159,46 +54,6 @@
   [
    "https://dailycaller.com/2010/05/02/lebron-james-wins-mvp-award-in-landslide-vote",
    403
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Rick_Roberson",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Ricky_Davis",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Ron_Harper",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Shawn_Kemp",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Stan_Albeck",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Ted_Stepien",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Timofey_Mozgov",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Terry_Furlow",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Tom_Nissalke",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Walt_Wesley",
-   429
   ],
   [
    "https://hoopologyviz.com",
@@ -225,19 +80,7 @@
    403
   ],
   [
-   "https://formsubmit.co/ajax/rcfwriter@gmail.com",
-   405
-  ],
-  [
    "https://www.lkl.lt/tvarkarastis",
-   403
-  ],
-  [
-   "https://www.nbadraft.net/players/ismael-kamagate/",
-   403
-  ],
-  [
-   "https://www.nbadraft.net/players/arturas-gudaitis/",
    403
   ],
   [
@@ -245,16 +88,24 @@
    403
   ],
   [
-   "https://www.researchgate.net/publication/354350478_Impact_of_Patellar_Tendinopathy_on_Player_Performance_in_the_National_Basketball_Association",
+   "https://www.nbadraft.net/players/arturas-gudaitis/",
    403
   ],
   [
-   "https://www.spokesman.com/stories/2017/sep/27/its-done-wade-makes-it-official-signs-with-clevela/",
+   "https://www.nbadraft.net/players/ismael-kamagate/",
+   403
+  ],
+  [
+   "https://www.researchgate.net/publication/354350478_Impact_of_Patellar_Tendinopathy_on_Player_Performance_in_the_National_Basketball_Association",
    403
   ],
   [
    "https://www.washingtontimes.com/news/2012/may/15/kyrie-irving-selected-nbas-top-rookie/",
    403
+  ],
+  [
+   "https://formsubmit.co/ajax/rcfwriter@gmail.com",
+   "TimeoutError"
   ],
   [
    "https://www.npr.org/sections/thetwo-way/2015/06/11/413808155/warriors-shooters-break-out-of-slump-to-tie-nba-finals-2-2",
