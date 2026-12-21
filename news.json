@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Cavs win in the clutch, beat Jazz 119-115",
+   "link": "https://www.fearthesword.com/cavs-scores-results/55692/cavs-win-in-the-clutch-beat-jazz-119-115",
+   "date": "2026-12-21T01:32:22.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs vs. Jazz game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55684/cavs-vs-jazz-game-thread",
    "date": "2026-12-20T23:00:00.000Z"
@@ -23,6 +29,12 @@
    "title": "Cavs vs. Jazz: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/55679/cavs-vs-jazz-preview-how-to-watch-odds-and-injury-report",
    "date": "2026-12-20T04:00:00.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Familiar Issue Reappears During Cavs Loss to Pistons in Detroit",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb1M2bVlVcFhoZzY1OU9WckVHVUpBcjhYTE5TU290dC1MQnZzOGY3U2kwTDlwR29EWThGdmhvaThPbXYtQWQzYXpleUJSRGNrV0tKSE51Qi13RTdFUzFsMFB4Vmd0RHBrSjdoZ1ZLVTVYRkI3cW1XaDFiTE0xTE81LTFjaGI4MVJxZGs5Nzh0bEVTYVUtWVZ3X3BtVVBVSDZrSFJJMzJVZEVWdEo5cmVQUWtNR0E?oc=5",
+   "date": "2026-12-19T20:00:01.000Z"
   },
   {
    "src": "The Inside Shot",
@@ -157,22 +169,10 @@
    "date": "2026-12-17T02:51:00.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Cavaliers snap losing streak with 130-112 win over Magic",
-   "link": "https://www.fearthesword.com/cavs-scores-results/55558/cavaliers-snap-losing-streak-with-130-112-win-over-the-magic",
-   "date": "2026-12-17T02:40:37.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Central Notes: Okorie, Boucek, Zubac, Wilson, Cavs",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-okorie-boucek-zubac-wilson-cavs-slump.html",
    "date": "2026-12-16T22:47:28.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Mario Hezonja’s Disappearing Role Raises Questions About Cavaliers’ Crowded Rotation",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRFVXNDllalV3elpXY2JZOGkyekxqOW1CczNDNHZyemtDT0dEZUtVRFYxbEY2NndXSUJUcVJzM3g2dGw0QTBDdUtUUWpiOXo5MkVfdWFVenU3TFFCZENwdEFPSm1KVDFlM0ViRTJfYUNLcjRkTHRnVTNiY3VMcEpVNFkyNE10TDJ1SHA3MkhIY1JnWWFFSEczZnFLX2U4N1NHMkY4OVU4SUYtQ3RjMHpKWlBac1BUODlIT0JzWXR2alo3M0JqVmJJT2FONnl0UUU?oc=5",
-   "date": "2026-12-16T20:00:01.000Z"
   },
   {
    "src": "cleveland.com",
@@ -393,16 +393,16 @@
  "videos": [
   {
    "src": "It's Cavalier Podcast",
-   "title": "REACTION: Cavs vs. Jazz",
+   "title": "Cavs SURVIVE Jazz Thriller! Mitchell Delivers Late | Cavaliers vs Jazz LIVE Reaction",
    "link": "https://www.youtube.com/watch?v=hA_2xUja_Eo",
-   "date": "2026-12-21T01:18:23.000Z",
+   "date": "2026-12-21T02:23:49.000Z",
    "id": "hA_2xUja_Eo"
   },
   {
    "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cavs face the Jazz",
+   "title": "CAVS POSTCAST: Cleveland Cavaliers and Donovan Mitchell DOMINATE 4th to Secure Gutsy Win Over Jazz",
    "link": "https://www.youtube.com/watch?v=2oH5ua7vC7M",
-   "date": "2026-12-20T21:00:59.000Z",
+   "date": "2026-12-21T01:59:36.000Z",
    "id": "2oH5ua7vC7M"
   },
   {
@@ -687,6 +687,27 @@
   }
  ],
  "highlights": [
+  {
+   "src": "Cavs",
+   "title": "Cavs vs Jazz | Donovan Mitchell Highlights | 12.20.2026",
+   "link": "https://www.youtube.com/watch?v=Ad7t9ygP6hU",
+   "date": "2026-12-21T02:08:37.000Z",
+   "id": "Ad7t9ygP6hU"
+  },
+  {
+   "src": "Cavs",
+   "title": "Cavs vs Jazz | Game Highlights | 12.20.2026",
+   "link": "https://www.youtube.com/watch?v=1gERY6kXWyE",
+   "date": "2026-12-21T02:07:42.000Z",
+   "id": "1gERY6kXWyE"
+  },
+  {
+   "src": "NBA",
+   "title": "JAZZ at CAVALIERS | FULL GAME HIGHLIGHTS | December 20, 2026",
+   "link": "https://www.youtube.com/watch?v=dWfqDNTc2hQ",
+   "date": "2026-12-21T01:53:37.000Z",
+   "id": "dWfqDNTc2hQ"
+  },
   {
    "src": "NBA",
    "title": "CAVALIERS at PISTONS | FULL GAME HIGHLIGHTS | December 18, 2026",
