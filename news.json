@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Cavaliers are past moral victories: Watching the Market Dec. 14 – 21",
+   "link": "https://www.fearthesword.com/cavs-analysis/55834/cavs-watching-the-market-cleveland-cavaliers-sam-merrill-donovan-mitchell-jarrett-allen-james-harden-craig-porter-jr",
+   "date": "2026-12-22T17:00:00.000Z"
+  },
+  {
    "src": "The Inside Shot",
    "title": "Game Night Observations: Positive Actions & Important Lineups",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnVklONEpodVRxbDhxX3NkWXNWRVhtTGZEWTJROHl0aVBLb05wNF8wUy1nb2kySnVoeGxCbDhDaVd2ZlRKaDh6cUpPdThtUXZ6QWpGVU9CejY4SG9RR1ppb0gxeW9UT0ZOdnNsa1VNa1ZRQ2swTTl3ag?oc=5",
@@ -89,12 +95,6 @@
    "title": "Player Grades: Cavs vs Jazz – Craig Porter steps up",
    "link": "https://www.fearthesword.com/cavs-analysis/55691/player-grades-cavs-vs-jazz-craig-porter-steps-up",
    "date": "2026-12-21T04:17:07.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs win in the clutch, beat Jazz 119-115",
-   "link": "https://www.fearthesword.com/cavs-scores-results/55692/cavs-win-in-the-clutch-beat-jazz-119-115",
-   "date": "2026-12-21T01:32:22.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -379,6 +379,20 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Sam Merrill Is ON FIRE! Did the Cavs Find Their Starting Lineup Fix?",
+   "link": "https://www.youtube.com/watch?v=4Yd3RuJTHTY",
+   "date": "2026-12-22T16:48:00.000Z",
+   "id": "4Yd3RuJTHTY"
+  },
+  {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "The Cavaliers' defense DOMINATED the Knicks; Cleveland picks up a much-needed win vs. the champs.",
+   "link": "https://www.youtube.com/watch?v=p3Cd5FhbPsI",
+   "date": "2026-12-22T16:45:42.000Z",
+   "id": "p3Cd5FhbPsI"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "REACTION: Cleveland Cavaliers Earn STATEMENT Win Over New York Knicks! | WINNING STREAK?!",
    "link": "https://www.youtube.com/watch?v=v5NO_BmnVKM",
@@ -526,13 +540,6 @@
    "id": "YhhZs2yK4ak"
   },
   {
-   "src": "It's Cavalier Podcast",
-   "title": "Cavs DOMINATE Magic! Is Cleveland Finally Turning a Corner? | LIVE Postgame Reaction",
-   "link": "https://www.youtube.com/watch?v=H4o-nHTdgjk",
-   "date": "2026-12-17T17:44:53.000Z",
-   "id": "H4o-nHTdgjk"
-  },
-  {
    "src": "Ultimate Cleveland Sports Show",
    "title": "Is trading Jarrett Allen or Peyton Watson the shake-up the Cleveland Cavaliers desperately need?",
    "link": "https://www.youtube.com/watch?v=qy4VqcuKUcs",
@@ -615,13 +622,6 @@
    "link": "https://www.youtube.com/watch?v=c5sgQe729us",
    "date": "2026-12-15T16:46:32.000Z",
    "id": "c5sgQe729us"
-  },
-  {
-   "src": "Ultimate Cleveland Sports Show",
-   "title": "Is Tom Thibodeau the RIGHT coach for the Cleveland Cavaliers if Kenny Atkinson is fired?",
-   "link": "https://www.youtube.com/watch?v=ogaYTOCuM_8",
-   "date": "2026-12-15T16:22:46.000Z",
-   "id": "ogaYTOCuM_8"
   },
   {
    "src": "Locked On Cavs - Hit",
