@@ -7341,37 +7341,7 @@
   "status": "final",
   "score": "107-100",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Ben Taylor",
-    "46"
-   ],
-   [
-    "Referee",
-    "Dedric Taylor",
-    "21"
-   ],
-   [
-    "Umpire",
-    "Jenna Reneau",
-    "93"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    31,
-    22,
-    22,
-    32
-   ],
-   "opp": [
-    22,
-    25,
-    19,
-    34
-   ]
-  },
+  "top": "Evan Mobley: 22 pts, 12 reb, 3 ast",
   "out": [
    "Peyton Watson",
    "Nae'Qwan Tomlin"
@@ -7531,7 +7501,38 @@
     "1"
    ]
   ],
-  "top": "Evan Mobley: 22 pts, 12 reb, 3 ast"
+  "qs": {
+   "cle": [
+    31,
+    22,
+    22,
+    32
+   ],
+   "opp": [
+    22,
+    25,
+    19,
+    34
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Ben Taylor",
+    "46"
+   ],
+   [
+    "Referee",
+    "Dedric Taylor",
+    "21"
+   ],
+   [
+    "Umpire",
+    "Jenna Reneau",
+    "93"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-23": {
   "url": "https://www.nba.com/game/cle-vs-was-0022600425/box-score",
