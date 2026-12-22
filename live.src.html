@@ -1360,6 +1360,7 @@ let PIN=null;function pinAnchor(v,A){if(PIN)PIN.stop();if(!window.ResizeObserver
   ['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,stop,{capture:true,passive:true}));const tm=setTimeout(stop,4000);PIN={stop};
   document.querySelectorAll('#view img,#sb img').forEach(im=>{if(!im.complete)im.addEventListener('load',()=>requestAnimationFrame(fix),{once:true})})}
 /* Dec 21 (Luka, mock): "Ask about this game": a smart search with no AI. It reads the question, finds the player or team, the stat and the stretch of the game, and answers from the play-by-play. Anything it doesn't recognize gets example questions instead of a guess */
+const ASK_ON=/[?&]ask=1\b/.test(location.search);
 function askAnswer(q,D,R){
   const plays=(R&&R.plays&&R.plays.length?R.plays:D.plays)||[];const F=D.focus,O=D.other,fHome=F.ha==='home';
   const Q=' '+q.toLowerCase().replace(/[’']/g,"'").replace(/[?!.,]/g,' ').replace(/\s+/g,' ')+' ';const has=re=>re.test(Q);
@@ -1439,7 +1440,7 @@ function renderView(){try{lgSync()}catch(e){}
   if(S.state==='pre'&&!R.plays.length){const c=el('div','card');c.append(el('h2',null,/* Dec 11 (Luka): full team city name */(D.away.loc||D.away.abbr)+' at '+(D.home.loc||D.home.abbr)/* Dec 12 (Luka): city names, Cleveland included */),el('p',null,'Tip-off '+new Date(D.date).toLocaleString([],{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+(D.venue?' · '+D.venue:'')+(D.bc.length?' · '+D.bc.join(', '):'')+'.'),el('p','note pre-n','Team and player stats, lineups, shots, four factors and rotations fill in once the game starts. The page refreshes every 15 seconds during the game.'));v.appendChild(c);
     const opp=D.other;const holder=el('div');holder.appendChild(el('p','note','Loading the scouting report…'));v.appendChild(holder);scoutData(opp.id).then(X=>{if(S.data!==D)return;holder.innerHTML='';holder.appendChild(scoutCard(D,X,opp))});return}
   ({season:vSeason,share:vShare,ast:vAst,team:vTeam,players:vPlayers,lineups:vLuHub,shots:vShots,flow:vFlow,ff:vFF,plays:vPlays})[S.tab](v,D,R);
-  if(!S.season&&S.tab==='team'){try{v.prepend(askCard(D,R))}catch(e){console.warn('ask',e)}}/* Dec 21 (Luka, mock): Ask about this game */
+  /* Dec 21 (Luka): Ask is off on the live site while it's worked on (mock-ask branch); ?ask=1 shows it for testing */if(ASK_ON&&!S.season&&S.tab==='team'){try{v.prepend(askCard(D,R))}catch(e){console.warn('ask',e)}}/* Dec 21 (Luka, mock): Ask about this game */
   /* Nov 14 (Luka): season pages reorganized. Season = results and trends; Team = how they play (Against the league and How fast they play
      move here from Season, under Scoring chances); Lineups = Starters vs bench and Best and worst lineups (moved from Season) */
   if(S.season){const ttl=c=>((c.querySelector('h2')||{}).textContent||'').trim();const MOVE_T=['Against the league','How fast they play','Starters vs bench'],MOVE_L=['Best and worst lineups'];
