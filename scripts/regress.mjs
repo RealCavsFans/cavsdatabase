@@ -62,6 +62,10 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
 /* Nov 13 (Luka): wording rules: these are never hyphenated (Dec 11: time zone too; Dec 19: first round / second round; Dec 21: web addresses are left alone). Nov 22 house style check: every source page, the newsletter and
    share-image scripts, not just the two main pages. Also: no pink (named pinks, or a new light wine tint not already
    approved), no ASCII "->" arrows in what readers see, and no "61.0%"-style zero decimals typed into page text. */
+/* Dec 22: every script must parse; a stray // comment broke fetch-news.mjs for a day and the highlights stopped */
+{ const { execSync } = await import('child_process'); let n = 0;
+  for (const f of execSync('git ls-files "scripts/*.mjs" "scripts/*.js"', { encoding: 'utf8' }).split('\n').filter(Boolean)) { try { execSync('node --check ' + JSON.stringify(f), { stdio: 'pipe' }); n++; } catch (e) { bad('script does not parse: ' + f + ' ' + String(e.stderr || '').split('\n').find(l => /Error/.test(l))); } }
+  ok(n + ' scripts parse'); }
 { const fs2 = await import('fs'), { execSync } = await import('child_process');
   let files = []; try { files = execSync('git ls-files "*.html" "*.mjs" "*.js" "*.css"', { encoding: 'utf8' }).split('\n').filter(f => f && !/^(history|tests|node_modules)\//.test(f) && f !== 'scripts/regress.mjs'); } catch { files = ['index.html', 'live.src.html']; }
   const noComments = s => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/(^|[^:'"`\\])\/\/[^\n]*/g, '$1');
