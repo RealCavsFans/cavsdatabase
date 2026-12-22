@@ -13,6 +13,12 @@
    "date": "2026-12-22T12:50:33.000Z"
   },
   {
+   "src": "cleveland.com",
+   "title": "Why Cleveland can’t survive on jump shots alone",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU084OFFJUEx6WE1URURid0x2ZnU5TzNkMDFwRV9NWFJlamlXTmc5RjFscXcwM2l6dnFaMDF5UnUxTEthLTZrZEc5aUtzQkZtWGhUaFFqcXUyVXlGMVZMN1hKc3pZS3pjS242WDlTVkRJaVJYRF9MejBVLXJfY01YVlJZOEhiclQxTFh0UTJUOGZ5dXd2?oc=5",
+   "date": "2026-12-22T10:30:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Diving deeper into Cavs 107-100 win over Knicks: Sam Merrill transforms Cleveland’s offense",
    "link": "https://www.fearthesword.com/cavs-analysis/55793/cavs-diving-deeper-new-york-knicks-cleveland-cavaliers-donovan-mitchell-james-harden-evan-mobley-sam-merrill",
@@ -254,12 +260,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "Will Evan Mobley ever reach the MVP-caliber level of his Western Conference counterpart?",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSEdja052aUxrYXZEX0Z2NU1rbVlicHRXTnVUMGpqSENLRGJpNUdvcUFnT3gyZVR6R05qaVlDdnVEN09wc2xILVZVc2ZnQjJCOFdJX2RjM211SG12bWhjSkF6cFUyb2pjYnIyVmsxWTZWUUpIZnZiakJrQ2RoaEloaUFXWTRSekFGczNwd2oxeXhFU2FQU3otVzVzS09lb1JVNU1uOVRiVHhnSDJreEhaVVhxTXVQOHhfRlR5UExpNjFTTVNBb09WMVQ0Zw?oc=5",
-   "date": "2026-12-16T18:00:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Victor Wembanyama erupts while Donovan Mitchell fades: Cleveland’s clutch problem is becoming more apparent",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdWZlX1NyUS1POTFsQjAwRHlHM3hFRXJVd0JlbDBHeWY2YURnRTY4bEpVYUFTX1RMNGp1dzlob3VFeU5zVGRSZXNLeE5VSUpPZVphVGJTejROaEV5ZXNOMGxRdGR2N0t6MkQzNUZFRW5jeXpQTUt3am1IRTN6ckZQMzJ2NjlBNU9WOGlxVDZhelZ6Tm9uVXFTcHpwWlJ5dk5TczhacDdxV0Exci1yMnpqUk1NbW5wSnF1LTJIc2stX1Q4U2R5OUxmUWNuRmlkWFpzdGZHNGszdHkyMzBCZS1GWDFxbw?oc=5",
    "date": "2026-12-16T17:00:00.000Z"
@@ -379,6 +379,13 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Sam Merrill GOES OFF! Cavs Beat Knicks 107-100 | LIVE Postgame Reaction",
+   "link": "https://www.youtube.com/watch?v=OtqyOtKB2fI",
+   "date": "2026-12-22T18:34:09.000Z",
+   "id": "OtqyOtKB2fI"
+  },
+  {
    "src": "The Chase Down Podcast",
    "title": "Chase Down Podcast Live, presented by LECOM: Merrill Leads Cavs to Win vs New York",
    "link": "https://www.youtube.com/watch?v=mm_3ALCGuwc",
@@ -412,13 +419,6 @@
    "link": "https://www.youtube.com/watch?v=pWMn_MQR8Vs",
    "date": "2026-12-22T04:36:10.000Z",
    "id": "pWMn_MQR8Vs"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Sam Merrill GOES OFF! Cavs Beat Knicks 107-100 | LIVE Postgame Reaction",
-   "link": "https://www.youtube.com/watch?v=OtqyOtKB2fI",
-   "date": "2026-12-22T03:40:47.000Z",
-   "id": "OtqyOtKB2fI"
   },
   {
    "src": "Locked On Cavs",
