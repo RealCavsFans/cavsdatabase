@@ -1034,6 +1034,7 @@ table.hps:not(.hps-showx) .hps-x,table.hps.hps-showx .hps-c{display:none}table.h
 @media(max-width:640px){table:has(td.ookey) td:first-child:has(.lun),table:has(td.ookey) th:first-child:has(+th){}table:has(.lun):has(td.ookey) td:first-child,table:has(.lun):has(td.ookey) th:first-child{max-width:118px!important;min-width:118px!important;width:118px!important;white-space:normal!important}table:has(.lun):has(td.ookey) .lut{white-space:normal;font-size:.75rem;line-height:1.2}}
 .lut .lu-min{display:block;margin-left:0;font-weight:500}
 /* Dec 12 (Luka): adj. net as a small labeled stat, lined up with the box */.bgx-m{display:none;align-items:baseline;gap:10px;margin:2px 0 14px;font:800 .6875rem var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.bgx-m b{font:800 1.125rem var(--mono);letter-spacing:0}/* Dec 13: the season line breaks cleanly on phones, no dot left hanging */.ph-br{display:none}@media(max-width:640px){.ph-br{display:inline}.ph-dot{display:none}}.oo2 .bgx-m{padding:0 12px}.oo2-s td{overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important;max-width:none!important}@media(max-width:640px){.bgx-m{display:flex}}
+.ask-f{display:flex;gap:8px;margin:6px 0 10px}.ask-i{flex:1;min-width:0;padding:11px 12px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:500 1rem var(--sans);border-radius:0}.ask-i:focus{outline:2px solid #860038;outline-offset:-1px}.ask-b{padding:0 18px;border:0;background:#860038;color:#fff;font:800 .9375rem var(--cond);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.ask-a{margin:4px 0 2px;font:600 1.0625rem/1.45 var(--sans)}.ask-no{font-weight:500;color:var(--muted)}.ask-src{margin:0 0 8px;font:600 .75rem var(--mono);color:var(--muted)}.ask-ex{display:flex;flex-wrap:wrap;gap:6px}.ask-c{padding:6px 10px;border:1px solid var(--line);background:var(--sub);color:var(--fg);font:500 .8125rem var(--sans);cursor:pointer}.ask-c:hover{border-color:#860038}
 </style>
 <script>
 /* Nov 19 (Luka): small sample tag; the words come from CSS so share images and table text don't pick them up */function ssT(t){const e=document.createElement('small');e.className='ss-tag';e.dataset.t=t;return e}
@@ -1356,11 +1357,87 @@ let PIN=null;function pinAnchor(v,A){if(PIN)PIN.stop();if(!window.ResizeObserver
   const stop=()=>{if(!alive)return;alive=false;ro.disconnect();['wheel','touchstart','keydown','pointerdown'].forEach(e=>removeEventListener(e,stop,true));clearTimeout(tm)};
   ['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,stop,{capture:true,passive:true}));const tm=setTimeout(stop,4000);PIN={stop};
   document.querySelectorAll('#view img,#sb img').forEach(im=>{if(!im.complete)im.addEventListener('load',()=>requestAnimationFrame(fix),{once:true})})}
+/* Dec 21 (Luka, mock): "Ask about this game": a smart search with no AI. It reads the question, finds the player or team, the stat and the stretch of the game, and answers from the play-by-play. Anything it doesn't recognize gets example questions instead of a guess */
+function askAnswer(q,D,R){
+  const plays=(R&&R.plays&&R.plays.length?R.plays:D.plays)||[];const F=D.focus,O=D.other,fHome=F.ha==='home';
+  const Q=' '+q.toLowerCase().replace(/[’']/g,"'").replace(/[?!.,]/g,' ').replace(/\s+/g,' ')+' ';const has=re=>re.test(Q);
+  const P=Object.values(D.P||{}).filter(p=>p&&p.name);const tName=id=>id===F.id?'Cavs':(O.loc||O.name),tPos=id=>id===F.id?'Cavs’':(O.loc||O.name)+'’s';const pr=x=>x===1?'1st':x===2?'2nd':x===3?'3rd':x===4?'4th':(x===5?'OT':(x-4)+'OT');
+  /* who */
+  const words=Q.trim().split(' ');let pl=null;
+  for(const p of P){const full=p.name.toLowerCase().replace(/[’']/g,"'").replace(/\./g,''),last=(p.last||p.name.split(' ').slice(-1)[0]).toLowerCase().replace(/\./g,''),first=full.split(' ')[0];const lastCore=full.replace(/ (jr|sr|ii|iii|iv)$/,'').split(' ').slice(-1)[0];
+    if(Q.includes(' '+full+' ')||Q.includes(' '+lastCore+' ')||Q.includes(' '+lastCore+"'s ")||(first.length>3&&Q.includes(' '+first+' ')&&!P.some(o=>o!==p&&o.name.toLowerCase().startsWith(first+' ')))){if(!pl||(p.team===F.id&&pl.team!==F.id))pl=p}}
+  const oppWords=[O.abbr,O.name,O.loc].filter(Boolean).map(x=>x.toLowerCase());
+  let team=null;if(has(/ (cavs|cavaliers|cleveland|cle|we|us|our) /))team=F.id;else if(oppWords.some(w=>Q.includes(' '+w+' ')||Q.includes(' '+w+"'s "))||has(/ (opponents?|opp|they|them|their) /))team=O.id;
+  /* when */
+  let per=null,lab='';const pm=[[/ (1st|first) (quarter|q) | q1 /,1],[/ (2nd|second) (quarter|q) | q2 /,2],[/ (3rd|third) (quarter|q) | q3 /,3],[/ (4th|fourth) (quarter|q) | q4 /,4]];for(const [re,n] of pm)if(has(re)){per=[n];lab='in the '+pr(n)+' quarter'}
+  if(!per&&has(/ (1st|first) half | 1h /)){per=[1,2];lab='in the 1st half'}if(!per&&has(/ (2nd|second) half | 2h /)){per=[3,4];lab='in the 2nd half'}if(!per&&has(/ (overtime|ot) /)){per=[5,6,7,8];lab='in overtime'}
+  const clutch=has(/ (clutch|crunch time|crunch) /);if(clutch)lab='in clutch time (last 5 minutes of the 4th or OT, within 5)';
+  if(has(/ (why|should|would|will|predict|think|better|worse|fault|blame|best player|mvp) /))return null;/* judgment questions: the data can't answer them */
+  const sec=c=>{const m=String(c||'0').match(/(\d+):(\d+(?:\.\d+)?)/);return m?+m[1]*60+ +m[2]:+c||0};
+  let prev=[0,0];const inClutch=new Set();plays.forEach(p=>{const d=Math.abs(prev[0]-prev[1]);if(p.per>=4&&sec(p.clock)<=300&&d<=5)inClutch.add(p);prev=[p.hs,p.as]});
+  const inWin=p=>(per?per.includes(p.per):true)&&(clutch?inClutch.has(p):true);
+  const W=plays.filter(inWin);
+  /* stats from the play-by-play */
+  const tally=(fn)=>{const t={pts:0,fgm:0,fga:0,tpm:0,tpa:0,ftm:0,fta:0,reb:0,oreb:0,dreb:0,ast:0,stl:0,blk:0,tov:0,pf:0};W.forEach(p=>{const ty=p.type||'',tx=p.text||'',a=p.ids||[];
+    if(p.shot){const ft=/Free Throw/i.test(ty),mk=!!p.sc;if(fn(a[0],p.team)){if(ft){t.fta++;if(mk){t.ftm++;t.pts++}}else{t.fga++;if(mk){t.fgm++;t.pts+=p.val||0}if(/three point/i.test(tx)){t.tpa++;if(mk)t.tpm++}}}
+      if(!ft&&mk&&/assists\)/.test(tx)&&a[1]&&fn(a[1],p.team))t.ast++;if(/ blocks /.test(tx)&&a[1]&&fn(a[1],p.team===F.id?O.id:F.id))t.blk++}
+    else if(/Rebound/i.test(ty)){if(a[0]&&fn(a[0],p.team)){t.reb++;/Offensive/i.test(ty)?t.oreb++:t.dreb++}}
+    else if(/Turnover/i.test(ty)){if(fn(a[0],p.team))t.tov++;if(/steals\)/.test(tx)&&a[1]&&fn(a[1],p.team===F.id?O.id:F.id))t.stl++}
+    else if(/Foul/i.test(ty)&&!/Turnover/i.test(ty)&&!/Technical/i.test(ty)){if(a[0]&&fn(a[0],p.team))t.pf++}});return t};
+  const byP=id=>tally((pid)=>pid===id),byT=tid=>tally((pid,tm)=>pid?((D.P[pid]||{}).team===tid):tm===tid);
+  const pct=(m,a)=>a?(100*m/a).toFixed(1).replace(/\.0$/,'')+'%':'–';
+  const STATS=[['pts',/ (points|pts|scored|scoring|score) /,'points'],['tpm',/ (3s|threes|three pointers|three-pointers|3-pointers|3pt|3pm|triples|from three|from 3) /,'3s'],['oreb',/ (offensive rebounds|offensive boards|oreb|o-boards) /,'offensive rebounds'],['dreb',/ (defensive rebounds|dreb) /,'defensive rebounds'],['reb',/ (rebounds|boards|reb|rebs) /,'rebounds'],['ast',/ (assists|ast|dimes) /,'assists'],['stl',/ (steals|stl) /,'steals'],['blk',/ (blocks|blk|blocked shots) /,'blocks'],['tov',/ (turnovers|tov|to|giveaways) /,'turnovers'],['pf',/ (fouls|pf) /,'fouls'],['ftm',/ (free throws|ft|fts|foul shots) /,'free throws'],['fgm',/ (field goals|fg|shooting|shots) /,'shooting']];
+  const st=STATS.find(([,re])=>has(re));const sofar=D.status&&D.status.type&&D.status.type.completed?'':' so far';
+  const sg=(n,w)=>n+' '+(n===1?w.replace(/s$/,''):w);const line=(t)=>`${t.pts} points (${t.fgm}-${t.fga} FG, ${t.tpm}-${t.tpa} 3PT, ${t.ftm}-${t.fta} FT), ${sg(t.reb,'rebounds')}, ${sg(t.ast,'assists')}, ${sg(t.stl,'steals')}, ${sg(t.blk,'blocks')}, ${sg(t.tov,'turnovers')}`;
+  const statTxt=(k,t)=>k==='tpm'?`${t.tpm}-${t.tpa} from three (${pct(t.tpm,t.tpa)})`:k==='ftm'?`${t.ftm}-${t.fta} from the line (${pct(t.ftm,t.fta)})`:k==='fgm'?`${t.fgm}-${t.fga} from the field (${pct(t.fgm,t.fga)}), ${t.tpm}-${t.tpa} from three`:`${t[k]} ${t[k]===1?STATS.find(x=>x[0]===k)[2].replace(/s$/,''):STATS.find(x=>x[0]===k)[2]}`;
+  const scoring=plays.filter(p=>p.sc);const mg=p=>fHome?p.hs-p.as:p.as-p.hs;const ck=c=>{c=String(c||'');if(c.includes(':'))return c.replace(/\.\d+$/,'');const v=Math.floor(+c||0);return '0:'+String(v).padStart(2,'0')};const at=p=>`${pr(p.per)} ${ck(p.clock)}`;
+  /* the score */
+  if(has(/ what('?s| is) the score | score at | halftime score | score at half | score after /)&&!pl){let pt=null,when='';const pq=per&&per.length===1?per[0]:(has(/ half(time)? /)?2:null);
+    if(pq){const ends=plays.filter(p=>p.per===pq);pt=ends[ends.length-1];when=pq===2?'at halftime':'after the '+pr(pq)}else{pt=plays[plays.length-1];when=sofar?'right now':'final'}
+    if(!pt)return null;const c=fHome?pt.hs:pt.as,o=fHome?pt.as:pt.hs;return {a:`${when[0].toUpperCase()+when.slice(1)}: Cavs ${c}, ${O.loc||O.name} ${o}.`}}
+  /* biggest lead */
+  if(has(/ (biggest|largest|max|most) lead /)){let bc=0,bcp=null,bo=0,bop=null;scoring.filter(inWin).forEach(p=>{const m=mg(p);if(m>bc){bc=m;bcp=p}if(-m>bo){bo=-m;bop=p}});
+    return {a:`${bc?`Cavs' biggest lead${lab?' '+lab:''}: ${bc} (${at(bcp)}).`:`The Cavs never led${lab?' '+lab:''}.`} ${bo?`${O.loc||O.name}'s biggest lead: ${bo} (${at(bop)}).`:`${O.loc||O.name} never led${lab?' '+lab:''}.`}`}}
+  /* runs */
+  if(has(/ (run|runs|spurt) /)){let cur=null,pts=0,st0=null,best={},prevO=0;const sc2=scoring.filter(inWin);sc2.forEach(p=>{if(p.team!==cur){cur=p.team;pts=0;st0=p}pts+=p.val||0;const b=best[cur];if(!b||pts>b.pts)best[cur]={pts,from:st0,to:p}});
+    const f=best[F.id],o=best[O.id];return {a:[f?`Cavs' biggest run${lab?' '+lab:''}: ${f.pts}-0 (${at(f.from)} to ${at(f.to)}).`:'',o?`${O.loc||O.name}'s biggest run: ${o.pts}-0 (${at(o.from)} to ${at(o.to)}).`:''].filter(Boolean).join(' ')||'No runs yet.'}}
+  /* lead changes and ties */
+  if(has(/ (lead changes?|times tied|ties|tied) /)){let lc=0,ti=0,last=0;scoring.forEach(p=>{const m=mg(p),s=Math.sign(m);if(s===0)ti++;else{if(last&&s!==last)lc++;last=s}});return {a:`${lc} lead changes and ${ti} ties${sofar}.`}}
+  /* droughts */
+  if(has(/ (drought|without scoring|scoreless|didn't score|went cold) /)){const tid=team||F.id;let lastT=0,lastP=null,best=0,bp=null,bq=null;plays.forEach(p=>{if(p.sc&&p.team===tid){if(p.t-lastT>best){best=p.t-lastT;bp=lastP;bq=p}lastT=p.t;lastP=p}});
+    if(!bq)return null;return {a:`${tPos(tid)} longest stretch without a point: ${Math.floor(best/60)}:${String(Math.round(best%60)).padStart(2,'0')} of game time, ending ${at(bq)}${bp?' (last score before it at '+at(bp)+')':' (from tip-off)'}.`}}
+  /* last basket */
+  if(has(/ last (basket|bucket|score|shot|points?|make|field goal) /)){const l=[...scoring].filter(p=>!team||p.team===team).pop();if(!l)return {a:'No one has scored yet.'};return {a:`${l.text} (${at(l)}).`}}
+  /* bench */
+  if(has(/ bench /)){const tid=team||F.id;const t=tally((pid,tm)=>pid&&(D.P[pid]||{}).team===tid&&!(D.P[pid]||{}).starter);return {a:`${tName(tid)} bench${lab?' '+lab:''}: ${t.pts} points (${t.fgm}-${t.fga} FG), ${t.reb} rebounds, ${t.ast} assists.`}}
+  /* leaders */
+  if(!pl&&has(/ (who|leads|leader|leading|most|top scorer|high man) /)){const k=st?st[0]:'pts';const tids=team?[team]:[F.id,O.id];const rows=P.filter(p=>tids.includes(p.team)).map(p=>[p,byP(p.id)]).filter(([,t])=>(k==='fgm'?t.fga:t[k])>0).sort((a,b)=>k==='fgm'?(b[1].fgm-a[1].fgm||a[1].fga-b[1].fga):b[1][k]-a[1][k]);
+    if(!rows.length)return {a:`No one has any ${st?st[2]:'points'}${lab?' '+lab:''}${sofar}.`};const top=rows.filter(r=>r[1][k]===rows[0][1][k]).slice(0,3);
+    return {a:`${top.map(([p])=>p.name+' ('+tName(p.team)+')').join(', ')} ${top.length>1?'lead':'leads'}${team?' '+(team===F.id?'the Cavs':tName(team)):''}${lab?' '+lab:''} with ${statTxt(k,top[0][1])}. Next: ${rows.slice(top.length,top.length+2).map(([p,t])=>p.name+' '+(k==='fgm'?t.fgm+'-'+t.fga:t[k])).join(', ')||'none'}.`}}
+  /* a player's stat or line */
+  if(pl){const t=byP(pl.id);if(st)return {a:`${pl.name}${lab?' '+lab:''}: ${statTxt(st[0],t)}${sofar}.`};return {a:`${pl.name}${lab?' '+lab:''}${sofar}: ${line(t)}.`}}
+  /* a team's stat or line */
+  if(team||st){const tid=team||F.id,t=byT(tid);if(st)return {a:`${tName(tid)}${lab?' '+lab:''}: ${statTxt(st[0],t)}${sofar}.`};return {a:`${tName(tid)}${lab?' '+lab:''}${sofar}: ${line(t)}.`}}
+  return null}
+function askCard(D,R){let c=S.__askEl;if(!c){c=el('div','card sec ask');head(c,'Ask about this game','Player and team stats, leaders, runs, leads, droughts and more, from the play-by-play');
+    const f=el('form','ask-f');const i=el('input','ask-i');i.type='search';i.placeholder='Ask anything about the game';i.setAttribute('aria-label','Ask about this game');i.autocomplete='off';const b=el('button','ask-b','Ask');b.type='submit';f.append(i,b);
+    const out=el('div','ask-o');out.setAttribute('aria-live','polite');const ex=el('div','ask-ex');c.append(f,out,ex);
+    f.onsubmit=e=>{e.preventDefault();S.__askQ=i.value.trim();askShow()};c.__i=i;c.__out=out;c.__ex=ex;S.__askEl=c}
+  S.__askD=[D,R];askShow();return c}
+function askShow(){const c=S.__askEl;if(!c)return;const [D,R]=S.__askD||[];const q=S.__askQ||'';const out=c.__out,ex=c.__ex;out.innerHTML='';ex.innerHTML='';
+  const L=(D&&D.focus)?Object.values(D.P||{}).filter(p=>p.team===D.focus.id&&p.starter).map(p=>(p.last||p.name.split(' ').pop())):[];const n1=L[0]||'Mitchell',n2=L[1]||'Mobley',opp=D&&D.other?(D.other.loc||D.other.name):'them';
+  const EX=[`How many points does ${n1} have?`,`${n2} rebounds in the 2nd half`,`Who leads in assists?`,`Biggest run`,`Biggest lead`,`Cavs 3s in the 4th quarter`,`Longest drought for ${opp}`,`What was the halftime score?`,`Bench points`,`Last basket`];
+  const chips=list=>{list.forEach(t=>{const b=el('button','ask-c',t);b.type='button';b.onclick=()=>{c.__i.value=t;S.__askQ=t;askShow()};ex.appendChild(b)})};
+  if(!q){chips(EX.slice(0,6));return}
+  let r=null;try{r=askAnswer(q,D,R)}catch(e){console.warn('ask',e)}
+  if(r){out.appendChild(el('p','ask-a',r.a));out.appendChild(el('p','ask-src','From the play-by-play'+(D.status&&D.status.type&&!D.status.type.completed?' · updates with the game':'')));chips(EX.filter(x=>x!==q).sort(()=>0).slice(0,4))}
+  else{out.appendChild(el('p','ask-a ask-no','I can’t answer that one from the game data. Try one of these:'));chips(EX)}}
 function renderView(){try{lgSync()}catch(e){}
   capAnchor();const v=$('view'),D=S.data,R=S.R;{const same=S.__anc&&S.__anc.k===vKey();document.documentElement.classList.toggle('rfx',!!same);if(same)v.style.minHeight=S.__anc.h+'px'}v.innerHTML='';v.classList.toggle('gm',!S.season&&S.tab!=='lineups');v.classList.toggle('gmp',S.tab==='players');/* keep green/red for lineups and for +/- in the box score *//* game view: no green/red on stats for now (Luka, Oct 28) */
   if(S.state==='pre'&&!R.plays.length){const c=el('div','card');c.append(el('h2',null,/* Dec 11 (Luka): full team city name */(D.away.loc||D.away.abbr)+' at '+(D.home.loc||D.home.abbr)/* Dec 12 (Luka): city names, Cleveland included */),el('p',null,'Tip-off '+new Date(D.date).toLocaleString([],{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+(D.venue?' · '+D.venue:'')+(D.bc.length?' · '+D.bc.join(', '):'')+'.'),el('p','note pre-n','Team and player stats, lineups, shots, four factors and rotations fill in once the game starts. The page refreshes every 15 seconds during the game.'));v.appendChild(c);
     const opp=D.other;const holder=el('div');holder.appendChild(el('p','note','Loading the scouting report…'));v.appendChild(holder);scoutData(opp.id).then(X=>{if(S.data!==D)return;holder.innerHTML='';holder.appendChild(scoutCard(D,X,opp))});return}
   ({season:vSeason,share:vShare,ast:vAst,team:vTeam,players:vPlayers,lineups:vLuHub,shots:vShots,flow:vFlow,ff:vFF,plays:vPlays})[S.tab](v,D,R);
+  if(!S.season&&S.tab==='team'){try{v.prepend(askCard(D,R))}catch(e){console.warn('ask',e)}}/* Dec 21 (Luka, mock): Ask about this game */
   /* Nov 14 (Luka): season pages reorganized. Season = results and trends; Team = how they play (Against the league and How fast they play
      move here from Season, under Scoring chances); Lineups = Starters vs bench and Best and worst lineups (moved from Season) */
   if(S.season){const ttl=c=>((c.querySelector('h2')||{}).textContent||'').trim();const MOVE_T=['Against the league','How fast they play','Starters vs bench'],MOVE_L=['Best and worst lineups'];
