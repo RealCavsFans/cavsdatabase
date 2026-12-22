@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "cleveland.com",
+   "title": "Is it ‘getting late early’ for the Cavs? Let’s check some numbers – Terry Pluto",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQek5DaVl6cHR4aG9wS00tYWNObmhPVllOdlhqWjJDeDdHc3NKVmt2Mi1pUTRIOTJjWm55SGFoenlhVWptMk0wLXVuVWZ5U1huNnFLQklBVEpDNGEyQl9zYlRRQkhhQlBvVUtjOHVCenV0ZDlGYmJfRUdudnhCdlZlMU9qekdEZjlEbllvN1JQRGJlVkZ5dC1fZ0Z4dVFjb3FzRjRBZlZWQ0dHbUFIU0c1Mlg1ZlpuSTV0?oc=5",
+   "date": "2026-12-22T17:29:00.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Cavaliers are past moral victories: Watching the Market Dec. 14 – 21",
    "link": "https://www.fearthesword.com/cavs-analysis/55834/cavs-watching-the-market-cleveland-cavaliers-sam-merrill-donovan-mitchell-jarrett-allen-james-harden-craig-porter-jr",
@@ -125,12 +131,6 @@
    "title": "3 Reasons The Cavs Next Game Against The Jazz Is A Must Win",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX2lGODBEUHRPcnNjS19KM01PMDRyX092VkljQTVqdGJWYkREWjduSHZFajhvOUtUT0stNDFPZld5VTlsb3JTQ0pwUWJhclY3VFdWRGNZa0NlbmlWZjZEbGxPUWtYQjNOZVdSNVVLN1JJdGh1NllST3d0azZWQ3E4QzEyMnJOSGNWQjQ1SlpyMS0zX2d4SlpaX0h3bXJCd2Y2ZXFxM2FMdjIyQVFXSVJn?oc=5",
    "date": "2026-12-19T21:41:25.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Familiar Issue Reappears During Cavs Loss to Pistons in Detroit",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb1M2bVlVcFhoZzY1OU9WckVHVUpBcjhYTE5TU290dC1MQnZzOGY3U2kwTDlwR29EWThGdmhvaThPbXYtQWQzYXpleUJSRGNrV0tKSE51Qi13RTdFUzFsMFB4Vmd0RHBrSjdoZ1ZLVTVYRkI3cW1XaDFiTE0xTE81LTFjaGI4MVJxZGs5Nzh0bEVTYVUtWVZ3X3BtVVBVSDZrSFJJMzJVZEVWdEo5cmVQUWtNR0E?oc=5",
-   "date": "2026-12-19T20:00:01.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -260,12 +260,6 @@
   },
   {
    "src": "cleveland.com",
-   "title": "Victor Wembanyama erupts while Donovan Mitchell fades: Cleveland’s clutch problem is becoming more apparent",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdWZlX1NyUS1POTFsQjAwRHlHM3hFRXJVd0JlbDBHeWY2YURnRTY4bEpVYUFTX1RMNGp1dzlob3VFeU5zVGRSZXNLeE5VSUpPZVphVGJTejROaEV5ZXNOMGxRdGR2N0t6MkQzNUZFRW5jeXpQTUt3am1IRTN6ckZQMzJ2NjlBNU9WOGlxVDZhelZ6Tm9uVXFTcHpwWlJ5dk5TczhacDdxV0Exci1yMnpqUk1NbW5wSnF1LTJIc2stX1Q4U2R5OUxmUWNuRmlkWFpzdGZHNGszdHkyMzBCZS1GWDFxbw?oc=5",
-   "date": "2026-12-16T17:00:00.000Z"
-  },
-  {
-   "src": "cleveland.com",
    "title": "Cavs’ biggest offseason signing is raising red flags as they struggle to find his fit — Jimmy Watkins",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcERndU9ZVUJFR204TktxVmVCTXp1OGVQQlJGdERVNExxckJvUGFaZUtURzhIdGFvSHJJNndVaE5rU1hvR2JVUFozb0tvRzRBby1WaWpOWHBkT29mcjNlUlpfY2hmYzlNZ1FTUnNtN3lpRlZxMjc3VDRrX0NwdGxXdV92LXdlRUs5RGREaHlmaUZrYlBBa0Z3V3BBR2g4bEZXYUx0TU1tMVN3N3djamQzSXpB?oc=5",
    "date": "2026-12-16T11:00:00.000Z"
@@ -311,6 +305,12 @@
    "title": "Cavaliers Notes: Mobley, Mitchell, Harden, Allen, Trade Talks",
    "link": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
    "date": "2026-12-14T17:00:25.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "How Donovan Mitchell Was Let Down by His Cavaliers Teammates in Loss to Warriors",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcWcxd3o1WmpiNmFMQUFsaW1mYVAxbzdzRXVyaWt4aGNjd093LVdCbGdOYm9xanpsNkFrUjg3Nkd2Q0t3eDFUdHRjZUl2UXVMal9rdnRtd3RCVFlOYVUteTVQaGFUdGNRb2g2UGJ1dmVZckFER0RaNmI1cVc3THRtM0RDRzBwV1pwbWFaZjF4UG5xQ19Ra0JGalJWZ1IwUmJDTTFPMXdmakY2U2Q5ZHFROVpWUEYtSVFCa1JSSnI3UGx3a09Md3dBMUktSQ?oc=5",
+   "date": "2026-12-13T18:30:00.000Z"
   },
   {
    "src": "Hoops Rumors",
