@@ -15,6 +15,9 @@ const [y1, y2] = CUR_SEASON.split('-'), Y = `${y1}-${+y1 + 1}`;
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 const text = s => s.replace(/<[^>]+>/g, '').replace(/&#0?39;|&#8217;|&rsquo;/g, "'").replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 let old = null; try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
+/* Dec 22: the Monday scheduled task saves a fuller list (two-way contracts, each team's source, accented names). This job is the backup:
+   it leaves that list alone while it's under 8 days old and only writes when the task missed a week. */
+if (old && old.src && old.updated && (Date.now() - new Date(old.updated + 'T12:00:00Z')) < 8 * 864e5) { console.log('capsheets: the scheduled task saved this week\'s list (' + old.updated + '), left as is'); process.exit(0); }
 const out = { season: CUR_SEASON, updated: today, source: 'Capsheets', asOf: {}, teams: {} };
 const bad = [];
 for (const [ab, slug] of Object.entries(T)) {
