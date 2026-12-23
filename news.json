@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Cavs at Wizards: Preview, how to watch, odds, and injury report",
+   "link": "https://www.fearthesword.com/cavs-injury-report/55870/cavs-at-wizards-preview-how-to-watch-odds-and-injury-report",
+   "date": "2026-12-23T16:00:00.000Z"
+  },
+  {
    "src": "Hoops Rumors",
    "title": "Fischer's Latest: Davis, Cavs, Allen, A. Mitchell, H. Jones, Nets",
    "link": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
@@ -119,12 +125,6 @@
    "title": "Three Things: Ugly Wins Count Too",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03Q3k0cFA2WGw2bktaSENuUDJSQkw3UFZUWVduRlc4UGNaOUFlTHZCRHhuYUdTWnFXenNoVktpQ1IxUmVsOWtqYmF2M2ZLbENTUlZpY2ZNcU1zdUdPQ3pXZEthY2ZUX0psR2NmSDZ3bDVxVmF4VVZnSw?oc=5",
    "date": "2026-12-21T12:42:28.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Diving deeper into Cavs ugly victory over Jazz: A win is a win",
-   "link": "https://www.fearthesword.com/cavs-analysis/55694/cavs-diving-deeper-cleveland-cavaliers-utah-jazz-donovan-mitchell-james-harden-evan-mobley",
-   "date": "2026-12-21T05:00:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -385,6 +385,13 @@
  ],
  "videos": [
   {
+   "src": "Ultimate Cleveland Sports Show",
+   "title": "Would a win over the Wizards prove the Cleveland Cavaliers are trending in the right direction?",
+   "link": "https://www.youtube.com/watch?v=WkVKr9DLGEk",
+   "date": "2026-12-23T16:23:24.000Z",
+   "id": "WkVKr9DLGEk"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "Cavs earned this win by controlling the game’s rhythm",
    "link": "https://www.youtube.com/watch?v=cg9UEnrZh3w",
@@ -621,13 +628,6 @@
    "link": "https://www.youtube.com/watch?v=wpIk7vlqQLo",
    "date": "2026-12-15T17:05:24.000Z",
    "id": "wpIk7vlqQLo"
-  },
-  {
-   "src": "Ultimate Cleveland Sports Show",
-   "title": "How can the struggling Cleveland Cavaliers beat Victor Wembanyama and the San Antonio Spurs?",
-   "link": "https://www.youtube.com/watch?v=c5sgQe729us",
-   "date": "2026-12-15T16:46:32.000Z",
-   "id": "c5sgQe729us"
   },
   {
    "src": "Locked On Cavs - Hit",
