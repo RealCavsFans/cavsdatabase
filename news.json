@@ -2,12 +2,6 @@
  "articles": [
   {
    "src": "Fear The Sword",
-   "title": "Jaylon Tyson to miss time with ankle injury",
-   "link": "https://www.fearthesword.com/cavs-news/55883/jaylon-tyson-to-miss-time-with-ankle-injury",
-   "date": "2026-12-23T17:43:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
    "title": "Cavs at Wizards: Preview, how to watch, odds, and injury report",
    "link": "https://www.fearthesword.com/cavs-injury-report/55870/cavs-at-wizards-preview-how-to-watch-odds-and-injury-report",
    "date": "2026-12-23T16:00:00.000Z"
@@ -107,6 +101,12 @@
    "title": "Knicks to be without three important players against Cavs",
    "link": "https://www.fearthesword.com/cavs-injury-report/55758/cavs-new-york-knicks-jalen-brunson-cleveland-cavaliers-miles-mcbride-landry-shamet",
    "date": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs vs. Knicks: Preview, how to watch, odds, and injury report",
+   "link": "https://www.fearthesword.com/cavs-injury-report/55749/cavs-vs-knicks-preview-how-to-watch-odds-and-injury-report",
+   "date": "2026-12-21T16:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -385,6 +385,13 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Jaylon Tyson Injury Update: What’s Gone Wrong With His Cavs Season?",
+   "link": "https://www.youtube.com/watch?v=SVWjA9k8KB0",
+   "date": "2026-12-23T17:58:18.000Z",
+   "id": "SVWjA9k8KB0"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "PREVIEW: Can the Cleveland Cavaliers Build a WINNING STREAK Against the Washington Wizards?!",
    "link": "https://www.youtube.com/watch?v=YhtzooM8h9k",
@@ -530,13 +537,6 @@
    "link": "https://www.youtube.com/watch?v=3Ke3lmebNyE",
    "date": "2026-12-19T23:03:31.000Z",
    "id": "3Ke3lmebNyE"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Cavs Take ANOTHER Step Back! | Cavaliers vs Pistons LIVE Postgame Reaction",
-   "link": "https://www.youtube.com/watch?v=On61pYz4AZc",
-   "date": "2026-12-19T17:34:57.000Z",
-   "id": "On61pYz4AZc"
   },
   {
    "src": "Locked On Cavs",
