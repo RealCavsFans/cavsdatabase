@@ -292,7 +292,16 @@
    "at": "2026-12-23T08:46:10.258Z",
    "second": true,
    "players": 19
+  },
+  "0022600389": {
+   "v": 2,
+   "et": "2026-12-18",
+   "opp": "DET",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
+   "at": "2026-12-23T19:22:26.092Z",
+   "players": 19
   }
  },
- "checked": "2026-12-23T08:46:10.259Z"
+ "checked": "2026-12-23T19:22:26.093Z"
 }
