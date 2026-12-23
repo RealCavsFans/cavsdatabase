@@ -7536,7 +7536,24 @@
  },
  "2026-12-23": {
   "url": "https://www.nba.com/game/cle-vs-was-0022600425/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Kenneth Gardner",
+    "75"
+   ],
+   [
+    "Referee",
+    "Paulina Gajdosz",
+    "76"
+   ],
+   [
+    "Umpire",
+    "Shem Rivera",
+    "55"
+   ]
+  ]
  },
  "2026-12-27": {
   "url": "https://www.nba.com/game/was-vs-cle-0022600447/box-score",
