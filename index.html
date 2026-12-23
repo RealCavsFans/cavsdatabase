@@ -2040,8 +2040,8 @@ requestAnimationFrame(()=>{document.getElementById('fill').style.width=pct(TEAM_
  const h=document.querySelector('#apt thead th.cav');if(h)h.insertAdjacentHTML('beforeend','<span class="apt-cav">Cavs</span>')}
 
 /* injuries — status: Out | Doubtful | Questionable | Probable | Game-time decision */
-const INJ_UPDATED='Dec 22';
-const INJURIES=[["Nae'Qwan Tomlin",'PF','Low back stress reaction','Out'],['Jaylon Tyson','F','Right ankle injury management','Questionable'],['Peyton Watson','F','Low back soreness','Questionable']];
+const INJ_UPDATED='Dec 23';
+const INJURIES=[["Nae'Qwan Tomlin",'PF','Low back stress reaction','Out'],['Jaylon Tyson','F','Right ankle injury management','Out'],['Peyton Watson','F','Low back soreness','Questionable']];
 /* injury lists: Out first, then Doubtful, Questionable, Probable, game-time decisions */
 /* Nov 1: the league's own injury report for the next Cavs game (pdata/injury-report.json, read hourly on game days by
    scripts/injury-report.py). OFFI() resolves to it until the morning after that game (Nov 6: was 3 hours, so statuses fell back to older ones the same night), else null. */
@@ -2065,7 +2065,7 @@ const INJ_ASSIGN=[['Khalifa Diop','C'],['Ernest Udeh Jr.','C']];
 const INJ_CTX={
   "Nae'Qwan Tomlin":{hist:'https://www.salaryswish.com/injury/players/naeqwan-tomlin',diag:'Stress reaction in his back (an early stage of bone stress, before a fracture)',prior:'No prior back listings.',timeline:'Out indefinitely for now'},
   "Peyton Watson":{hist:'https://www.salaryswish.com/injury/players/peyton-watson',diag:'Low back soreness, as listed',prior:'Low back contusion (bruise) with Cleveland after a hard fall against Chicago on Nov 16, 2026. Missed one game (Nov 18 vs. Memphis) and was listed active again on Nov 20.'},
-  "Jaylon Tyson":{hist:'https://www.salaryswish.com/injury/players/jaylon-tyson',diag:'Right ankle injury management, as listed',prior:'Right ankle sprain with Cleveland in late October 2026; ruled out Oct 31 at Milwaukee. Later missed three straight games with a right ankle injury (Nov 16 vs. Chicago, Nov 18 vs. Memphis, Nov 20 vs. Indiana) and was available again Nov 23 vs. Chicago.'}
+  "Jaylon Tyson":{hist:'https://www.salaryswish.com/injury/players/jaylon-tyson',diag:'Right ankle injury management, as listed',timeline:'Out about 7 to 10 days for treatment and rehab on his right ankle, then re-evaluated (team release, Dec 23)',tlShort:'7–10 days',prior:'Right ankle sprain with Cleveland in late October 2026; ruled out Oct 31 at Milwaukee. Later missed three straight games with a right ankle injury (Nov 16 vs. Chicago, Nov 18 vs. Memphis, Nov 20 vs. Indiana) and was available again Nov 23 vs. Chicago.'}
 };
 /* fallback when no peer-reviewed NBA study fits: Hashtag Basketball's NBA injury log (2011–26), typical days out by injury type.
    [cases, typical days out, usual low, usual high]. Picked by INJ_CTX.hb, else matched from the injury text (see injHB). Not peer-reviewed; labeled as such. */
@@ -7216,7 +7216,7 @@ function injBody(inj,diag,prior){const V='D';/* Nov 21 audit: the other mocked b
   if(window.__injV!==1){const B=window.__BOXJ||{};const fin=SCHEDULE.filter(g=>B[g[0]]&&B[g[0]].status==='final').map(g=>g[0]);let miss=0,since=null;for(let k=fin.length-1;k>=0;k--){const o=B[fin[k]].out||[];if(o.includes(n)){miss++;since=fin[k]}else break}
     const today=new Date().toISOString().slice(0,10),nx=SCHEDULE.find(g=>g[0]>=today&&!(B[g[0]]&&B[g[0]].status==='final'));const md=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
     const hb=ty?null:injHB(inj,c);const typ=ty?ty[0]:hb?hb[1][1]+' days':'';
-    const tiles=[[String(miss),miss===1?'game missed':'games missed'],nx?[(nx[2]==='H'?'vs ':'at ')+nx[1],md(nx[0])+' · next game']:null,typ&&typ.length<=14?[typ,'typical time out']:null].filter(Boolean);
+    /* Dec 23 (Luka): when the team gives a time frame, it gets its own tile */const tiles=[[String(miss),miss===1?'game missed':'games missed'],nx?[(nx[2]==='H'?'vs ':'at ')+nx[1],md(nx[0])+' · next game']:null,c.tlShort?[c.tlShort,'team timeline']:null,typ&&typ.length<=14?[typ,'typical time out']:null].filter(Boolean);
     const par=(c.diag||'').match(/\(([^)]+)\)/);const head=c.diag?c.diag.replace(/\s*\([^)]*\)/,''):inj;const gloss=par?par[1].replace(/^./,x=>x.toUpperCase()):'';
     const tlv=tl&&tl!=='No timeline given';
     const pr=String(c.prior||'');const same=pr.split(/Other past listings:/i)[0].trim();const oth='';/* Nov 13 (Luka): related injuries only */
@@ -7230,7 +7230,8 @@ function injBody(inj,diag,prior){const V='D';/* Nov 21 audit: the other mocked b
       if(t0){const span=(end||new Date(tn.getTime()+Math.max(7,(tn-t0)/864e5*.6)*864e5))-t0,pct=Math.max(4,Math.min(end?92:80,(tn-t0)/span*100));const dl=end?Math.ceil((end-tn)/864e5):null;
         h+=`<div style="margin-top:26px">${K('Team timeline')}<div style="position:relative;height:18px;margin:10px 0 0"><div style="position:absolute;left:0;right:0;top:7px;height:4px;background:${end?'#e3e1dc':'repeating-linear-gradient(90deg,#c9ccd1 0 8px,transparent 8px 14px)'}"></div><div style="position:absolute;left:0;top:7px;height:4px;width:${pct}%;background:#860038"></div><i style="position:absolute;left:0;top:2px;width:14px;height:14px;border-radius:50%;background:#860038"></i><i style="position:absolute;left:calc(${pct}% - 7px);top:2px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #860038"></i><i style="position:absolute;right:0;top:${end?2:-6}px;${end?'width:14px;height:14px;border-radius:50%;background:#F2B231':'font:800 28px/1 \'Saira Condensed\',sans-serif;font-style:normal;color:#9aa0a8'}">${end?'':'?'}</i></div>
           <div style="display:flex;justify-content:space-between;margin-top:8px;font:600 16px var(--mono);color:#6b7078"><span>Out ${esc2(md(since))}</span><span style="color:#860038">Today</span><span style="color:${end?'#101419':'#9aa0a8'}">${end?'Return '+esc2(md(end.toISOString().slice(0,10)))+(dl!=null?' · '+dl+(dl===1?' day':' days'):''):'Return date unknown'}</span></div>
-          <div style="font:500 22px/1.35 var(--sans);color:${tlv?'#101419':'#6b7078'};margin-top:12px">${esc2(tl||'No timeline given')}</div></div>`}}
+          <div style="font:500 22px/1.35 var(--sans);color:${tlv?'#101419':'#6b7078'};margin-top:12px">${esc2(tl||'No timeline given')}</div></div>`}
+      else if(tlv)h+=`<div style="margin-top:26px">${K('Team timeline')}<div style="font:500 22px/1.35 var(--sans);color:#101419;margin-top:8px">${esc2(tl)}</div></div>`/* Dec 23: a timeline announced before he's missed a game */}
     h+=`</div></div>`;
     h+=`<div style="margin-top:20px;border-top:2px solid #101419"></div>`;
     if(same||chips.length){h+=`<div style="margin-top:20px">${K('History')}`;if(same)h+=`<div style="font:500 24px/1.4 var(--sans);color:#101419;margin-bottom:16px">${esc2(same)}</div>`;
