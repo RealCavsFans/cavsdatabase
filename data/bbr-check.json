@@ -273,19 +273,6 @@
    "second": true,
    "players": 26
   },
-  "0022600389": {
-   "v": 2,
-   "et": "2026-12-18",
-   "opp": "DET",
-   "status": "diff",
-   "diffs": [
-    "DET: Ron Holland played 16 min on Basketball Reference but isn't in our box score",
-    "DET: Ronald Holland II is in our box score but not on Basketball Reference's"
-   ],
-   "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
-   "at": "2026-12-21T18:10:16.246Z",
-   "players": 19
-  },
   "0022600403": {
    "v": 2,
    "et": "2026-12-20",
