@@ -16,7 +16,9 @@ for (const g of CH.games) {
   const m = /gameId\/(\d+)/.exec(g[6] || ''); if (!g[4] || !m || !box[m[1]]) continue;
   const L = box[m[1]].lines.map(r => ({ n: r[0], min: r[1], pts: r[2], reb: r[3], ast: r[4], stl: r[5], blk: r[6], fgm: r[7], fga: r[8], tpm: r[9], tpa: r[10], ftm: r[11], fta: r[12], hs: HS[r[0]] && fs.existsSync('img/h/' + HS[r[0]] + '.png') ? HS[r[0]] : null }));
   const [wl, sc] = g[4].split(' '), [cs, os] = sc.split('–').map(Number);
-  const done = CH.games.filter(x => x[4] && x[0] <= g[0]), rec = done.filter(x => x[4][0] === 'W').length + '–' + done.filter(x => x[4][0] === 'L').length;
+  /* Dec 23 (Luka): the record of the part of the season this game was in: Tip-Off Tournament through Dec 15, regular season after (Showcase games count there) */
+  const TIP = (/CH_TIP_END='([\d-]+)'/.exec(html) || [])[1] || '2026-12-15', inTip = g[0] <= TIP;
+  const done = CH.games.filter(x => x[4] && x[0] <= g[0] && (x[0] <= TIP) === inTip), rec = done.filter(x => x[4][0] === 'W').length + '–' + done.filter(x => x[4][0] === 'L').length + (inTip ? ' Tip-Off' : ' regular season');
   const cav = new Set([...TW, ...(g[7] || []).map(x => x[0])]);
   const C = L.filter(l => cav.has(l.n)).sort((a, b) => b.pts - a.pts).map(l => ({ ...l, tag: TW.includes(l.n) ? 'TWO-WAY' : 'ASSIGNMENT' }));
   const cats = [['PTS', l => l.pts], ['REB', l => l.reb], ['STOCKS', l => l.stl + l.blk], ['AST', l => l.ast], ['3PM', l => l.tpm]];
