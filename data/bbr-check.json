@@ -301,7 +301,16 @@
    "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
    "at": "2026-12-23T19:22:26.092Z",
    "players": 19
+  },
+  "0022600425": {
+   "v": 2,
+   "et": "2026-12-23",
+   "opp": "WSH",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612230WAS.html",
+   "at": "2026-12-24T15:54:02.345Z",
+   "players": 19
   }
  },
- "checked": "2026-12-23T19:22:26.093Z"
+ "checked": "2026-12-24T15:54:02.346Z"
 }
