@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Cavaliers on SI",
+   "title": "James Harden Becomes Second NBA Player to Crack Top 10 in Points and Assists",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLTc5SnNEUC1MdzhfR1loY0lVaHcxVWxPVlU5VTViSFZMMXNsbmRsNmhWeFN4Y1VsS1pYbTJKVGJpNUJKRnZUTnJRUUhsUTJtWllzOXVIZXczX3I5aHE0LUJNdWFDS3NuN3FXakdnQzVkYlJYTktSeklUejhUTjVHSlMxeTY1VnFrQ3pvZjgyNTBocDQ5cDRBSEdkYUtjTkFIb0VqNVVTamVHY1VRdzNsMFg0cHpLaUZ0NS05QmxDTnRDb2FZSXdyY1hlYkNKQkdXN0E?oc=5",
+   "date": "2026-12-24T00:46:30.000Z"
+  },
+  {
    "src": "Fear The Sword",
    "title": "Cavs vs. Wizards game thread",
    "link": "https://www.fearthesword.com/cavs-game-previews/55868/cavs-vs-wizards-game-thread",
@@ -143,12 +149,6 @@
    "title": "Three Things: Ugly Wins Count Too",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03Q3k0cFA2WGw2bktaSENuUDJSQkw3UFZUWVduRlc4UGNaOUFlTHZCRHhuYUdTWnFXenNoVktpQ1IxUmVsOWtqYmF2M2ZLbENTUlZpY2ZNcU1zdUdPQ3pXZEthY2ZUX0psR2NmSDZ3bDVxVmF4VVZnSw?oc=5",
    "date": "2026-12-21T12:42:28.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "Unexpected Hero Helps Propel Cavs to Crucial Victory Over Jazz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnRrMGZBZWFVd3JQQ3pTVXFocXpPemJZZGhSemY0UnJVS0w4UVVidzNrN2ZFVDQ4eDAxM0lBdlVhYzlyNF9kcEtMbGFiTi1yWVFkSDhnTE9JVkhvSTE3TFYxcHpiUnlOaVJfVzducHM3bzNUQ2FPOUZzMXhNdEhnd2JSdXYxSDVIc3dobnExZVlvUlFwZEF2STkzTlJzVS1TdC1Xc1RlajBtSHAyRDBiemItUQ?oc=5",
-   "date": "2026-12-21T01:48:45.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -391,6 +391,13 @@
  ],
  "videos": [
   {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: The Cleveland Cavaliers CONTINUE Their Win Streak with Road Win over Wizards 125-112",
+   "link": "https://www.youtube.com/watch?v=yLFpVibgEVw",
+   "date": "2026-12-24T02:31:35.000Z",
+   "id": "yLFpVibgEVw"
+  },
+  {
    "src": "It's Cavalier Podcast",
    "title": "REACTION: Cavs vs. Wizards",
    "link": "https://www.youtube.com/watch?v=kpRX35l_Zkc",
@@ -403,13 +410,6 @@
    "link": "https://www.youtube.com/watch?v=gT3PdOxLXlU",
    "date": "2026-12-23T18:42:14.000Z",
    "id": "gT3PdOxLXlU"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cavs Face the Wizards on Christmas Eve Eve",
-   "link": "https://www.youtube.com/watch?v=yLFpVibgEVw",
-   "date": "2026-12-23T18:17:00.000Z",
-   "id": "yLFpVibgEVw"
   },
   {
    "src": "It's Cavalier Podcast",
