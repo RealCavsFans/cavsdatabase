@@ -1,6 +1,12 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Harden and Mitchell combine for 47 points as Cavaliers win 125-112 over Wizards",
+   "link": "https://www.fearthesword.com/cavs-analysis/55908/harden-and-mitchell-combine-for-47-points-as-cavaliers-win-125-112-over-wizards",
+   "date": "2026-12-24T02:59:08.000Z"
+  },
+  {
    "src": "Cavaliers on SI",
    "title": "James Harden Becomes Second NBA Player to Crack Top 10 in Points and Assists",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLTc5SnNEUC1MdzhfR1loY0lVaHcxVWxPVlU5VTViSFZMMXNsbmRsNmhWeFN4Y1VsS1pYbTJKVGJpNUJKRnZUTnJRUUhsUTJtWllzOXVIZXczX3I5aHE0LUJNdWFDS3NuN3FXakdnQzVkYlJYTktSeklUejhUTjVHSlMxeTY1VnFrQ3pvZjgyNTBocDQ5cDRBSEdkYUtjTkFIb0VqNVVTamVHY1VRdzNsMFg0cHpLaUZ0NS05QmxDTnRDb2FZSXdyY1hlYkNKQkdXN0E?oc=5",
@@ -119,12 +125,6 @@
    "title": "Jaylon Tyson being out of Cavs rotation isn’t ‘a long-term thing’",
    "link": "https://www.fearthesword.com/cavs-features-profiles/55782/jaylon-tyson-being-out-of-cavs-rotation-isnt-a-long-term-thing",
    "date": "2026-12-22T00:59:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Knicks game thread",
-   "link": "https://www.fearthesword.com/cavs-game-previews/55772/cavs-vs-knicks-game-thread",
-   "date": "2026-12-22T00:00:00.000Z"
   },
   {
    "src": "cleveland.com",
@@ -392,16 +392,23 @@
  "videos": [
   {
    "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers CONTINUE Their Win Streak with Road Win over Wizards 125-112",
+   "title": "CAVS POSTCAST: TChe leveland Cavaliers WIN Streak GROWS as James Harden and Jarrett Allen Deliver",
    "link": "https://www.youtube.com/watch?v=yLFpVibgEVw",
-   "date": "2026-12-24T02:31:35.000Z",
+   "date": "2026-12-24T02:55:00.000Z",
    "id": "yLFpVibgEVw"
   },
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Win Third Straight, Beat Wizards on the Road",
+   "link": "https://www.youtube.com/watch?v=MDPGCN95hO0",
+   "date": "2026-12-24T02:52:00.000Z",
+   "id": "MDPGCN95hO0"
+  },
+  {
    "src": "It's Cavalier Podcast",
-   "title": "REACTION: Cavs vs. Wizards",
+   "title": "Harden Takes Over! Cavs Beat Wizards 125-112 | LIVE Postgame Reaction",
    "link": "https://www.youtube.com/watch?v=kpRX35l_Zkc",
-   "date": "2026-12-23T23:26:11.000Z",
+   "date": "2026-12-24T02:49:47.000Z",
    "id": "kpRX35l_Zkc"
   },
   {
@@ -679,6 +686,13 @@
   }
  ],
  "highlights": [
+  {
+   "src": "NBA",
+   "title": "CAVALIERS at WIZARDS | FULL GAME HIGHLIGHTS | December 23, 2026",
+   "link": "https://www.youtube.com/watch?v=a0H09IPIdjo",
+   "date": "2026-12-24T02:42:57.000Z",
+   "id": "a0H09IPIdjo"
+  },
   {
    "src": "Cavs",
    "title": "Cavs vs Knicks | Game Highlights | 12.21.2026",
