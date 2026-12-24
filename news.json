@@ -391,18 +391,25 @@
  ],
  "videos": [
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Win Third Straight, Beat Wizards on the Road",
+   "link": "https://www.youtube.com/watch?v=MDPGCN95hO0",
+   "date": "2026-12-24T03:32:49.000Z",
+   "id": "MDPGCN95hO0"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "James Harden Makes HISTORY On Wednesday Night! #clevelandcavaliers #nba",
+   "link": "https://www.youtube.com/watch?v=cOTtcgh70Cw",
+   "date": "2026-12-24T03:32:20.000Z",
+   "id": "cOTtcgh70Cw"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "CAVS POSTCAST: The Cleveland Cavaliers WIN Streak GROWS as James Harden and Jarrett Allen Deliver",
    "link": "https://www.youtube.com/watch?v=yLFpVibgEVw",
    "date": "2026-12-24T02:55:00.000Z",
    "id": "yLFpVibgEVw"
-  },
-  {
-   "src": "The Chase Down Podcast",
-   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Win Third Straight, Beat Wizards on the Road",
-   "link": "https://www.youtube.com/watch?v=MDPGCN95hO0",
-   "date": "2026-12-24T02:52:00.000Z",
-   "id": "MDPGCN95hO0"
   },
   {
    "src": "It's Cavalier Podcast",
@@ -564,13 +571,6 @@
    "link": "https://www.youtube.com/watch?v=WspbHSlavxU",
    "date": "2026-12-19T06:45:07.000Z",
    "id": "WspbHSlavxU"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Defense Gets DESTROYED by the Pistons",
-   "link": "https://www.youtube.com/watch?v=zMKjaUf0o4s",
-   "date": "2026-12-19T03:31:16.000Z",
-   "id": "zMKjaUf0o4s"
   },
   {
    "src": "Ultimate Cleveland Sports Show",
