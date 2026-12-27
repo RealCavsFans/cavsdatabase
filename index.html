@@ -1312,6 +1312,20 @@ tr.mark td,tr.mark.cupm td,.sched tr.mark td,.sched tr.mark.cupm td,.rc3-adv .rc
     </div>
   </div>
 </main>
+<main id="view-terms" hidden>
+  <div class="wrap page">
+    <div class="dim" style="font-size:0.8125rem"><a href="/" data-go="home">Home</a> / <a href="/about" data-go="about">About</a> / Terms</div>
+    <section class="ab2-hero"><div class="ab2-cmd">&gt; cavs_db <span>--terms</span><i class="ab2-cur" aria-hidden="true"></i></div><h1>Terms</h1><p>Plain and short. By using cavsdatabase.com you agree to these. Updated December 27, 2026.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">An independent fan site</h2><p>cavsdatabase.com is run by a fan. It isn’t affiliated with, endorsed by or connected to the Cleveland Cavaliers, the Cleveland Charge, the NBA or the NBA G League.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Names, logos and photos</h2><p>Team names, logos and player photos belong to their owners. They’re used here only to show which team or player a page is about.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">The numbers</h2><p>Stats, salaries, schedules and injury reports come from public sources: the NBA’s own box scores first, then ESPN, Basketball Reference, Capsheets, Spotrac and others, credited where they’re used. They’re updated often, but they can be wrong or out of date. Everything here is provided as is, with no guarantee. Please don’t rely on it for betting or money decisions.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Sharing</h2><p>Share pages and share images freely, with credit to cavsdatabase.com. Please don’t copy the site wholesale or pull it in bulk with automated tools.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Email and alerts</h2><p>The newsletter and alerts are optional, and you can unsubscribe at any time. What’s collected, and what isn’t, is on the <a href="/about" data-go="about">About page</a> under Privacy.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Other sites</h2><p>Links to other sites (box scores, highlights, news) are there for convenience. Those sites have their own terms.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Changes</h2><p>These terms can change. The date at the top says when they last did.</p></section>
+    <section class="ab2-sec"><h2 class="ab2-k">Questions</h2><p>Use the feedback form on the <a href="/about" data-go="about">About page</a>.</p></section>
+  </div>
+</main>
 
 <main id="view-schedule" hidden>
   <div class="wrap page">
@@ -1493,7 +1507,7 @@ tr.mark td,tr.mark.cupm td,.sched tr.mark td,.sched tr.mark.cupm td,.rc3-adv .rc
 <section class="nlft" id="nlft" hidden aria-label="Cavs &amp; Coffee newsletter"><div><div class="t"><b><img src="/nl/icon-mug.png" alt="" width="42" height="32">Cavs <i>&amp;</i> Coffee</b><p><span class="nl-long">Free unfiltered Cavs news the morning after every game (before your second cup).</span><span class="nl-short">Free unfiltered Cavs news the morning after every game.</span></p></div><form action="https://buttondown.com/api/emails/embed-subscribe/cavscoffee" method="post"><input type="email" name="email" required placeholder="you@email.com" aria-label="Your email"><input type="hidden" name="embed" value="1"><button type="submit">Sign me up</button></form></div></section>
 <footer><div class="wrap">
   <span><span class="f-dom">cavsdatabase.com · </span>Independent fan reference. Not affiliated with the <span class="f-long">Cleveland </span>Cavaliers or the NBA.<br><a class="f-rcf" href="https://realcavsfans.com" target="_blank" rel="noopener">Started on RealCavsFans. Thanks for the floor.</a></span>
-  <div class="fright"><a class="ftip" href="/about" data-go="about">About</a> · <a href="/terms">Terms</a><button type="button" class="fcontact" onclick="window.cdbFeedback&&window.cdbFeedback()">Contact</button>
+  <div class="fright"><a class="ftip" href="/about" data-go="about">About</a><a class="ftip" href="/terms" data-go="terms">Terms</a><button type="button" class="fcontact" onclick="window.cdbFeedback&&window.cdbFeedback()">Contact</button>
   <button type="button" class="thm2" id="thm2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button></div>
 </div></footer>
 
@@ -4962,7 +4976,8 @@ const PAGE_META={
  'history':['Cavs History: Every Season, Retired Numbers, Leaders & Draft Picks | Cavs Database','Every Cleveland Cavaliers season since 1970: records, playoff results, coaches and leaders, plus retired numbers, all-time leaders, who wore each number, every draft pick and every head coach.'],
  'media':['Cavs Press Conferences, Highlights & Articles | Cavs Database','The latest Cavs press conferences and highlights from the team’s YouTube channel, plus articles and Recaps from RealCavsFans.com.'],
  'resources':['Best Cavs & NBA Stats, Salary Cap and Draft Sites | Cavs Database','cavs_db approved sites for NBA and Cavs knowledge.'],
- 'about':['About cavs_db: Contact, Tip Jar, Cavs & Coffee | Cavs Database','What cavs_db is, how to reach us, the tip jar, the Cavs & Coffee newsletter and the app.']
+ 'about':['About cavs_db: Contact, Tip Jar, Cavs & Coffee | Cavs Database','What cavs_db is, how to reach us, the tip jar, the Cavs & Coffee newsletter and the app.'],
+ 'terms':['Terms | Cavs Database','The plain-English terms for cavsdatabase.com: an independent fan site, where the numbers come from, sharing and email.']
 };
 /* tip jar: set to the Buy Me a Coffee page address to show the footer link */
 /* player pages: /players/<name> — everything the site knows about one player, built from the same data as the rest of the site */
@@ -5920,7 +5935,7 @@ const sets={G:[['PTS','pts'],['AST','ast'],['REB','reb'],['3PT%','tp'],['FG%','f
   /* Nov 5 (Luka): no sources footnote on player pages */
 }/*@/chunk*/
 
-const BUILT=['home','roster','cap','assets','moves','resources','schedule','staff','video','charge','player','pseason','vs','game-finder','roster-tree','game','history','season','about'];
+const BUILT=['home','roster','cap','assets','moves','resources','schedule','staff','video','charge','player','pseason','vs','game-finder','roster-tree','game','history','season','about','terms'];/* Dec 27 (Luka): Terms is a page of the site, under About */
 /* page titles and descriptions per route (search engines and browser tabs) */
 const ROUTE_ALIAS={video:'media',rcf:'media/rcf'}; /* media/rcf now opens Media scrolled to the articles */
 function routeOf(){let r=location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase();if(/index\.html$/.test(r)||location.protocol==='file:')r='';const h=location.hash.slice(1);if(!r&&h&&(SECTIONS.some(x=>x[0]===h)||ROUTE_ALIAS[h]))r=h;const AL={video:'media',rcf:'media/rcf'};return AL[r]||r||'home'}
@@ -5940,7 +5955,7 @@ function show(route){setTimeout(()=>statsBackChip(route),0);if(route==='home'){c
   if(id==='vs'){if(!renderVs(route.split('/')[1]||'')){id='home';route='home'}}
   else if(id==='players'&&/^\d{4}-\d\d$/.test(route.split('/')[2]||'')){id='pseason';renderPSeason(route.split('/')[1],route.split('/')[2])}
   else if(id==='players'){id='player';if(!PP_VIS||!window.renderPlayer||!renderPlayer(route.split('/')[1]||'')){id='home';route='home'}}
-  const sec=id==='video'?'media':id==='player'||id==='pseason'?'roster':id==='vs'||id==='game-finder'?'history':id==='roster-tree'?'moves':id==='game'?'schedule':id==='season'?'history':id;
+  const sec=id==='video'?'media':id==='player'||id==='pseason'?'roster':id==='vs'||id==='game-finder'?'history':id==='roster-tree'?'moves':id==='game'?'schedule':id==='season'?'history':id==='terms'?'about':id;
   if(!SECTIONS.some(s=>s[0]===sec)){id='home';route='home'}
   runView(id);
   BUILT.forEach(v=>{document.getElementById('view-'+v).hidden=id!==v});
