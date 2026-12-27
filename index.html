@@ -1134,6 +1134,7 @@ tr.mark td,tr.mark.cupm td,.sched tr.mark td,.sched tr.mark.cupm td,.rc3-adv .rc
   </form>
 
 </div></header>
+<script>/* Dec 27 speed: the phone sub-menu's space is held from the first paint, so the page doesn't jump down when it's filled in */if(!/^\/(home)?$/.test(location.pathname))document.currentScript.insertAdjacentHTML('afterend','<nav class="msub" aria-label="Pages"></nav>')</script>
 
 <main id="view-home">
   <h1 class="sr">Cavs Database: a facts-only Cleveland Cavaliers reference</h1>
@@ -2860,11 +2861,14 @@ function openCapSheet(name,grid,home){let sh=document.getElementById('capsheet')
 const VETMIN=['Mario Hezonja','Thomas Bryant'];
 const cb=document.getElementById('capbody');const totals=[0,0,0,0,0];
 const salOf=y=>typeof y==='number'?y:Array.isArray(y)?y[0]:null;
+/* Dec 27 speed: the cap tables are built the first time the Cap page opens, not on every page; the totals other sections read are added up here */
+ROSTER.forEach(([n,p,yrs])=>yrs.forEach((y,i)=>{if(typeof y==='number')totals[i]+=y}));
+onView('cap',()=>{
 ROSTER.forEach(([n,p,yrs,bird,fa,t])=>{
   const tr=el('tr');tr.id='p-'+slug(n);const dead=t==='Dead money';if(dead)tr.className='deadrow';
   const nameTd=el('td','pcell');const cells=[nameTd];
   yrs.forEach((y,i)=>{const td=el('td','r '+(i===0?'cur':'fut'));
-    if(typeof y==='number'){if(i===0)td.append(el('span','vfull',usd(y)),el('span','vshort',usdM(y)));else td.textContent=usdM(y);totals[i]+=y}
+    if(typeof y==='number'){if(i===0)td.append(el('span','vfull',usd(y)),el('span','vshort',usdM(y)));else td.textContent=usdM(y);}
     else if(Array.isArray(y)){const sp=el('span','ov '+(y[1]==='P'?'po':'to'),i===0?usd(y[0]):usdM(y[0]));sp.title=y[1]==='P'?'Player option':'Team option';td.appendChild(sp);totals[i]+=y[0]}
     else if(y){td.appendChild(el('span','fa',y))}
     if(i===0&&VETMIN.includes(n)){const v=el('span','vmb','VM');v.title='Veteran minimum: this is his cap hit, the two-year minimum. He is paid more because of his years in the league, and the NBA reimburses the Cavs the difference.';td.appendChild(v)}
@@ -2972,6 +2976,7 @@ const tw=document.getElementById('twoway');tw.className='xl tw2 twx-g';TWOWAY.fo
   d.append(sm,bx);li.appendChild(d);tw.appendChild(li)});
 {document.getElementById('holds').textContent=HOLDS.map(([n,v])=>n+' '+usdM(v)).join(' · ');
  document.getElementById('holds-tot').textContent=HOLDS.length+' · '+usd(HOLDS.reduce((a,[,v])=>a+v,0))}
+});
 
 /* assets */
 const xitem=(head,sub,val,body)=>{const li=el('li');const d=document.createElement('details');const sm=document.createElement('summary');const l=el('span');l.append(el('b',null,head));if(sub)l.appendChild(el('small',null,sub));sm.appendChild(l);if(val)sm.appendChild(val);d.appendChild(sm);const bx=el('div','xb');body.forEach(([h,t])=>{const p=el('p');if(h)p.appendChild(el('strong',null,h+' '));p.append(t);bx.appendChild(p)});d.appendChild(bx);li.appendChild(d);return li};
@@ -3680,12 +3685,12 @@ const NL_ON=true; /* on since Oct 24: sign-ups collect on Buttondown; nothing is
   if(msg){const t=el('div','nltoast');t.setAttribute('role','status');t.append(msg);const x=el('button',null,'×');x.type='button';x.setAttribute('aria-label','Close');x.onclick=()=>t.remove();t.appendChild(x);document.body.appendChild(t);setTimeout(()=>t.remove(),9000);try{history.replaceState(history.state,'',location.pathname)}catch(_){}}})();
 
 /* phones: compact cap sheet — "61.6" instead of "$61.6M" ($M in the header), "J. Harden", "26–27". Both forms are in the page; CSS picks one by screen width. */
-(function(){const cb=document.getElementById('capbody');const t=cb&&cb.closest('table');if(!t)return;
+onView('cap',()=>{(function(){const cb=document.getElementById('capbody');const t=cb&&cb.closest('table');if(!t)return;
   const sp=(c,tx)=>{const e=document.createElement('span');e.className=c;e.textContent=tx;return e};
   t.querySelectorAll('thead th').forEach((th,i)=>{const n=th.firstChild;if(i===0){th.appendChild(sp('cys',' $M'));return}if(n&&n.nodeType===3){const m=n.textContent.match(/^20(\d\d)–(\d\d)$/);if(m){const f=sp('yl',n.textContent);n.replaceWith(f);f.after(sp('cys',m[1]+'–'+m[2]))}}});
   const w=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);const ns=[];let n;while(n=w.nextNode())if(/\$\d+(?:\.\d+)?[MK]|\$\d{1,3}(?:,\d{3}){2,}/.test(n.textContent)&&!n.parentElement.closest('thead')&&!n.parentElement.closest('.vfull'))ns.push(n);
   ns.forEach(n=>{const fr=document.createDocumentFragment();let last=0;const s=n.textContent;s.replace(/\$(\d+(?:\.\d+)?)M|\$(\d{1,3}(?:,\d{3}){2,})|\$(\d+)K/g,(m,v,d,k,i)=>{if(i>last)fr.append(s.slice(last,i));const dl=n.parentElement.closest('.dlt');fr.append(sp('mf',m),sp('ms',(v||(k?k+'K':(+d.replace(/,/g,'')/1e6).toFixed(1)))+(dl&&v?'M':'')));last=i+m.length;return m});if(last<s.length)fr.append(s.slice(last));n.replaceWith(fr)});
-  t.querySelectorAll('.pbtn').forEach(b=>{const n=b.firstChild;if(!n||n.nodeType!==3)return;const full=n.textContent;const p=full.split(' ');if(p.length<2)return;const f=sp('nf',full);n.replaceWith(f);f.after(sp('ns',p[0][0]+'. '+p.slice(1).join(' ')))})})();
+  t.querySelectorAll('.pbtn').forEach(b=>{const n=b.firstChild;if(!n||n.nodeType!==3)return;const full=n.textContent;const p=full.split(' ');if(p.length<2)return;const f=sp('nf',full);n.replaceWith(f);f.after(sp('ns',p[0][0]+'. '+p.slice(1).join(' ')))})})();});
 /* Cavs & Coffee sign-up above the footer on every page: shows with NL_ON (?nl=footer previews it); hidden once someone signs up */
 (function(){const f=document.getElementById('nlft');if(!f||window.CDB_EMBED)return;let st='';try{st=localStorage.getItem('cdb-nl')||''}catch(_){}
   if((NL_ON||/[?&]nl=footer/.test(location.search))&&st!=='sub')f.hidden=false;f.querySelector('form').addEventListener('submit',()=>{try{localStorage.setItem('cdb-nl','sub')}catch(_){}})})();
@@ -3794,7 +3799,7 @@ setTimeout(function(){const ov=(/[?&]bday=(\d\d-\d\d)/.exec(location.search)||[]
   const MO={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
   const md=(m,d)=>String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0');
   const cake=(target,age,after)=>{if(!target||target.querySelector('.bday'))return;const c=el('span','bday','🎂');c.title='Birthday today'+(age?' · turns '+age:'');c.setAttribute('aria-label',c.title);if(after)after.after(c);else target.appendChild(c)};
-  PLAYERS.forEach(p=>{const b=p[5];if(!b||b.slice(5)!==today)return;const age=yr-+b.slice(0,4);const r=document.getElementById('r-'+slug(p[1]));{const lk=r&&r.querySelector('td.pl a.plink');if(lk)cake(lk.parentElement,age,lk)}});
+  onView('roster',()=>PLAYERS.forEach(p=>{const b=p[5];if(!b||b.slice(5)!==today)return;const age=yr-+b.slice(0,4);const r=document.getElementById('r-'+slug(p[1]));{const lk=r&&r.querySelector('td.pl a.plink');if(lk)cake(lk.parentElement,age,lk)}}));
   document.querySelectorAll('dl.bio-f dt').forEach(dt=>{if(dt.textContent!=='Born')return;const m=/^([A-Za-z]{3})[a-z]*\.? (\d{1,2}), (\d{4})/.exec(dt.nextElementSibling?.textContent||'');if(!m||md(MO[m[1].toLowerCase()],m[2])!==today)return;
     const host=dt.closest('li[id^="s-"],article.co');if(!host)return;cake(host.matches('article')?host.querySelector('h2'):host.querySelector('summary b'),yr-+m[3])})},400);
 /* get the app: real install prompt where the browser offers one (Android/Chrome), otherwise two-line instructions. Hidden once installed. */
@@ -4820,7 +4825,8 @@ const COMBINE={
  'Sam Merrill':[null,null,null,77,null,null,null,null,null,'Crafted'],
  'Craig Porter Jr.':[2023,72.75,null,76,null,null,null,null,null,'Portsmouth Invitational']/* Dec 18 (Luka): 2023 PIT, barefoot (No Ceilings); weight and reach weren't published */
 };
-(function(){
+/* Dec 27 speed: the roster tables are built the first time the Roster page opens */
+onView('roster',()=>{(function(){
   const ftin=v=>{if(v==null)return '—';const f=Math.floor(v/12),i=+(v-f*12).toFixed(2);return f+'′'+i+'″'};
   const htIn=h=>{const m=/^(\d+)-(\d+)$/.exec(h);return m?+m[1]*12+ +m[2]:null};
   const born=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
@@ -4898,7 +4904,7 @@ const COMBINE={
   const pickRv=v=>{document.querySelectorAll('[data-rv]').forEach(x=>x.setAttribute('aria-selected',x.dataset.rv===v?'true':'false'));document.querySelectorAll('[id^="rv-"]').forEach(p=>p.hidden=p.id!=='rv-'+v)};
   document.querySelectorAll('[data-rv]').forEach(b=>b.addEventListener('click',()=>pickRv(b.dataset.rv)));
   if(DEPTH_PICK)pickRv(DEPTH_PICK);
-})();
+})()});
 if(typeof ng!=='undefined'&&ng)add('Next game: '+(ng[2]==='H'?'vs ':'at ')+TEAMS[ng[1]],dayFmt.format(tipOf(ng))+' · '+ng[3]+' PM ET','Game','home','next-h-row','next game play when tip off tonight upcoming schedule');
 PLAYERS.forEach(p=>add(p[1],[p[2],'age '+p[6],p[8],p[9]].filter(Boolean).join(' · '),'Player bio','roster','r-'+slug(p[1]),'height weight wingspan college born age country draft bio measurements'));
 
@@ -6330,7 +6336,7 @@ onView('cap',()=>{(function(){const B=document.getElementById('sm-b');if(!B)retu
     if(k==='stats'){const lv=statsLive();a.href=statsHref();a.dataset.g='stats';a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';a.append(lv?'Live':l);if(lv)a.appendChild(el('i','dot'));bar.appendChild(a);return}
     const g2=k==='home'?'home':FIRST[k];a.href=k==='home'?'/':'/'+g2;a.dataset.go=g2;a.dataset.g=k;a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+I[k]+'</svg>';a.append(l);bar.appendChild(a)});if(STATS_ON)bar.classList.add('six');
   document.body.appendChild(bar);
-  const sub=el('nav','msub');sub.setAttribute('aria-label','Pages');hdr.after(sub);
+  const sub=document.querySelector('body>nav.msub')||el('nav','msub');sub.setAttribute('aria-label','Pages');hdr.after(sub);
   /* red dot: a Cavs game is on (from 10 minutes before tip to about three hours after) */
   const liveNow=()=>{try{const t=Date.now();return SCHEDULE.some(g=>{const tp=tipOf(g).getTime();return t>=tp-10*6e4&&t<=tp+3.2*36e5})}catch(_){return false}};
   let last=null;const paint=()=>{const r=route();const g=grpOf(r);const lv=liveNow();const key=r+'|'+lv;if(key===last)return;last=key;
@@ -7761,7 +7767,7 @@ html body button:has(svg)[title="Share link"]:hover,html body button:has(svg)[ar
 html body button:has(svg)[aria-label*="image" i],html body button:has(svg)[title*="image" i],html body .secx,html body .gm-k .gm-dc,html body .gm-bh>.gm-k .gm-dc,html body .gm-side .block-h.gm-bh>.gm-k .gm-dc.ab-dc{border:0!important;background:transparent!important;box-shadow:none!important;color:var(--wine-ink,#860038)!important;width:28px!important;height:28px!important;min-width:0!important;padding:0!important;border-radius:6px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 html body button:has(svg)[aria-label*="image" i] svg,html body button:has(svg)[title*="image" i] svg,html body .secx svg,html body .gm-dc svg{width:18px!important;height:18px!important;color:inherit!important}
 html body button:has(svg)[aria-label*="image" i]:hover,html body button:has(svg)[title*="image" i]:hover,html body .secx:hover,html body .gm-dc:hover{background:var(--sub,rgba(134,0,56,.06))!important}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body .ln.lock span{background:#A8203C!important}}:root[data-theme=dark] body .ln.lock span{background:#A8203C!important}html body .block-h.hasx:has(>:not(h2):not(.xact)){flex-wrap:wrap!important}</style>
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body .ln.lock span{background:#A8203C!important}}:root[data-theme=dark] body .ln.lock span{background:#A8203C!important}html body .block-h.hasx:has(>:not(h2):not(.xact)){flex-wrap:wrap!important}@media (max-width:760px){nav.msub:empty{min-height:45px;box-sizing:border-box}}</style>
 
 </body>
 </html>
