@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-28T11:01:23.328Z",
+ "checked": "2026-12-28T21:31:54.592Z",
  "total": 1000,
  "broken": [],
  "unsure": [
+  [
+   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Ugboaja_Ejike_cle.jpg",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/nba/teams/Cleveland-Cavaliers/5/Transactions",
+   403
+  ],
   [
    "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Seibutis_Renaldas_dal.jpg",
    403
@@ -12,31 +20,7 @@
    403
   ],
   [
-   "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Ugboaja_Ejike_cle.jpg",
-   403
-  ],
-  [
    "https://basketball.realgm.com/images/nba/4.2/profiles/photos/2006/Gudaitis_Arturas_21.jpg",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/nba/teams/Cleveland-Cavaliers/5/Transactions",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/Ismael-Kamagate/Summary/132958",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/wd/Summary/120",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/wd/Summary/121",
-   403
-  ],
-  [
-   "https://basketball.realgm.com/player/Renaldas-Seibutis/Bio/20",
    403
   ],
   [
@@ -44,7 +28,19 @@
    403
   ],
   [
-   "https://basketball.realgm.com/player/wd/Summary/1639",
+   "https://basketball.realgm.com/player/Ismael-Kamagate/Summary/132958",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/player/Renaldas-Seibutis/Bio/20",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/player/wd/Summary/121",
+   403
+  ],
+  [
+   "https://basketball.realgm.com/player/wd/Summary/120",
    403
   ],
   [
@@ -52,15 +48,19 @@
    403
   ],
   [
+   "https://basketball.realgm.com/player/wd/Summary/1639",
+   403
+  ],
+  [
    "https://dailycaller.com/2010/05/02/lebron-james-wins-mvp-award-in-landslide-vote",
    403
   ],
   [
-   "https://en.wikipedia.org/wiki/List_of_2021%E2%80%9322_NBA_season_transactions",
+   "https://en.wikipedia.org/wiki/List_of_2022%E2%80%9323_NBA_season_transactions",
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/List_of_2022%E2%80%9323_NBA_season_transactions",
+   "https://en.wikipedia.org/wiki/List_of_Cleveland_Cavaliers_head_coaches",
    429
   ],
   [
@@ -80,11 +80,11 @@
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/Milan_Ma%C4%8Dvan",
+   "https://en.wikipedia.org/wiki/Mike_Mitchell_(basketball,_born_1956)",
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/Mike_Mitchell_(basketball,_born_1956)",
+   "https://en.wikipedia.org/wiki/Milan_Ma%C4%8Dvan",
    429
   ],
   [
@@ -93,6 +93,10 @@
   ],
   [
    "https://en.wikipedia.org/wiki/Nick_Mileti",
+   429
+  ],
+  [
+   "https://en.wikipedia.org/wiki/Paul_Silas",
    429
   ],
   [
@@ -108,23 +112,11 @@
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/Ron_Harper",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Shawn_Kemp",
-   429
-  ],
-  [
    "https://en.wikipedia.org/wiki/Stan_Albeck",
    429
   ],
   [
    "https://en.wikipedia.org/wiki/Ted_Stepien",
-   429
-  ],
-  [
-   "https://en.wikipedia.org/wiki/Terry_Furlow",
    429
   ],
   [
@@ -140,12 +132,8 @@
    429
   ],
   [
-   "https://en.wikipedia.org/wiki/World_B._Free",
+   "https://en.wikipedia.org/wiki/Zydrunas_Ilgauskas",
    429
-  ],
-  [
-   "https://formsubmit.co/ajax/rcfwriter@gmail.com",
-   405
   ],
   [
    "https://hoopologyviz.com",
@@ -176,12 +164,16 @@
    403
   ],
   [
+   "https://www.nbadraft.net/players/arturas-gudaitis/",
+   403
+  ],
+  [
    "https://www.nbadraft.net/players/ismael-kamagate/",
    403
   ],
   [
-   "https://www.nbadraft.net/players/arturas-gudaitis/",
-   403
+   "https://formsubmit.co/ajax/rcfwriter@gmail.com",
+   405
   ],
   [
    "https://www.nbadraft.net/players/renaldas-seibutis/",
@@ -189,6 +181,10 @@
   ],
   [
    "https://www.researchgate.net/publication/354350478_Impact_of_Patellar_Tendinopathy_on_Player_Performance_in_the_National_Basketball_Association",
+   403
+  ],
+  [
+   "https://www.spokesman.com/stories/2017/sep/27/its-done-wade-makes-it-official-signs-with-clevela/",
    403
   ],
   [
