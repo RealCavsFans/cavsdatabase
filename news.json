@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "cleveland.com",
+   "title": "Why did Jarrett Allen wear Chuck Taylors in an NBA game? Because he can",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWdUT290UEo4SVpCWTBVMHBtS1ExRktKa2ZxSWl0d2R2T0JfM1REMHlhQzdBaVBMUm92SzZUSnp4eTdwMHVJYlFnNXphUUpnVmk5RDlyQkhRdmV2amF4UWRKYUVsMm5fLU5tQlFIOHdxRlREQkV4bXZIMlBHWW9YYjc5dklrNlEzdnFaZ09xS0xFOGxnUGlibUpEdEZ5Sk8zdnZ5dWRBc1Q5QjVHY2NtVFlhV2g?oc=5",
+   "date": "2026-12-28T16:40:00.000Z"
+  },
+  {
+   "src": "cleveland.com",
    "title": "Our photographers' favorite Cavs shots from 2026",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGF5VVpJT2R3T3B1dFRPM3dnbm5weHNYX2M4RWc2bnZ3WUYyY3hDa2h3ZzM3X085Z0Q0UlRUamNsdkkxVGhYdEp5eVVFenN0UXFRbnRpNFlVeDM4NmQ4SFJaaHF3aGJYbmZ3UzU1SFNBcENyWjFyRWxpQTNIbHZzSU0zREM4ZEZhNTFMb2dNY2ZGS21pZFctakdZZFRDd1FUMkc2emxkLXpuWC1IWkFIRHZtcDh6TmM?oc=5",
    "date": "2026-12-28T16:00:00.000Z"
@@ -11,12 +17,6 @@
    "title": "Three Things: Turning the Corner, Duos and Chucks",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xRDRheG9UWmsyNGdrTVg4T01qUm1RQ2NOS0lPOHRvZlpDMzVsVG15R1VHeXpXVm1EWi1sVWxkWVNZelBySnBSY29tbnozaGlyblVUME10SURGNmxZdnFfeklqRWdOQ1IyRUx4aVlqTXRWUE1sVWcyakxfdFQ2QQ?oc=5",
    "date": "2026-12-28T12:52:29.000Z"
-  },
-  {
-   "src": "cleveland.com",
-   "title": "Why did Jarrett Allen wear Chuck Taylors to an NBA game? Because he can",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWdUT290UEo4SVpCWTBVMHBtS1ExRktKa2ZxSWl0d2R2T0JfM1REMHlhQzdBaVBMUm92SzZUSnp4eTdwMHVJYlFnNXphUUpnVmk5RDlyQkhRdmV2amF4UWRKYUVsMm5fLU5tQlFIOHdxRlREQkV4bXZIMlBHWW9YYjc5dklrNlEzdnFaZ09xS0xFOGxnUGlibUpEdEZ5Sk8zdnZ5dWRBc1Q5QjVHY2NtVFlhV2g?oc=5",
-   "date": "2026-12-28T05:26:00.000Z"
   },
   {
    "src": "Fear The Sword",
@@ -71,12 +71,6 @@
    "title": "Cavs vs. Wizards: preview, odds, injury report, TV",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTTVHRVRIOG1DTFZwX0NWSWtpaU5UdVZLMjlIRExNdENEekFXTGFSbHJVcmwyaklyTnptY0FSNUhhQnhhRER4TTY4akk5Y1hSVUJXVlBwV2VGbnR6VThaVjBwMS1rSXlIei1aSlhRTnhoOTBKY0U1dUVmRGJkZ0U1dHB3Q0xtMjhyR2w1bDVuUlJZR2M?oc=5",
    "date": "2026-12-27T16:02:00.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "X-Factors in the Cleveland Cavaliers Return to Basketball Against the Washington Wizards",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1hpWU9pTUdDZVVQY203Y2RONzNnUnVONF9jUVFVTEx6bkJtcnNjcUIyaU1ocEdQc0ItUEVIWTdFSTZIbHBCdUJFYk5xc3RZWjVKRlU0Y0RKYUhrMWRkNmRWV0V0VFBMUWN0UUpISVVOSEdZR29aQ1FTdG1Jam5ZSlhDU18xMHhpOHctSVY5c3FzZ0JEX1NJa1hrVlkxWEpsa0ZqNk8wUHo?oc=5",
-   "date": "2026-12-27T14:30:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -227,6 +221,12 @@
    "title": "Central Notes: Merrill, Wesley, Siakam, Essengue",
    "link": "https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html",
    "date": "2026-12-22T21:00:19.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "Sam Merrill's Hot Shooting Is Paying Off After Cavaliers' Lineup Change",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNORGJzYWpXMENURzFiLWpzdVpHU0psUDlvczJDd0ZiMEZVeGp2V0FXaG5MX2VPTEg4MkFNVWVMRGp2RG9tTWltOXVuQXpacG9rQzVBelRfalV4M0JsTWFvc2E5LXF3U0pFNkktR3ZjSlRGaE1PU1hWaGZtdTFTWlVvYTJqbHBzOWtYNk5yRVVDWWxyUXpRb1NON1F5UWNJM0FiMm84YWVQT1ZUMHF1NWZxUHdsQzBscTRRRmdn?oc=5",
+   "date": "2026-12-22T17:43:21.000Z"
   },
   {
    "src": "cleveland.com",
