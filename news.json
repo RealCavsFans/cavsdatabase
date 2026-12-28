@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Player Grades: Cavs vs Wizards – Donovan Mitchell pours in 34 points",
+   "link": "https://www.fearthesword.com/cavs-analysis/55944/player-grades-cavs-vs-wizards-donovan-mitchell-pours-in-34-points",
+   "date": "2026-12-28T01:40:14.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Cavs beat Wizards 123-104, win fourth straight behind Harden and Mitchell",
    "link": "https://www.fearthesword.com/cavs-scores-results/55946/cavs-beat-wizards-123-104-win-fourth-straight-behind-harden-and-mitchell",
    "date": "2026-12-28T01:22:21.000Z"
@@ -193,12 +199,6 @@
    "date": "2026-12-23T18:10:00.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Cavs Jaylon Tyson to miss time with ankle injury",
-   "link": "https://www.fearthesword.com/cavs-news/55883/jaylon-tyson-to-miss-time-with-ankle-injury",
-   "date": "2026-12-23T17:43:00.000Z"
-  },
-  {
    "src": "Hoops Rumors",
    "title": "Fischer's Latest: Davis, Cavs, Allen, A. Mitchell, H. Jones, Nets",
    "link": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
@@ -327,17 +327,24 @@
  ],
  "videos": [
   {
+   "src": "The Chase Down Podcast",
+   "title": "Chase Down Podcast Live, presented by LECOM: Cavs Keep Streaking, Beat Wizards",
+   "link": "https://www.youtube.com/watch?v=aVS5yIGvHWA",
+   "date": "2026-12-28T01:57:50.000Z",
+   "id": "aVS5yIGvHWA"
+  },
+  {
    "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: The Cleveland Cavaliers Get Their 19th STRAIGHT WIN Over the Washington Wizards",
+   "title": "CAVS POSTCAST: Cleveland Cavs EXTEND Wizards Win Streak as Donovan Mitchell, James Harden DELIVER",
    "link": "https://www.youtube.com/watch?v=5CIpKTjeYUo",
-   "date": "2026-12-28T01:29:28.000Z",
+   "date": "2026-12-28T01:50:08.000Z",
    "id": "5CIpKTjeYUo"
   },
   {
    "src": "It's Cavalier Podcast",
    "title": "Mitchell & Harden TAKE OVER! Cavs Beat Wizards 123-104 | LIVE Reaction",
    "link": "https://www.youtube.com/watch?v=LdaNj1YJ0rA",
-   "date": "2026-12-27T22:37:50.000Z",
+   "date": "2026-12-28T01:36:16.000Z",
    "id": "LdaNj1YJ0rA"
   },
   {
@@ -531,6 +538,20 @@
   }
  ],
  "highlights": [
+  {
+   "src": "NBA",
+   "title": "WIZARDS at CAVALIERS | FULL GAME HIGHLIGHTS | December 27, 2026",
+   "link": "https://www.youtube.com/watch?v=6zIS7QzvWIk",
+   "date": "2026-12-28T01:48:12.000Z",
+   "id": "6zIS7QzvWIk"
+  },
+  {
+   "src": "Cavs",
+   "title": "Cavs vs Wizards | Game Highlights | 12.27.2026",
+   "link": "https://www.youtube.com/watch?v=z1Cs3ocrv0Y",
+   "date": "2026-12-28T01:41:57.000Z",
+   "id": "z1Cs3ocrv0Y"
+  },
   {
    "src": "Cavs",
    "title": "Cavs at Wizards | Game Highlights | 12.23.2026",

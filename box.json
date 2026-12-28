@@ -7737,37 +7737,7 @@
   "status": "final",
   "score": "123-104",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Brent Barnaky",
-    "36"
-   ],
-   [
-    "Referee",
-    "Sean Corbin",
-    "33"
-   ],
-   [
-    "Umpire",
-    "Simone Jelks",
-    "81"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    30,
-    23,
-    39,
-    31
-   ],
-   "opp": [
-    29,
-    23,
-    20,
-    32
-   ]
-  },
+  "top": "Donovan Mitchell: 34 pts, 4 reb, 5 ast",
   "out": [
    "Jaylon Tyson",
    "Nae'Qwan Tomlin"
@@ -7961,7 +7931,38 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 34 pts, 4 reb, 5 ast"
+  "qs": {
+   "cle": [
+    30,
+    23,
+    39,
+    31
+   ],
+   "opp": [
+    29,
+    23,
+    20,
+    32
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Brent Barnaky",
+    "36"
+   ],
+   [
+    "Referee",
+    "Sean Corbin",
+    "33"
+   ],
+   [
+    "Umpire",
+    "Simone Jelks",
+    "81"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-28": {
   "url": "https://www.nba.com/game/cle-vs-bos-0022600459/box-score",
