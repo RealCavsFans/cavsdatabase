@@ -7966,7 +7966,24 @@
  },
  "2026-12-28": {
   "url": "https://www.nba.com/game/cle-vs-bos-0022600459/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Brent Barnaky",
+    "36"
+   ],
+   [
+    "Referee",
+    "Sean Corbin",
+    "33"
+   ],
+   [
+    "Umpire",
+    "Simone Jelks",
+    "81"
+   ]
+  ]
  },
  "2026-12-31": {
   "url": "https://www.nba.com/game/lac-vs-cle-0022600479/box-score",
