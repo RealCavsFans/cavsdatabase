@@ -2477,6 +2477,43 @@ function pbpShotCards(op){if(!pbpOK())return [];/* op: the Cavs' opponents (what
 function pbpPaceCard(){if(!pbpOK())return null;const T=PBT.T,O=PBT.O;const c=el('div','card sec');head(c,'How fast they play','Average seconds per possession, against every NBA team');const tl=el('div','pbt pbt3');
   [['Offense',T,x=>x.SecondsPerPossOff,-1],['Offense, not counting putbacks',T,x=>x.SecondsExcludingORebsPerPossOff,-1],['Opponents',O,x=>x.SecondsPerPossOff,1]].forEach(([l,src,f,d])=>{const v=f(src.CLE);const x=el('div');x.append(el('b',null,v==null?'–':v.toFixed(1)+'s'),el('span',null,l));const rk=pbr(f,d,src);if(rk)rk.dir=0;/* style, not good or bad: gray */x.insertAdjacentHTML('beforeend',rkEl(rk));tl.appendChild(x)});c.appendChild(tl);
   c.appendChild(el('p','note','Ranks: offense 1st = quickest; opponents 1st = slowest (the Cavs make them work longest). Taking out putbacks shows whether they push the ball or just get quick second chances.'));return c}
+/* Dec 29 (Luka, mock): offensive rebounds by miss for one game (or the period picked): every missed shot, sorted into the five zones, and who got the next rebound. Shaded against the Cavs' own season rate in that zone (one game is too few misses to rank), with counts like "3 of 8" */
+function gameOrebCard(D,R){try{if(S.season)return null;const F=D.focus,O=D.other;if(!F||F.abbr!=='CLE')return null;const plays=(R&&R.plays&&R.plays.length?R.plays:D.plays)||[];if(!plays.length)return null;
+  const zk={};(R.shots||[]).forEach(q=>{if(q.hasXY&&q.zi!=null&&q.text)zk[q.per+'|'+q.clock+'|'+q.text]=q.zi});
+  const C={[F.id]:ZN.map(()=>[0,0]),[O.id]:ZN.map(()=>[0,0])};let pend=null;
+  plays.forEach(p=>{const ty=String(p.type||'');if(p.shot&&!p.sc&&!/free throw/i.test(ty+' '+(p.text||''))){const zi=zk[p.per+'|'+p.clock+'|'+p.text];pend=zi==null?null:{t:p.team,zi};return}
+    if(/rebound/i.test(ty)){if(pend&&C[pend.t]){C[pend.t][pend.zi][1]++;if(p.team===pend.t)C[pend.t][pend.zi][0]++}pend=null;return}
+    if(p.shot||/turnover|end period|end of/i.test(ty))pend=null});
+  const tot=t=>C[t].reduce((a,v)=>a+v[1],0);if(tot(F.id)+tot(O.id)<4)return null;
+  pbpLoad();const PT2=PBT&&PBT.T&&PBT.T.CLE&&(!D.season||PBT.season===D.season)?PBT:null;const sea=(side,z)=>{if(!PT2)return null;const v=(side==='c'?PT2.T.CLE:PT2.O.CLE)['Off'+z+'ReboundPct'];return v==null?null:v*100};
+  const c=el('div','card sec');head(c,'Offensive rebounds by miss',(S.per&&S.per!=='all'?perLabel(S.per)+' · ':'')+'Who got the rebound after each miss, by where it came from');
+  const cw=el('div','oreb-cw');const tg=el('div','oo2-tg oreb-tg');let side='c';const C3c=Math.sqrt(23.75**2-22**2);const f1=v=>(+v).toFixed(1).replace(/\.0$/,'')+'%';
+  const rows=side2=>ZN.map(([z,l],i)=>{const [m,a]=C[side2==='c'?F.id:O.id][i];return {z,l,m,a,v:a?m/a*100:null,av:sea(side2,z)}});
+  const draw=()=>{const rs=rows(side),by={};rs.forEach(r=>by[r.z]=r);
+    const gd=r=>{if(!r||r.v==null||r.av==null||r.a<3)return 0;return (r.v-r.av)*(side==='c'?1:-1)};
+    const col=r=>{const t=Math.max(-1,Math.min(1,gd(r)/15));if(Math.abs(t)<.2)return 'var(--track)';return t>=0?`color-mix(in srgb,${ZR} ${Math.round(45+t*50)}%,var(--card))`:`color-mix(in srgb,${ZG} ${Math.round(45-t*50)}%,var(--card))`};
+    const fc=r=>Math.abs(gd(r))>=7.5?'#fff':'var(--fg)';
+    const Sx=8,W=50*Sx,Hh=36*Sx,x=v=>v*Sx,y=v=>(v+5.25)*Sx;
+    const lab=(r,cx,cy,sm)=>r?`<g style="fill:${fc(r)}"><text x="${cx}" y="${cy}" text-anchor="middle" style="fill:inherit;font:800 ${sm?17:22}px var(--cond)">${r.a?f1(r.v):'–'}</text><text x="${cx}" y="${cy+(sm?12:15)}" text-anchor="middle" style="fill:inherit;font:500 ${sm?9:10.5}px var(--mono)">${r.m} of ${r.a}${!sm&&r.av!=null?' · season '+f1(r.av):''}</text></g>`:'';
+    const arc=`M${x(3)} 0 V${y(C3c)} A${23.75*Sx} ${23.75*Sx} 0 0 0 ${x(47)} ${y(C3c)} V0 Z`,rim=`M${x(20.5)} 0 V${y(0)} A${4.5*Sx} ${4.5*Sx} 0 0 0 ${x(29.5)} ${y(0)} V0 Z`;const ln='stroke="var(--card)" stroke-opacity=".75" stroke-width="1.5" fill="none"';
+    const cr=by.Corner3,cy0=(y(-1.25)-3+y(C3c))/2;const ct=cx=>cr?`<text x="${cx}" y="${cy0}" text-anchor="middle" dominant-baseline="central" style="fill:${fc(cr)};font:700 11px var(--mono)" transform="rotate(-90 ${cx} ${cy0})">${cr.a?f1(cr.v)+' · '+cr.m+' of '+cr.a:'–'}</text>`:'';
+    cw.querySelector('.oreb-svg').innerHTML=`<div class="zchart"><svg viewBox="0 ${y(-1.25)-3} ${W} ${Hh-y(-1.25)+3}" role="img" aria-label="${esc((side==='c'?'Cavs':'Opponents')+' offensive rebounds by miss: '+rs.map(r=>r.l+' '+r.m+' of '+r.a).join('; '))}"><defs><clipPath id="obIn4"><path d="${arc}"/></clipPath></defs>
+     <rect width="${W}" height="${Hh}" style="fill:${col(by.Arc3)}"/><rect x="0" y="0" width="${x(3)}" height="${y(C3c)}" style="fill:${col(cr)}"/><rect x="${x(47)}" y="0" width="${x(3)}" height="${y(C3c)}" style="fill:${col(cr)}"/>
+     <path d="${arc}" style="fill:${col(by.LongMidRange)}"/><circle cx="${x(25)}" cy="${y(0)}" r="${14*Sx}" style="fill:${col(by.ShortMidRange)}" clip-path="url(#obIn4)"/><path d="${rim}" style="fill:${col(by.AtRim)}"/>
+     <g fill="none" style="stroke:var(--card)" stroke-width="2.5"><path d="${arc}"/><circle cx="${x(25)}" cy="${y(0)}" r="${14*Sx}" clip-path="url(#obIn4)"/><path d="${rim}"/></g>
+     <g ${ln}><rect x="${x(17)}" y="0" width="${16*Sx}" height="${19*Sx}"/><path d="M${x(19)} ${19*Sx} A${6*Sx} ${6*Sx} 0 0 0 ${x(31)} ${19*Sx}"/></g>
+     <line x1="${x(22)}" x2="${x(28)}" y1="${y(-1.25)}" y2="${y(-1.25)}" style="stroke:${fc(by.AtRim)}" stroke-width="2.5"/><circle cx="${x(25)}" cy="${y(0)}" r="${0.75*Sx}" fill="none" style="stroke:${fc(by.AtRim)}" stroke-width="2"/>
+     ${lab(by.AtRim,x(25),y(2.4),true)}${lab(by.ShortMidRange,x(25),y(9.8))}${lab(by.LongMidRange,x(25),y(17.6))}${lab(by.Arc3,x(25),y(27.5))}${ct(x(1.5))}${ct(x(48.5))}</svg></div>`;
+    cw.querySelector('.oreb-k').innerHTML=`<span><i style="background:${ZR}"></i>Good for the Cavs</span><span><i style="background:${ZG}"></i>Bad for the Cavs</span><span><i style="background:var(--track)"></i>Near their season rate, or under 3 misses</span><span>${side==='c'?'Cavs rebounds on their own misses':'Opponents’ rebounds on their misses vs the Cavs'}</span>`;
+    [...tg.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===side))};
+  [['c','CAVS'],['o',O.abbr||'OPP']].forEach(([k,l])=>{const b=el('button',null,l);b.type='button';b.dataset.s=k;b.onclick=()=>{side=k;draw()};tg.appendChild(b)});
+  cw.append(tg,el('div','oreb-svg'),el('div','oreb-k'));
+  const t=el('table','zt pbm');t.innerHTML=`<tr><th>After a miss from</th><th>Cavs get it</th><th>${esc(O.abbr||'Opp')} get it</th><th>Cavs season</th></tr>`;const rc=rows('c'),ro=rows('o');
+  const cell=r=>{const td=el('td',null,r.a?f1(r.v):'–');td.appendChild(el('small','fqs2',r.m+' of '+r.a));return td};
+  ZN.forEach(([z,l],i)=>{const tr=el('tr');tr.append(el('td',null,l),cell(rc[i]),cell(ro[i]),el('td',null,rc[i].av==null?'–':f1(rc[i].av)));t.appendChild(tr)});
+  {const sm=L=>L.reduce((a,r)=>[a[0]+r.m,a[1]+r.a],[0,0]);const a=sm(rc),b=sm(ro);const tr=el('tr','tot');const tc=v=>{const td=el('td',null,v[1]?f1(v[0]/v[1]*100):'–');td.appendChild(el('small','fqs2',v[0]+' of '+v[1]));return td};tr.append(el('td',null,'All misses'),tc(a),tc(b),el('td',null,''));t.appendChild(tr)}
+  const g=el('div','oreb-g');const w=el('div','tw');w.appendChild(t);g.append(cw,w);c.appendChild(g);draw();
+  c.appendChild(el('p','note','Every missed shot with a spot on the court, then the next rebound: an offensive rebound or a team rebound for the shooting side counts as theirs. Free throws aren’t counted. Shaded against the Cavs’ season rate in that zone (opponents: the rate the Cavs allow), only where there were 3 or more misses.'));return c}catch(e){console.warn('oreb game',e);return null}}
 function pbpTeamCards(){if(!pbpOK())return [];const T=PBT.T,O=PBT.O,out=[];
   {const c=el('div','card sec');head(c,'Offensive rebounds by miss','Offensive rebound rate by where the miss came from');const t=el('table','zt pbm');t.innerHTML='<tr><th>After a miss from</th><th>Cavs get it</th><th>Opp get it</th><th>NBA avg</th></tr>';
     ZN.forEach(([z,lab])=>{const f=x=>x['Off'+z+'ReboundPct'];const tr=el('tr');const a=el('td',null,pcs(f(T.CLE)));a.insertAdjacentHTML('beforeend',rkEl(pbr(f,1)));const b=el('td',null,pcs(f(O.CLE)));b.insertAdjacentHTML('beforeend',rkEl(pbr(f,-1,O)));const al=Object.values(T).map(f).filter(x=>x!=null);tr.append(el('td',null,lab),a,b,el('td',null,al.length?pcs(al.reduce((x,y)=>x+y,0)/al.length):'–'));t.appendChild(tr)});
@@ -2838,6 +2875,7 @@ function vTeam(v,D,R){
   v.appendChild(contextCard(D,R));
   /* game view: any stretch (only that stretch's plays); the season view uses the period files, which carry the same rows per stretch */
   possXCards(D,R).forEach(x=>v.appendChild(x));
+  {const ob=gameOrebCard(D,R);if(ob)v.appendChild(ob)}/* Dec 29 (Luka, mock) */
   {const hc=halvesCard(D,R);if(hc)v.appendChild(hc)}
   {const tv=tvsCard(D,R);if(tv)v.appendChild(tv)}
 }
@@ -5784,7 +5822,7 @@ function prevPicker(){let w=document.getElementById('prevpk');if(w){w.remove()}w
 html body button:has(svg)[aria-label*="image" i],html body button:has(svg)[title*="image" i],html body .secx,html body .gm-k .gm-dc,html body .gm-bh>.gm-k .gm-dc{border:0!important;background:transparent!important;box-shadow:none!important;color:var(--wine-ink,#860038)!important;width:28px!important;height:28px!important;min-width:0!important;padding:0!important;border-radius:6px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 html body button:has(svg)[aria-label*="image" i] svg,html body button:has(svg)[title*="image" i] svg,html body .secx svg,html body .gm-dc svg{width:18px!important;height:18px!important;color:inherit!important}
 html body button:has(svg)[aria-label*="image" i]:hover,html body button:has(svg)[title*="image" i]:hover,html body .secx:hover,html body .gm-dc:hover{background:var(--sub,rgba(134,0,56,.06))!important}
-[data-theme=dark] #upd button{color:#F2B231!important}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #upd button{color:#F2B231!important}}/* Dec 27: links are gold in dark mode */.sgp-m{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.sgp-m button{font:600 .75rem/1 var(--mono);padding:6px 7px;min-height:28px;background:transparent;color:var(--fg);border:1px solid var(--line);cursor:pointer}.sgp-m button[aria-pressed=true]{background:#860038;border-color:#860038;color:#fff}.zt td.fq{color:var(--fg2);font-size:.92em}.zt td>small.fqs{display:none}.zt td.wl{white-space:nowrap}@media (max-width:600px){.zt td.fq,.zt th.fqh{display:none}.zt td>small.fqs{display:block;color:var(--fg2);font:600 .6875rem/1.2 var(--mono);margin-top:2px}}</style>
+[data-theme=dark] #upd button{color:#F2B231!important}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #upd button{color:#F2B231!important}}/* Dec 27: links are gold in dark mode */.sgp-m{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.sgp-m button{font:600 .75rem/1 var(--mono);padding:6px 7px;min-height:28px;background:transparent;color:var(--fg);border:1px solid var(--line);cursor:pointer}.sgp-m button[aria-pressed=true]{background:#860038;border-color:#860038;color:#fff}.zt td.fq{color:var(--fg2);font-size:.92em}.zt td>small.fqs{display:none}.zt td.wl{white-space:nowrap}@media (max-width:600px){.zt td.fq,.zt th.fqh{display:none}.zt td>small.fqs{display:block;color:var(--fg2);font:600 .6875rem/1.2 var(--mono);margin-top:2px}}.zt td>small.fqs2{display:block;color:var(--fg2);font:600 .6875rem/1.2 var(--mono);margin-top:2px}.zt tr.tot td{font-weight:700}</style>
 <script>/* Nov 22 a11y audit: the season and game views draw their headings on the fly; give the page one heading, names for
    empty header cells and charts named after their card. Changes nothing anyone sees. */
 (function(){let t0=0;const run=()=>{t0=0;const m=document.querySelector('main')||document.body;
