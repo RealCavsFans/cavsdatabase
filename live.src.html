@@ -2232,6 +2232,7 @@ function dtable(id,cols,rows,opt={}){/* Dec 16 (Luka): any long table in the sea
     /* optional: tap a row to open a detail row under it */
     if(opt.onRow&&!r.dnp){tr.classList.add('xr','xrc');tr.tabIndex=0;tr.onclick=e=>{if(e.target.closest('a,button'))return;opt.onRow(r)};tr.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();opt.onRow(r)}}}
     if(opt.expand){tr.classList.add('xr');tr.tabIndex=0;tr.setAttribute('aria-expanded',!!r._open);const go=()=>{opt.toggle(r)};tr.onclick=e=>{if(e.target.closest('a,button'))return;go()};tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};if(r._open&&!r._hid){const x=opt.expand(r);if(Array.isArray(x))x.forEach(t=>tb.appendChild(t));else{const dr=el('tr','xd');const td=el('td');td.colSpan=cols.length;td.appendChild(x);dr.appendChild(td);tb.appendChild(dr)}}}});
+  /* Dec 29 (Luka): sorted by a stat, the small number is the row's place in the list (1st, 2nd…), not the game number; sorted by date it stays the game number */if(st.k&&st.k!=='n'){let q=0;tb.querySelectorAll('tr:not(.gl-avg) i.glno').forEach(e=>{e.textContent=String(++q)})}
   if(opt.foot)tb.appendChild(opt.foot);if(!rs.length){const tr=el('tr');const td=el('td','empty',opt.empty||'Nothing yet.');td.colSpan=cols.length;tr.appendChild(td);tb.appendChild(tr)}
   w.appendChild(tb);
   /* Nov 17 (Luka): long tables show the first opt.lim rows; the rest open with a button under the table */
