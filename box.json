@@ -7969,37 +7969,7 @@
   "status": "final",
   "score": "120-134",
   "result": "L",
-  "refs": [
-   [
-    "Crew chief",
-    "Brent Barnaky",
-    "36"
-   ],
-   [
-    "Referee",
-    "Sean Corbin",
-    "33"
-   ],
-   [
-    "Umpire",
-    "Simone Jelks",
-    "81"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    26,
-    30,
-    37,
-    27
-   ],
-   "opp": [
-    31,
-    29,
-    35,
-    39
-   ]
-  },
+  "top": "Evan Mobley: 21 pts, 8 reb, 5 ast",
   "out": [
    "Jaylon Tyson",
    "Nae'Qwan Tomlin"
@@ -8176,7 +8146,38 @@
     "0"
    ]
   ],
-  "top": "Evan Mobley: 21 pts, 8 reb, 5 ast"
+  "qs": {
+   "cle": [
+    26,
+    30,
+    37,
+    27
+   ],
+   "opp": [
+    31,
+    29,
+    35,
+    39
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Brent Barnaky",
+    "36"
+   ],
+   [
+    "Referee",
+    "Sean Corbin",
+    "33"
+   ],
+   [
+    "Umpire",
+    "Simone Jelks",
+    "81"
+   ]
+  ],
+  "boxSrc": "NBA"
  },
  "2026-12-31": {
   "url": "https://www.nba.com/game/lac-vs-cle-0022600479/box-score",
