@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "src": "Fear The Sword",
+   "title": "Darius Garland could miss his return to Cleveland",
+   "link": "https://www.fearthesword.com/cavs-injury-report/56041/cavs-darius-garland-los-angeles-clippers-cleveland-cavaliers-james-harden",
+   "date": "2026-12-30T23:10:19.000Z"
+  },
+  {
+   "src": "Fear The Sword",
+   "title": "Cavs falling behind in 2027 All-Star voting ballots",
+   "link": "https://www.fearthesword.com/cavs-news/56031/cavs-falling-behind-in-2027-all-star-voting-ballots",
+   "date": "2026-12-30T19:14:16.000Z"
+  },
+  {
    "src": "cleveland.com",
    "title": "Why Draymond Green is unlikely to choose Cleveland as his next stop",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDNkZV9PWmlUYmFXUU0yMnFtN01UcmNXX2Z6UWpUWmw1c1NpWFo3SHUxdVQ2S1R1ekZQU0pkZE5tOFdTbWI1UDlEeHl3SE1ObXREeUlvamFnMjhIMk5VQ3Bfb2hpTHhBU3A0MzhCb0NGTG1NVGc3dk9QdXRWV1l2SFZWU3BxZkNHZGxDUFF2R0RJWkVLTkM5bHQtcjZaSTRLMXpmVkRyVlhaLTVrZ0JUbg?oc=5",
@@ -145,18 +157,6 @@
    "date": "2026-12-28T01:22:21.000Z"
   },
   {
-   "src": "Fear The Sword",
-   "title": "Cavs aren’t worried about a ‘rookie wall’ for Meleek Thomas",
-   "link": "https://www.fearthesword.com/cavs-analysis/55933/cavs-arent-worried-about-a-rookie-wall-for-meleek-thomas",
-   "date": "2026-12-27T23:30:28.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs vs. Wizards game thread",
-   "link": "https://www.fearthesword.com/cavs-game-previews/55417/cavs-vs-wizards-game-thread",
-   "date": "2026-12-27T23:00:00.000Z"
-  },
-  {
    "src": "Cavaliers on SI",
    "title": "Cavaliers Duo Donovan Mitchell and James Harden Finding Form After Rocky Start",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1RzLXNjZDg1aEM2YllsU01iMHQzQi0yQkdEQU56N2I4RkVHNVpiN0N5R2l3TXRyX1NXTzZONktiTFdJRUlaRmJqWUNGSlZ0QVhudkZua01WdGMwU05pajZSYXJBeFlQTGtheEM1UjV1cTBua0ZkM25XUXg2UGFBMWo3YWtBUTMxSXBYdExJUEFfcHNaZE1PcHJ2T1pXUk9Qb0ROc2xOclZYN2R3MUVkWTczUzh0ZzJ3NFdGV1RKdkFYZDFpT3FYXw?oc=5",
@@ -173,12 +173,6 @@
    "title": "Cavs vs. Wizards: preview, odds, injury report, TV",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTTVHRVRIOG1DTFZwX0NWSWtpaU5UdVZLMjlIRExNdENEekFXTGFSbHJVcmwyaklyTnptY0FSNUhhQnhhRER4TTY4akk5Y1hSVUJXVlBwV2VGbnR6VThaVjBwMS1rSXlIei1aSlhRTnhoOTBKY0U1dUVmRGJkZ0U1dHB3Q0xtMjhyR2w1bDVuUlJZR2M?oc=5",
    "date": "2026-12-27T16:02:00.000Z"
-  },
-  {
-   "src": "Cavaliers on SI",
-   "title": "X-Factors in the Cleveland Cavaliers Return to Basketball Against the Washington Wizards",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1hpWU9pTUdDZVVQY203Y2RONzNnUnVONF9jUVFVTEx6bkJtcnNjcUIyaU1ocEdQc0ItUEVIWTdFSTZIbHBCdUJFYk5xc3RZWjVKRlU0Y0RKYUhrMWRkNmRWV0V0VFBMUWN0UUpISVVOSEdZR29aQ1FTdG1Jam5ZSlhDU18xMHhpOHctSVY5c3FzZ0JEX1NJa1hrVlkxWEpsa0ZqNk8wUHo?oc=5",
-   "date": "2026-12-27T14:30:00.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -233,6 +227,12 @@
    "title": "Kevin Durant still feuding with former Cavaliers players about joining Warriors in 2016",
    "link": "https://www.nytimes.com/athletic/7887822/2026/12/24/kevin-durant-warriors-cavaliers-jr-smith-2016/",
    "date": "2026-12-24T19:51:48.000Z"
+  },
+  {
+   "src": "Cavaliers on SI",
+   "title": "How Latest Win Over Wizards Pushes Cavs Into Eastern Conference Playoff Race",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmxrSWpham5GbUgtRFNuU2M5YjdPbndPV1NYRzdUWWh1X2VCNkJFRXF6ZFhTN0NaUnkwQXhxZXFoelFqNVdiMXBJNjlJV2NuaFBBV2pwU0pnNktNb0VjMy1HckVBLTJaOWxfUUJsWThKTi1va0tQTG1icGlGRnJTeUllc2tKSnI3aDFjOTdhNXpNMzFwVExnSEQ4b052R3g4enEtZUpIb1NjVjc0cFg4Z1ZhRGRNNWtqOHdObG1lYml2cUY2MGc?oc=5",
+   "date": "2026-12-24T18:30:00.000Z"
   },
   {
    "src": "cleveland.com",
