@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Diving deeper into Cavs 135-123 win over Clippers: Cleveland has found an identity with starters",
+   "link": "https://www.fearthesword.com/cavs-analysis/56093/cavs-diving-deeper-cleveland-cavaliers-los-angeles-clippers-donovan-mitchell-darius-garland-evan-mobley",
+   "date": "2026-12-31T23:30:14.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Player Grades: Cavs vs Clippers – Donovan Mitchell lights it up",
    "link": "https://www.fearthesword.com/cavs-analysis/56098/player-grades-cavs-vs-clippers-donovan-mitchell-lights-it-up",
    "date": "2026-12-31T22:31:46.000Z"
@@ -119,12 +125,6 @@
    "title": "The big question for the Cavs after the Celtics unmask their worst flaws: Chris Fedor",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkJjTk80SHlSd0dwN1lBaVQ4U01hSE0xN01DakJkbE1MVGFtSUVnRUhXU2RZVGNQeXo3bTVYenNyYmFDYXY5YzVsZDNBRHoycVcyLUs5WDZWMWdua3lNQ0ZOZTNVX3RURDJySEtFdFY2XzJfdU5FYWxvNWUtdXB0ZExVa1pSSFRfLXZlLWgxbGpFRlRaRlRGZnNvREdwaTc5SndSMmxwVXJYOUswWUxER3RSUVZDVF96OFNCbWhwcEd6SUVpd3ZPNlhDM2c3QkE5Z3JtWQ?oc=5",
    "date": "2026-12-29T15:49:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs’ win streak snapped at four with 134-120 loss to Celtics",
-   "link": "https://www.fearthesword.com/cavs-scores-results/55990/cavs-win-streak-snapped-at-four-with-134-120-loss-to-celtics",
-   "date": "2026-12-29T15:07:02.000Z"
   },
   {
    "src": "Cavaliers on SI",
@@ -343,17 +343,24 @@
  "videos": [
   {
    "src": "Locked On Cavs",
-   "title": "CAVS POSTCAST: Cleveland Cavs DOMINATE as Donovan Mitchell Drops 42, Evan Mobley FLIES Past Clippers",
-   "link": "https://www.youtube.com/watch?v=cRrx-5qG4BU",
-   "date": "2026-12-31T22:52:45.000Z",
-   "id": "cRrx-5qG4BU"
+   "title": "Cleveland Cavaliers Staff Are Finding Great Balance in Minutes for Peyton Watson & Meleek Thomas",
+   "link": "https://www.youtube.com/watch?v=Zn0XcJ-9afw",
+   "date": "2026-12-31T23:28:08.000Z",
+   "id": "Zn0XcJ-9afw"
   },
   {
    "src": "It's Cavalier Podcast",
    "title": "Donovan Mitchell EXPLODES for 42 vs. Garland! Cavs vs. Clippers LIVE Reaction",
    "link": "https://www.youtube.com/watch?v=IqMUXQuZ-Tk",
-   "date": "2026-12-31T22:27:30.000Z",
+   "date": "2026-12-31T23:05:41.000Z",
    "id": "IqMUXQuZ-Tk"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "CAVS POSTCAST: Cleveland Cavs DOMINATE as Donovan Mitchell Drops 42, Evan Mobley FLIES Past Clippers",
+   "link": "https://www.youtube.com/watch?v=cRrx-5qG4BU",
+   "date": "2026-12-31T22:52:45.000Z",
+   "id": "cRrx-5qG4BU"
   },
   {
    "src": "Locked On Cavs",
@@ -494,13 +501,6 @@
    "link": "https://www.youtube.com/watch?v=5sCJSxO7cz8",
    "date": "2026-12-29T06:15:09.000Z",
    "id": "5sCJSxO7cz8"
-  },
-  {
-   "src": "Locked On Cavs",
-   "title": "INSTANT REACTION: Cleveland Cavaliers Winning Streak is OVER! #nba #clevelandcavaliers",
-   "link": "https://www.youtube.com/watch?v=SYw-jqD8PHQ",
-   "date": "2026-12-29T04:58:16.000Z",
-   "id": "SYw-jqD8PHQ"
   },
   {
    "src": "It's Cavalier Podcast",
