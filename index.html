@@ -6925,11 +6925,11 @@ const BOLDPP={
    a light window with a tab and a "> cavs --name" command line holding the content, and the status-bar footer */
 const PG_NAME={home:'Home',schedule:'Schedule',roster:'Roster',staff:'Coaches & front office',cap:'Salary cap',assets:'Assets',moves:'Transactions',charge:'Charge',history:'History',media:'Media',resources:'Resources'};
 /* Dec 22 (Luka): the share cards' terminal window: rounded, soft shadow, a light title bar with wine, gold and gray dots, then the label */
-function winDraw(g,x,y,w,h,tb,r,label,S,mono,fz){const rr=()=>{g.beginPath();g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath()};
-  g.save();g.shadowColor='rgba(16,20,25,.10)';g.shadowBlur=26*S;g.shadowOffsetY=10*S;g.fillStyle='#fff';rr();g.fill();g.restore();
-  g.save();rr();g.clip();g.fillStyle='#e9e3d9';g.fillRect(x,y,w,tb);g.fillStyle='#ddd5c8';g.fillRect(x,y+tb-S,w,S);g.restore();
-  const dy=y+tb/2,dr=Math.max(4*S,tb*.16);[['#860038',0],['#F2B231',1],['#c9c1b4',2]].forEach(([c,i])=>{g.fillStyle=c;g.beginPath();g.arc(x+18*S+dr+i*(dr*2+6*S),dy,dr,0,7);g.fill()});
-  g.font=`600 ${fz||13*S}px ${mono}`;g.fillStyle='rgba(16,20,25,.55)';g.textBaseline='middle';g.fillText(label,x+18*S+dr*6+12*S+22*S,dy+S);g.textBaseline='alphabetic'}
+/* Dec 30 (Luka): no title bar or window dots; a plain panel with the command line, the page on the right of that line (like a terminal's right prompt), and a dashed rule under it */
+function winDraw(g,x,y,w,h,tb,r,label,S,mono,fz,co){const y0=y+tb-8*S,h0=h-tb+8*S;r=6*S;const rr=()=>{g.beginPath();g.moveTo(x+r,y0);g.lineTo(x+w-r,y0);g.quadraticCurveTo(x+w,y0,x+w,y0+r);g.lineTo(x+w,y0+h0-r);g.quadraticCurveTo(x+w,y0+h0,x+w-r,y0+h0);g.lineTo(x+r,y0+h0);g.quadraticCurveTo(x,y0+h0,x,y0+h0-r);g.lineTo(x,y0+r);g.quadraticCurveTo(x,y0,x+r,y0);g.closePath()};
+  g.fillStyle='#fff';rr();g.fill();g.strokeStyle='#dfe2e6';g.lineWidth=S;rr();g.stroke();
+  const cy=y+tb+(co||24*S),lb=String(label||'').replace(/^cavs_db · cavs · /,'');g.font=`600 ${fz?fz-5:12*S}px ${mono}`;g.fillStyle='#8a9099';g.textAlign='right';g.fillText(lb,x+w-(fz?24:22*S),cy);g.textAlign='left';
+  g.strokeStyle='#d3d7dc';g.setLineDash([4*S,4*S]);g.beginPath();g.moveTo(x+(fz?24:22*S),cy+(fz?16:12*S));g.lineTo(x+w-(fz?24:22*S),cy+(fz?16:12*S));g.stroke();g.setLineDash([])}
 async function pcFrame(C,o){const S=o.S||2,mono=css('--mono')||'monospace',sans=css('--sans')||'sans-serif',cond='"Saira Condensed",sans-serif';
   const M=28*S,IP=22*S,cw=C.width,ch=C.height,W=Math.max(cw+2*(M+IP),640*S),BM=M+26*S;/* Nov 5 (Luka): banner text and photo/logo sit a little in from the edges */
   const sc=document.createElement('canvas').getContext('2d');
@@ -6939,7 +6939,7 @@ async function pcFrame(C,o){const S=o.S||2,mono=css('--mono')||'monospace',sans=
   const fitT=()=>{sc.font=`800 ${tz}px ${cond}`;return lines.every(t=>sc.measureText(t).width<=room)};
   while(!fitT()&&tz>34*S)tz-=2*S;if(!fitT()){const w=lines[0].split(' ');let best=null;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' ');sc.font=`800 ${tz}px ${cond}`;const m=Math.max(sc.measureText(a).width,sc.measureText(b).width);if(!best||m<best[0])best=[m,[a,b]]}if(best)lines=best[1];while(!fitT()&&tz>24*S)tz-=2*S}
   /* Dec 22 (Luka): the kicker sits on the mark's line, like the game images */const KZ=12*S,top=24*S,mk=22*S,ky=top,ty=top+mk+16*S,SZ=o.sub?15*S:0;const HB=Math.max(ty+lines.length*tz*.98+(SZ?SZ+10*S:0)+24*S,hs&&hs.width&&!isLogo?150*S:0);const GR=5*S;
-  const tabY=HB+GR+18*S,TH=30*S,wy=tabY+TH,CMD=46*S,FB=34*S,wh=CMD+ch+IP,H=wy+wh+16*S+FB;
+  const tabY=HB+GR-4*S,TH=30*S,wy=tabY+TH,CMD=46*S,FB=34*S,wh=CMD+ch+IP,H=wy+wh+16*S+FB;
   const cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');g.fillStyle='#eef0f3';g.fillRect(0,0,W,H);
   const gr=g.createLinearGradient(0,0,W,0);gr.addColorStop(0,'#9a0a45');gr.addColorStop(1,'#6e002e');g.fillStyle=gr;g.fillRect(0,0,W,HB);g.fillStyle='#F2B231';g.fillRect(0,HB,W,GR);
   let hx0=W-BM;if(hs&&hs.width){if(isLogo){const h2=Math.min(HB-48*S,96*S),w2=h2*hs.width/hs.height;hx0=W-BM-w2;g.globalAlpha=.95;g.drawImage(hs,hx0,(HB-h2)/2,w2,h2);g.globalAlpha=1}else{const h2=HB-14*S,w2=h2*hs.width/hs.height;hx0=W-BM-w2+10*S;g.drawImage(hs,hx0,HB-h2,w2,h2)}}
@@ -6974,7 +6974,7 @@ async function ppFrame(C,o){const W=1080,BH=276,GR=8,M=36,FB=58,ty=BH+GR+18,th=3
     /* Dec 22 (Luka): a kicker beside the mark, like every other share card */{const pg=(location.pathname.split('/')[1]||'home').replace(/\.html$/,''),nm=o.kick||((({players:'Players',staff:'Coaches & front office'})[pg]||PG_NAME[pg]||'Cavs')+' · '+new Date().toLocaleDateString('en-US',{month:'short',day:'numeric'}));const kx=X0+34+g.measureText('cavs _db').width+18;g.fillStyle='rgba(255,255,255,.28)';g.fillRect(kx,Y0+4,1.5,24);g.font=`700 15px ${mono}`;if('letterSpacing' in g)g.letterSpacing='2.4px';g.fillStyle='#F2B231';g.fillText(String(nm).toUpperCase(),kx+18,Y0+23);if('letterSpacing' in g)g.letterSpacing='0px'}}
   /* title and the player under it */let tz=92;const T=String(o.title||'').toUpperCase();g.font=`800 ${tz}px ${cond}`;while(g.measureText(T).width>500&&tz>44){tz-=2;g.font=`800 ${tz}px ${cond}`}g.fillStyle='#fff';g.fillText(T,53,190);
   g.font=`600 22px ${sans}`;g.fillStyle='rgba(255,255,255,.85)';g.fillText(o.sub||'',55,235);
-  /* Dec 22 (Luka): the same window as the other share cards */const r=16,wb=H-FB-18;winDraw(g,M,ty,W-2*M,wb-ty,th,r,o.tab,1,mono,19);
+  /* Dec 22 (Luka): the same window as the other share cards */const r=16,wb=H-FB-18;winDraw(g,M,ty,W-2*M,wb-ty,th,r,o.tab,1,mono,19,40);
   g.font=`600 22px ${mono}`;const cy=wy+40;const [c1,...c2]=o.cmd.split(' ');g.fillStyle='#860038';g.fillText(c1+' '+c2[0]+' ',M+24,cy);let cx=M+24+g.measureText(c1+' '+c2[0]+' ').width;g.fillStyle='#6b7078';const rest=c2.slice(1).join(' ');g.fillText(rest,cx,cy);cx+=g.measureText(rest).width+6;g.fillStyle='#860038';g.fillRect(cx,cy-20,12,26);
   /* the card itself, as big as it fits */const top=wy+CMD,avail=wb-14-NH-top,dw=C.width*k,dh=ch;g.imageSmoothingQuality='high';g.drawImage(C,M+20+(IW-dw)/2,top+Math.max(0,(avail-dh)/2),dw,dh);
   /* the note */if(nl.length){let y=wb-22-(nl.length-1)*22;g.fillStyle='#dfe2e6';g.fillRect(M+24,y-34,W-2*M-48,2);nl.forEach((t,i)=>{if(!i){g.font=`600 15px ${mono}`;g.fillStyle='#860038';g.fillText('#',M+24,y)}g.font=`500 15px ${sans}`;g.fillStyle='#5d646c';g.fillText(t,M+46,y+i*22)})}
