@@ -8184,37 +8184,7 @@
   "status": "final",
   "score": "135-123",
   "result": "W",
-  "refs": [
-   [
-    "Crew chief",
-    "Ray Acosta",
-    "54"
-   ],
-   [
-    "Referee",
-    "Eric Dalen",
-    "37"
-   ],
-   [
-    "Umpire",
-    "Brent Haskill",
-    "92"
-   ]
-  ],
-  "qs": {
-   "cle": [
-    35,
-    30,
-    36,
-    34
-   ],
-   "opp": [
-    24,
-    39,
-    22,
-    38
-   ]
-  },
+  "top": "Donovan Mitchell: 42 pts, 3 reb, 9 ast",
   "out": [
    "Jaylon Tyson",
    "Nae'Qwan Tomlin"
@@ -8408,7 +8378,37 @@
     "0"
    ]
   ],
-  "top": "Donovan Mitchell: 42 pts, 3 reb, 9 ast"
+  "qs": {
+   "cle": [
+    35,
+    30,
+    36,
+    34
+   ],
+   "opp": [
+    24,
+    39,
+    22,
+    38
+   ]
+  },
+  "refs": [
+   [
+    "Crew chief",
+    "Ray Acosta",
+    "54"
+   ],
+   [
+    "Referee",
+    "Eric Dalen",
+    "37"
+   ],
+   [
+    "Umpire",
+    "Brent Haskill",
+    "92"
+   ]
+  ]
  },
  "2027-01-02": {
   "url": "https://www.nba.com/game/cle-vs-cha-0022600492/box-score",
