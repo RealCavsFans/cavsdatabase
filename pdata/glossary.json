@@ -454,7 +454,7 @@
    "t": "Can sign an offer from another team, but his team can match it and keep him."
   },
   "Two-way": {
-   "t": "Splits time between the Cavs and the Charge. Can be active for up to 50 NBA games and doesn't count against the cap.",
+   "t": "Splits time between the Cavs and the Charge. Can be active for up to 50 NBA games and doesn't count against the cap. While the Cavs have fewer than 15 standard contracts, their two-ways share 90 active games combined; a 15th standard contract lifts that.",
    "a": [
     "Two-way contract",
     "Two-way contracts",
@@ -591,6 +591,15 @@
   "FT%": {
    "n": "Free throw %",
    "t": "Share of free throws made."
+  },
+  "Under-fifteen games": {
+   "t": "While a team has fewer than 15 standard contracts, its two-ways can be active for 90 games combined (three active in one game count as three). A 15th standard contract stops the count, and each two-way can go up to his own 50.",
+   "a": [
+    "Under-15 rule",
+    "Under 15 rule",
+    "90-game limit",
+    "90 games combined"
+   ]
   }
  }
 }

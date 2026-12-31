@@ -62,6 +62,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
 /* Nov 13 (Luka): wording rules: these are never hyphenated (Dec 11: time zone too; Dec 19: first round / second round; Dec 21: web addresses are left alone). Nov 22 house style check: every source page, the newsletter and
    share-image scripts, not just the two main pages. Also: no pink (named pinks, or a new light wine tint not already
    approved), no ASCII "->" arrows in what readers see, and no "61.0%"-style zero decimals typed into page text. */
+/* Dec 27 (Luka): #EC5560 approved as the dark-mode red (contrast swatch); it reads red, not pink */
 /* Dec 22: every script must parse; a stray // comment broke fetch-news.mjs for a day and the highlights stopped */
 { const { execSync } = await import('child_process'); let n = 0;
   for (const f of execSync('git ls-files "scripts/*.mjs" "scripts/*.js"', { encoding: 'utf8' }).split('\n').filter(Boolean)) { try { execSync('node --check ' + JSON.stringify(f), { stdio: 'pipe' }); n++; } catch (e) { bad('script does not parse: ' + f + ' ' + String(e.stderr || '').split('\n').find(l => /Error/.test(l))); } }
@@ -69,7 +70,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.json.gz')).sort()) 
 { const fs2 = await import('fs'), { execSync } = await import('child_process');
   let files = []; try { files = execSync('git ls-files "*.html" "*.mjs" "*.js" "*.css"', { encoding: 'utf8' }).split('\n').filter(f => f && !/^(history|tests|node_modules)\//.test(f) && f !== 'scripts/regress.mjs'); } catch { files = ['index.html', 'live.src.html']; }
   const noComments = s => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/(^|[^:'"`\\])\/\/[^\n]*/g, '$1');
-  const OKTINT = new Set('f7e6ea f4d6dd e7c6ce f3d9e3 e8c9d3 d98ea6 e9b9c8 f2d5df c98aa3 d08ea2 d9a9b8 e3c4ce ff4d4d ff6b6b ff9b9b'.split(' '));
+  const OKTINT = new Set('f7e6ea f4d6dd e7c6ce f3d9e3 e8c9d3 d98ea6 e9b9c8 f2d5df c98aa3 d08ea2 d9a9b8 e3c4ce ff4d4d ff6b6b ff9b9b ec5560'.split(' '));
   const hsl = h => { const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn; if (!d) return [0, 0, l]; let H = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; H *= 60; if (H < 0) H += 360; return [H, d / (1 - Math.abs(2 * l - 1)), l]; };
   const probs = [];
   for (const f of files) { let t = ''; try { t = fs2.readFileSync(f, 'utf8'); } catch { continue; } const c = noComments(t);

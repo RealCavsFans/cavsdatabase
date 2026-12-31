@@ -273,19 +273,6 @@
    "second": true,
    "players": 26
   },
-  "0022600389": {
-   "v": 2,
-   "et": "2026-12-18",
-   "opp": "DET",
-   "status": "diff",
-   "diffs": [
-    "DET: Ron Holland played 16 min on Basketball Reference but isn't in our box score",
-    "DET: Ronald Holland II is in our box score but not on Basketball Reference's"
-   ],
-   "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
-   "at": "2026-12-21T18:10:16.246Z",
-   "players": 19
-  },
   "0022600403": {
    "v": 2,
    "et": "2026-12-20",
@@ -302,9 +289,49 @@
    "opp": "NY",
    "status": "match",
    "url": "https://www.basketball-reference.com/boxscores/202612210CLE.html",
-   "at": "2026-12-22T16:07:29.551Z",
+   "at": "2026-12-23T08:46:10.258Z",
+   "second": true,
    "players": 19
+  },
+  "0022600389": {
+   "v": 2,
+   "et": "2026-12-18",
+   "opp": "DET",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612180DET.html",
+   "at": "2026-12-23T19:22:26.092Z",
+   "players": 19
+  },
+  "0022600425": {
+   "v": 2,
+   "et": "2026-12-23",
+   "opp": "WSH",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612230WAS.html",
+   "at": "2026-12-25T08:46:09.465Z",
+   "second": true,
+   "players": 19
+  },
+  "0022600447": {
+   "v": 2,
+   "et": "2026-12-27",
+   "opp": "WSH",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612270CLE.html",
+   "at": "2026-12-29T08:46:08.084Z",
+   "second": true,
+   "players": 21
+  },
+  "0022600459": {
+   "v": 2,
+   "et": "2026-12-28",
+   "opp": "BOS",
+   "status": "match",
+   "url": "https://www.basketball-reference.com/boxscores/202612280BOS.html",
+   "at": "2026-12-30T08:46:06.126Z",
+   "second": true,
+   "players": 21
   }
  },
- "checked": "2026-12-22T16:07:29.551Z"
+ "checked": "2026-12-30T08:46:06.127Z"
 }
