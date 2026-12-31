@@ -8181,7 +8181,24 @@
  },
  "2026-12-31": {
   "url": "https://www.nba.com/game/lac-vs-cle-0022600479/box-score",
-  "status": "scheduled"
+  "status": "scheduled",
+  "refs": [
+   [
+    "Crew chief",
+    "Ray Acosta",
+    "54"
+   ],
+   [
+    "Referee",
+    "Eric Dalen",
+    "37"
+   ],
+   [
+    "Umpire",
+    "Brent Haskill",
+    "92"
+   ]
+  ]
  },
  "2027-01-02": {
   "url": "https://www.nba.com/game/cle-vs-cha-0022600492/box-score",
