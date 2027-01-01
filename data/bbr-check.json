@@ -331,7 +331,15 @@
    "at": "2026-12-30T08:46:06.126Z",
    "second": true,
    "players": 21
+  },
+  "0022600479": {
+   "v": 2,
+   "et": "2026-12-31",
+   "opp": "LAC",
+   "status": "missing",
+   "url": "https://www.basketball-reference.com/boxscores/202612310CLE.html",
+   "at": "2027-01-01T08:46:18.313Z"
   }
  },
- "checked": "2026-12-30T08:46:06.127Z"
+ "checked": "2027-01-01T08:46:18.314Z"
 }
