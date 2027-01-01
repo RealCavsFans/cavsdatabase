@@ -2,6 +2,12 @@
  "articles": [
   {
    "src": "Fear The Sword",
+   "title": "Darius Garland acknowledges trade from Cavs was ‘right decision’ for everyone",
+   "link": "https://www.fearthesword.com/cavs-features-profiles/56138/cavs-darius-garland-los-angeles-clippers-cleveland-cavlaiers-james-harden-donovan-mitchell",
+   "date": "2027-01-01T01:00:00.000Z"
+  },
+  {
+   "src": "Fear The Sword",
    "title": "Max Strus feels like the Cavs ‘gave up’ on him",
    "link": "https://www.fearthesword.com/cavs-features-profiles/56126/cavs-max-strus-los-angeles-clippers-cleveland-cavaliers-darius-garland-donovan-mitchell-peyton-watson",
    "date": "2027-01-01T00:04:58.000Z"
@@ -71,12 +77,6 @@
    "title": "Why Cavs are in a ‘quandary’ when it comes to standout rookie",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1BwN3NtMDd3bHg4dDFKT0Y5OTFKVUxkcTFDcU5YYzFDajRST3NtWFdsZWQ5UWctei1RNDZ4M2xSWGpuUEpmTUxDV0NQbURka2RDUTBjd3hmOXJmd3lTaHRzMU1MQ1Bjak5EeDVlMWdWSEJLZ2dmblRZTUl3bWJ5bkJnWFR4d3Vpdl9TZ1YyaVdHYzVGSjRMS3VGMEFsRnI5WEctTVFR?oc=5",
    "date": "2026-12-30T21:04:00.000Z"
-  },
-  {
-   "src": "Fear The Sword",
-   "title": "Cavs falling behind in 2027 All-Star voting ballots",
-   "link": "https://www.fearthesword.com/cavs-news/56031/cavs-falling-behind-in-2027-all-star-voting-ballots",
-   "date": "2026-12-30T19:14:16.000Z"
   },
   {
    "src": "cleveland.com",
@@ -342,6 +342,20 @@
  ],
  "videos": [
   {
+   "src": "It's Cavalier Podcast",
+   "title": "Donovan Mitchell scores SEASON-HIGH 42 Points. #clevelandcavaliers #cavs #cavaliers",
+   "link": "https://www.youtube.com/watch?v=RjPhsXbaQyw",
+   "date": "2027-01-01T00:49:46.000Z",
+   "id": "RjPhsXbaQyw"
+  },
+  {
+   "src": "Locked On Cavs",
+   "title": "REACTION: Donovan Mitchell DOMINATES In Cleveland Cavaliers WIN! | Darius Garland WANTED OUT?!",
+   "link": "https://www.youtube.com/watch?v=6p8FK_f2C_E",
+   "date": "2027-01-01T00:36:22.000Z",
+   "id": "6p8FK_f2C_E"
+  },
+  {
    "src": "Locked On Cavs",
    "title": "Cleveland Cavaliers Staff Are Finding Great Balance in Minutes for Peyton Watson & Meleek Thomas",
    "link": "https://www.youtube.com/watch?v=Zn0XcJ-9afw",
@@ -496,13 +510,6 @@
    "id": "myCbIS5CJRc"
   },
   {
-   "src": "Locked On Cavs",
-   "title": "REACTION: Cleveland Cavaliers Winning Streak SNAPPED By Boston Celtics! | What Went WRONG?!",
-   "link": "https://www.youtube.com/watch?v=5sCJSxO7cz8",
-   "date": "2026-12-29T06:15:09.000Z",
-   "id": "5sCJSxO7cz8"
-  },
-  {
    "src": "It's Cavalier Podcast",
    "title": "Mitchell & Harden TAKE OVER! Cavs Beat Wizards 123-104 | LIVE Reaction",
    "link": "https://www.youtube.com/watch?v=LdaNj1YJ0rA",
@@ -529,13 +536,6 @@
    "link": "https://www.youtube.com/watch?v=YyR4siGD8lQ",
    "date": "2026-12-28T03:40:16.000Z",
    "id": "YyR4siGD8lQ"
-  },
-  {
-   "src": "It's Cavalier Podcast",
-   "title": "Mario Hezonja Leaving the Cavs? Agent Reportedly Opens EuroLeague Talks",
-   "link": "https://www.youtube.com/watch?v=mJ41ptp5vXE",
-   "date": "2026-12-26T23:06:30.000Z",
-   "id": "mJ41ptp5vXE"
   },
   {
    "src": "The Chase Down Podcast",
