@@ -49,7 +49,7 @@ async function siteData() {
       TS: (typeof TSTATS === 'object' && TSTATS.CLE && TSTATS.CLE[0] + TSTATS.CLE[1] >= 1) ? TSTATS : (typeof TSTATS_PREV === 'object' ? TSTATS_PREV : {}), TS_CUR: !!(typeof TSTATS === 'object' && TSTATS.CLE && TSTATS.CLE[0] + TSTATS.CLE[1] >= 1),
       STANDINGS: typeof STANDINGS === 'object' ? STANDINGS : [], REST: typeof REST === 'object' ? REST : {}, INJ_UPDATED: typeof INJ_UPDATED === 'string' ? INJ_UPDATED : '',
       OTD: window.otdFacts ? window.otdFacts(md).slice(0, 1).map(f => [md, String(f.y), f.t]) : [],
-      WOW: [...(typeof HIST_X === 'object' ? HIST_X.filter(x => ['highlight', 'perf', 'title'].includes(x[2])).map(x => [x[0], x[1], x[3]]) : []), ...HISTORY.map(h => [h[0], h[1], h[2]]), ...(typeof HIST_P === 'object' ? HIST_P.map(x => [x[0].slice(0, 2) + '-' + x[0].slice(2), x[1], x[2], 'p']) : [])] };   /* Nov 15 (Luka): standout nights from every era too */
+      WOW: [...(typeof HIST_X === 'object' ? HIST_X.filter(x => ['highlight', 'perf', 'title'].includes(x[2])).map(x => [x[0], x[1], x[3]]) : []), ...HISTORY.map(h => [h[0], h[1], h[2]]), ...(typeof HIST_P === 'object' ? HIST_P.map(x => [x[0].slice(0, 2) + '-' + x[0].slice(2), x[1], x[2], 'p']) : [])], WOWX: typeof HIST_X === 'object' ? HIST_X.filter(x => !['highlight', 'perf', 'title'].includes(x[2])).map(x => [x[0], x[1], x[3]]) : [] };   /* Nov 15 (Luka): standout nights from every era too */
   }, md);
   await browser.close(); server.close();
   return d;
@@ -99,7 +99,10 @@ function prep(D, g, score, top, boxLink, opts) {
     if (nOf(s, /(\d+) assists/) >= 18) v += 12; if (nOf(s, /(\d+) assists/) >= 20) v += 8; if (nOf(s, /(\d+) rebounds/) >= 25) v += 12; if (nOf(s, /(\d+) steals/) >= 7) v += 8; if (nOf(s, /(\d+) blocks/) >= 8) v += 10;
     if (/ loss (to|at) /.test(s)) v -= 6; if (who(s) && usedNames.includes(who(s))) v -= 40; return v; };
   const sc = x => wow2(x[2]) + (x[3] === 'p' ? 0 : 12) - (lastY.includes(+x[1]) ? 40 : 0) + Math.min(20, lastY.length ? Math.min(...lastY.map(y => Math.abs(y - x[1]))) / 2 : 0) + (x[1] < 1990 ? 10 : x[1] < 2000 ? 8 : x[1] < 2010 ? 4 : 0) - (/straight win|in a row|\d+–0 start/i.test(x[2]) && lastY.includes(+x[1]) ? 40 : 0);
-  const otd = (() => { const used = new Set(opts.usedOtd || []); for (let k = 0; k <= 14; k++) for (const sg of k ? [-1, 1] : [0]) { const d = new Date(issueDay + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + sg * k); const m = d.toISOString().slice(5, 10); const f = (D.WOW || []).filter(x => x[0] === m && !used.has(x[0] + '|' + x[1])).sort((a, b) => sc(b) - sc(a))[0]; if (f) return [f[0], String(f[1]), f[2], k]; } return null; })();
+  /* Jan 1 (Luka): the fact has to be from the issue's own date. A birthday or other smaller fact from that date beats a bigger one from the day before; only when the date has nothing at all does it reach to a nearby day, and then the kicker says the date */
+  const otd = (() => { const used = new Set(opts.usedOtd || []); const md0 = issueDay.slice(5, 10); const ok = x => !used.has(x[0] + '|' + x[1]);
+    const ex = (D.WOW || []).filter(x => x[0] === md0 && ok(x)).sort((a, b) => sc(b) - sc(a))[0] || (D.WOWX || []).filter(x => x[0] === md0 && ok(x))[0]; if (ex) return [ex[0], String(ex[1]), ex[2], 0];
+    for (let k = 1; k <= 14; k++) for (const sg of [-1, 1]) { const d = new Date(issueDay + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + sg * k); const m = d.toISOString().slice(5, 10); const f = (D.WOW || []).filter(x => x[0] === m && ok(x)).sort((a, b) => sc(b) - sc(a))[0]; if (f) return [f[0], String(f[1]), f[2], k]; } return null; })();
   // up next: records and ratings with league ranks, then any injuries as one line
   let tape = [], nxInfo = null;
   if (nx) {
@@ -283,7 +286,7 @@ function renderSports(x) {
   /* Nov 1: history and trivia as one compact "coffee break" card, so the game stays the headline (small kickers, no drop cap) */
   { const kick = t => `<div style="font:800 10px ${F.sans};letter-spacing:1.4px;text-transform:uppercase;color:${P.wine};margin-bottom:3px">${t}</div>`;
     const rows = [];
-    if (x.otd) rows.push(kick('This day in Cavs history · ' + esc(x.otd[1])) + `<div style="font:13.5px/1.45 ${F.serif};color:${P.ink}">${esc(x.otd[2])}</div>`);
+    if (x.otd) rows.push(kick(x.otd[3] ? 'This week in Cavs history · ' + esc(new Date('2000-' + x.otd[0] + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) + ', ' + x.otd[1]) : 'This day in Cavs history · ' + esc(x.otd[1])) + `<div style="font:13.5px/1.45 ${F.serif};color:${P.ink}">${esc(x.otd[2])}</div>`);
     if (x.tq) rows.push(`<div style="display:inline-block;max-width:100%">${kick('Daily trivia')}<div style="font:13.5px/1.45 ${F.serif};color:${P.ink}">${esc(x.tq.q)}</div><div style="width:0;min-width:100%;font:12.5px/1.6 ${F.sans};color:${P.ink};margin-top:3px">${[0, 1, 2, 3].map(k => `<span style="white-space:nowrap;margin-right:12px"><b style="color:${P.wine};font-family:${F.mono}">${'ABCD'[k]}</b>&nbsp;${esc(x.tq.c[k] ?? '')}</span>`).join(' ')}<span style="float:right;font:italic 10px/2.4 ${F.sans};color:#9A948B">Answer at the bottom</span></div></div>`);
     if (rows.length) s.push(`<tr><td style="padding:16px 14px 0">${T(rows.map((r, k) => `<tr><td style="padding:${k ? '10px' : '0'} 0 ${k === rows.length - 1 ? '0' : '10px'};${k < rows.length - 1 ? `border-bottom:1px dotted ${P.dot};` : ''}">${r}</td></tr>`).join(''))}</td></tr>`); }
   // last game: boxed linescore, winner reversed out in ink
