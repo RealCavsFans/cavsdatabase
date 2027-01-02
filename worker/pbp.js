@@ -6,7 +6,7 @@ import { fromText, yahooRows, cbsRows, teamCode, shell } from '../scripts/pbp-so
 
 const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', 'accept-language': 'en-US,en;q=0.9' };
 const FULL = { ATL: 'atlanta-hawks', BOS: 'boston-celtics', BKN: 'brooklyn-nets', CHA: 'charlotte-hornets', CHI: 'chicago-bulls', CLE: 'cleveland-cavaliers', DAL: 'dallas-mavericks', DEN: 'denver-nuggets', DET: 'detroit-pistons', GSW: 'golden-state-warriors', HOU: 'houston-rockets', IND: 'indiana-pacers', LAC: 'clippers', LAL: 'lakers', MEM: 'memphis-grizzlies', MIA: 'miami-heat', MIL: 'milwaukee-bucks', MIN: 'minnesota-timberwolves', NOP: 'new-orleans-pelicans', NYK: 'new-york-knicks', OKC: 'oklahoma-city-thunder', ORL: 'orlando-magic', PHI: 'philadelphia-76ers', PHX: 'phoenix-suns', POR: 'portland-trail-blazers', SAC: 'sacramento-kings', SAS: 'san-antonio-spurs', TOR: 'toronto-raptors', UTA: 'utah-jazz', WAS: 'washington-wizards' };
-const CBS = { GSW: 'GS', NYK: 'NY', NOP: 'NO', SAS: 'SA', UTA: 'UTAH', PHX: 'PHO' };
+const CBS = { GSW: 'GS', NYK: 'NY', NOP: 'NO', SAS: 'SA', PHX: 'PHO' };
 const get = async (u, ttl = 0) => { const r = await fetch(u, { headers: UA, cf: ttl ? { cacheTtl: ttl, cacheEverything: true } : { cacheTtl: 0 } }); if (!r.ok) throw new Error(u.split('/')[2] + ' ' + r.status); return r.text() };
 const secs = c => { const [m, s] = String(c).split(':'); return +m * 60 + parseFloat(s || 0) };
 // rows may arrive newest first: put periods in order and each period oldest first
